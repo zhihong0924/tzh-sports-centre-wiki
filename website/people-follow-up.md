@@ -9,8 +9,6 @@ Open [Users](https://tzhsports.vercel.app/admin/users) as an administrator.
 <details>
 <summary>1. Create a walk-in account with a phone number</summary>
 
-**Availability:** Awaiting deployment.
-
 1. Under **Register User**, choose a country code and enter the phone number, or paste the full international number. Add the name and email if you have them.
 2. Select **Create User**. A phone-only account appears as **Name pending** with a temporary email. Staff can select the account for bookings and enable the **Student** role for lesson assignment.
 3. When the member wants website access, search for their phone number, select **Edit** on that row, add their email and name, and select **Save**. Ask the member to choose **Forgot password?** on the sign-in page. They can set a password through the email link and then sign in to the same account.
