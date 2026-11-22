@@ -4,7 +4,29 @@
 
 ## Users
 
-Open [Users](https://tzhsports.vercel.app/admin/users), search the list and edit name/email/phone or allowed role cards. Create a walk-in account using name, email and phone, then give the initial login details privately and ask the member to update their password. Roles such as student, assistant and coach control available workflows. Points are read-only here; use Points Management. Deletion retires a non-admin login and preserves business history; a new registration does not inherit it.
+Open [Users](https://tzhsports.vercel.app/admin/users) as an administrator.
+
+<details>
+<summary>1. Create a walk-in account with a phone number</summary>
+
+**Availability:** Awaiting deployment.
+
+1. Under **Register User**, choose a country code and enter the phone number, or paste the full international number. Add the name and email if you have them.
+2. Select **Create User**. A phone-only account appears as **Name pending** with a temporary email. Staff can select the account for bookings and enable the **Student** role for lesson assignment.
+3. When the member wants website access, search for their phone number, select **Edit** on that row, add their email and name, and select **Save**. Ask the member to choose **Forgot password?** on the sign-in page. They can set a password through the email link and then sign in to the same account.
+
+![Phone-only registration and the saved walk-in account](../images/features/users-phone-only.jpg)
+
+If you enter both a name and email during registration, the form shows an initial password. Share it privately with the member.
+
+</details>
+
+<details>
+<summary>2. Update roles or retire an account</summary>
+
+Search for the member and select **Edit** to change their profile or role cards. Points changes go through **Points Management**. Deleting a non-admin account retires its login and preserves its business history.
+
+</details>
 
 **View Activity** below a user name opens their [Member Activity](member-activity.md) overview (awaiting deployment confirmation). Review their records and return to Users without editing the account.
 
