@@ -6,34 +6,39 @@
 
 Open [Users](https://tzhsports.vercel.app/admin/users) as an administrator.
 
-The Registered Users directory appears below Register User.
-On desktop, scan the rows for contact details, roles and
-points. On a phone, each account has its own card. Search by name, email or
-phone, or use **Sort by** and the direction button to reorder the list.
+Search by name, email or phone number. You can enter phone digits with or without spaces. Select a filter such as **Coach** or **Missing phone** to narrow the list. Each filter shows how many accounts match your search. On a computer, select **Member**, **Phone**, **Points** or **Latest booking** to sort, and select the heading again to reverse the order. On a phone, use **Sort by**.
 
-![Registered Users with search, sorting and clearly labelled actions](../images/features/users-admin-stacked.jpg)
+![Registered Users with search, role chips and sortable columns](../images/features/users-admin-stacked.jpg)
 
 [See the phone layout](../images/features/users-admin-mobile.jpg).
 
 <details>
 <summary>1. Create a walk-in account with a phone number</summary>
 
-1. Under **Register User**, choose a country code and enter the phone number, or paste the full international number. Add the name and email if you have them.
-2. Select **Create User**. A phone-only account appears as **Name pending** with a temporary email. Staff can select the account for bookings and enable the **Student** role for lesson assignment.
-3. When the member wants website access, search for their phone number, select **Edit** on that row, add their email and name, and select **Save**. Ask the member to choose **Forgot password?** on the sign-in page. They can set a password through the email link and then sign in to the same account.
+1. Select **Add user**. Choose a country code and enter the phone number, or paste the full international number. Add the name and email if you have them.
+2. Select **Create User**. A phone-only account appears as **Name pending** with "No email yet". Staff can select the account for bookings and enable the **Student** role for lesson assignment.
+3. When the member wants website access, open their account, select **Edit**, add their email and name, and select **Save changes**. Ask the member to choose **Forgot password?** on the sign-in page. They can set a password through the email link and then sign in to the same account.
 
-If you enter both a name and email during registration, the form shows an initial password. Share it privately with the member.
+If you enter both a name and email when adding the user, the confirmation shows an initial password. Share it privately with the member.
 
 </details>
 
 <details>
-<summary>2. Update roles or retire an account</summary>
+<summary>2. Open an account to edit it, change roles or retire it</summary>
 
-Search for the member, select **Edit**, change the contact details or roles in the dialog, and select **Save**. Points changes go through **Points Management**. The red delete button opens a confirmation to retire a non-admin account’s login and preserve its business history.
+Select any row (or card on a phone) to open that person's panel.
+
+- **Edit** changes the name, phone number and email.
+- Tap a role to turn it on or off. It saves straight away.
+- **Call** and **WhatsApp** open your phone or WhatsApp; nothing is sent automatically.
+- **Recent activity** shows the latest records. **View all activity** opens their [Member Activity](member-activity.md).
+- **Delete User** asks you to confirm. It retires a non-admin account's login and keeps its bookings, points and invoices.
+
+Points changes go through **Points Management**.
+
+![A user's panel with contact details, roles and recent activity](../images/features/users-admin-panel.jpg)
 
 </details>
-
-**View Activity** opens the user’s [Member Activity](member-activity.md) overview (awaiting deployment confirmation). Review their records and return to Users.
 
 ## Trial requests
 
