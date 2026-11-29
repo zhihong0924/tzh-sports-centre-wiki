@@ -17,6 +17,14 @@
 Anyone can download the public package, but **only an active TZH administrator**
 can authorize access. Ordinary member/coach sign-in cannot grant permissions.
 
+## Use in ChatGPT
+
+**Availability:** ChatGPT and iPad access are pending verification. Once TZH
+confirms access, open **Plugins** in the ChatGPT workspace where TZH is
+available. Install **TZH Sports Centre**, then connect with your active TZH
+administrator account and choose the permissions you need. In a regular
+ChatGPT chat, ask “What TZH admin tasks are due today?” to check the connection.
+
 ## Review a connection
 
 1. Start **Authenticate** for the installed TZH Codex plugin.
