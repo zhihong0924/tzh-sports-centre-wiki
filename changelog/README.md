@@ -4,7 +4,7 @@
 
 | Week (2026) | Changes |
 |---|---|
-| [23–29 November](2026-11-23.md) | Website updates |
+| [23–29 November](2026-11-23.md) | Website and MCP updates |
 | [16–22 November](2026-11-16.md) | Website and MCP updates |
 | [9–15 November](2026-11-09.md) | Website updates awaiting deployment |
 | [2–8 November](2026-11-02.md) | Website updates |

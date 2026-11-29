@@ -20,3 +20,5 @@ Start with [access and setup](getting-started.md), then choose a task:
 Ask in ordinary language, identify the right person/lesson, then inspect the result. **Preparing a preview is not approval to save it.** Explicitly approve the complete displayed preview only after checking it. “Continue” or silence is not approval. If a result is uncertain, ask the assistant to check/retry that same approved operation; do not create another one.
 
 The assistant uses only the authorised MCP connection for private TZH records. It must report missing tools/permissions rather than bypassing them. Examples below use fictional names; replace them with your intended records in your private connected workspace.
+
+[Install the Codex plugin and connect your TZH account](plugin-connect.md).

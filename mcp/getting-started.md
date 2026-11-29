@@ -21,3 +21,5 @@
 For missing permissions, ask the centre for a replacement through the secure channel. Never paste the token into a support message. For updates, follow the customer repository's `git pull --ff-only` instructions without discarding local changes.
 
 ![Permission selection without creating a credential](../images/features/mcp-access.png)
+
+[Install the Codex plugin and connect your TZH account](plugin-connect.md).
