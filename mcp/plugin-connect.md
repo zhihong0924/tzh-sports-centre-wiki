@@ -19,8 +19,9 @@ can authorize access. Ordinary member/coach sign-in cannot grant permissions.
 
 ## Use in ChatGPT
 
-**Availability:** ChatGPT and iPad access are pending verification. Once TZH
-confirms access, open **Plugins** in the ChatGPT workspace where TZH is
+**Availability:** The ChatGPT plugin has been submitted for OpenAI review.
+Public availability and the final mobile installation are not yet confirmed.
+Once TZH confirms access, open **Plugins** in the ChatGPT workspace where TZH is
 available. Install **TZH Sports Centre**, then connect with your active TZH
 administrator account and choose the permissions you need. In a regular
 ChatGPT chat, ask “What TZH admin tasks are due today?” to check the connection.

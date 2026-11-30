@@ -6,6 +6,7 @@
 
 | Week (2026) | Changes |
 |---|---|
+| [30 November–6 December](changelog/2026-11-30.md) | ChatGPT plugin awaiting review |
 | [23–29 November](changelog/2026-11-23.md) | Website and MCP updates |
 | [16–22 November](changelog/2026-11-16.md) | Website and MCP updates |
 | [9–15 November](changelog/2026-11-09.md) | Website updates awaiting deployment |
