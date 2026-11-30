@@ -31,6 +31,6 @@ Missing tools, sign-in or a mismatched chat/draft stops the flow for attention.
 This workflow reminds students to attend class; it does not collect lesson fees.
 
 For guided schedule creation, copy the [lesson scheduler setup prompt](https://github.com/zhihong0924/tzh-sports-centre-mcp/blob/main/prompts/setup-lesson-reminder-scheduler.md)
-into your updated Codex workspace. Codex asks for run time,
+into a Codex project with the TZH plugin enabled. Codex asks for run time,
 language and WhatsApp session before activation. Keep your computer and the
 signed-in session available for scheduled runs.

@@ -38,15 +38,15 @@ Sign in, then open [Admin Dashboard](https://tzhsports.vercel.app/admin). Its sh
 | Manage users, trials, assistant salary and manual reminders | [People and follow-up](website/people-follow-up.md) |
 | Maintain products, orders, points, vouchers and promotions | [Commerce and rewards](website/commerce-rewards.md) |
 | Manage stringing requests, payments, pickup and follow-up | [Stringing jobs](website/stringing.md) |
-| Connect the Codex assistant and manage its permissions | [MCP access and setup](mcp/getting-started.md) |
+| Connect the TZH plugin and manage its permissions | [MCP access and setup](mcp/getting-started.md) |
 
 Coaches use their assigned-player workspace. Assistants use [My Salary](https://tzhsports.vercel.app/my-salary). These links appear in Account only when the role is active.
 
-## Connected Codex assistant
+## Connected TZH plugin
 
 MCP tools are for authorised administrators. Discovery and previews do not finalize changes. Audit drafts are saved working records; an audit changes the official account only after review and explicit approval. Other write workflows likewise require approval of the complete displayed preview.
 
-| Ask Codex to… | Guide |
+| Ask the assistant to… | Guide |
 |---|---|
 | Show overdue, upcoming and undated admin work | [Admin attention](mcp/admin-attention.md) |
 | Reconcile historical lessons, payments and replacements | [Student audit](mcp/student-audit.md) |
@@ -68,4 +68,4 @@ MCP tools are for authorised administrators. Discovery and previews do not final
 
 If a control is missing or a guide's screenshot differs, confirm your account role and the deployed version with the centre owner.
 
-[Connect the Codex plugin](mcp/plugin-connect.md) with your TZH administrator account.
+[Connect the TZH OpenAI plugin](mcp/plugin-connect.md) with your TZH administrator account.

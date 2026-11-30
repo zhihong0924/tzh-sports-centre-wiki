@@ -39,8 +39,8 @@ Use the matching [task guide](README.md) for steps and examples. For connection/
 
 ## Stringing reminders
 
-All require an active administrator and **Stringing reminders**. Existing active,
-unexpired tokens have the owner-approved permissions; invalid tokens remain invalid. Sending still
+All require an active administrator and **Stringing reminders** permission
+selected through plugin consent. Sending still
 requires approved WhatsApp computer/browser access. See [the guide](stringing-reminders.md).
 
 | Function | What it does |

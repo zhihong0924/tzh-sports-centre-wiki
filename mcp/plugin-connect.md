@@ -1,71 +1,61 @@
-# Connect the TZH plugin
+# Connect the TZH Sports Centre plugin
 
 [← MCP guides](README.md)
 
-**Role:** Active TZH administrator. Follow these steps once TZH confirms your access.
+**Role:** Active TZH administrator.
+**Availability:** Submitted for OpenAI review. Public directory availability and
+final mobile installation are not yet confirmed; wait for TZH to confirm access.
+The same plugin is intended for ChatGPT mobile, ChatGPT desktop/web and Codex.
 
-## Install from GitHub
+## Install and sign in
 
-1. Open **Plugins → Add → Add a marketplace** in Codex desktop.
-2. Enter `https://github.com/zhihong0924/tzh-sports-centre-mcp` once.
-3. Under **TZH Sports Centre**, install **tzh-sports-centre**.
-4. Open **MCP servers → From plugins → tzh_sports_centre_plugin** and click
-   **Authenticate**. The gear beside a standalone server edits that other connection.
+1. Open **Plugins** in your supported ChatGPT or Codex surface. Once available,
+   find and install **TZH Sports Centre** from the OpenAI directory.
+2. Start the plugin's **Connect** or **Authenticate** flow.
+3. Sign in on the TZH website with your own active administrator account.
+4. Enter a recognizable connection name. Select only the permissions you need,
+   then choose **Allow selected permissions**. Nothing is preselected.
+5. Return to the AI app, start a new chat and select **TZH Sports Centre**.
+   Ask “What TZH admin tasks are due today?” if you granted Read admin attention.
 
-![Local preview showing the plugin’s separate Authenticate button](../images/2026-11-29/codex-plugin-authenticate.png)
+You do not need a repository checkout, terminal, manually created token or
+configuration-file edit. Each administrator connects independently. Ordinary
+member/coach accounts cannot authorize these permissions.
 
-Anyone can download the public package, but **only an active TZH administrator**
-can authorize access. Ordinary member/coach sign-in cannot grant permissions.
-
-## Use in ChatGPT
-
-**Availability:** The ChatGPT plugin has been submitted for OpenAI review.
-Public availability and the final mobile installation are not yet confirmed.
-Once TZH confirms access, open **Plugins** in the ChatGPT workspace where TZH is
-available. Install **TZH Sports Centre**, then connect with your active TZH
-administrator account and choose the permissions you need. In a regular
-ChatGPT chat, ask “What TZH admin tasks are due today?” to check the connection.
-
-## Review a connection
-
-1. Start **Authenticate** for the installed TZH Codex plugin.
-2. Sign in to TZH. Continue only if you started the request.
-3. Enter a recognizable **Connection name** and select the permissions needed.
-   Nothing is selected automatically. **Stay connected** optionally allows
-   automatic refresh for up to 30 days.
-4. Choose **Allow selected permissions**, or **Deny access** to cancel. Return to
-   your AI app and verify a read-only task first.
-
-![Local desktop consent preview with all available permissions unchecked](../images/2026-11-29/oauth-all-permissions-desktop.jpg)
+![TZH browser consent with permissions initially unchecked](../images/2026-11-29/oauth-all-permissions-desktop.jpg)
 
 <details>
 <summary>Mobile permission selection</summary>
 
-![Local mobile consent preview](../images/2026-11-29/oauth-all-permissions-mobile.jpg)
+![TZH consent at a mobile viewport](../images/2026-11-29/oauth-all-permissions-mobile.jpg)
 
 </details>
 
-Connecting does not approve payments, business changes, WhatsApp messages or
-schedules. Never paste a bearer token or client secret into chat.
+**Stay connected** optionally permits credential refresh for up to 30 days.
+Connecting does not approve business changes, WhatsApp messages or schedules.
+Review the complete preview before approving a write. Mobile access does not
+imply background scheduling or automated WhatsApp sending support.
 
-## Review or revoke access
+## Review permissions or reconnect
 
-Open [MCP Access Tokens](https://tzhsports.vercel.app/admin/mcp-tokens). **Connected AI apps** lists your connections and
-permissions. Choose **Revoke access**, review the connection, then **Confirm
-revoke**. To restore access, connect again from the AI app.
+Open [MCP Access Tokens → Connected AI apps](https://tzhsports.vercel.app/admin/mcp-tokens)
+to review your connection. To revoke it, select **Revoke access**, inspect the
+connection and confirm. Only revoke the intended connection.
 
-![Active fictional connection in the local desktop preview](../images/2026-11-26/oauth-connections-active-desktop.jpg)
+![Active fictional OAuth connection](../images/2026-11-26/oauth-connections-active-desktop.jpg)
 
-![Confirming revocation of a fictional connection on mobile](../images/2026-11-26/oauth-revoke-mobile.jpg)
+Reconnect from the AI app after expiry or revocation, or when changing scopes.
+If a consent request expires, restart Connect rather than reusing the old link.
+A skill visible without tools may mean the MCP connection is not authenticated;
+check the plugin connection and start a new chat. Never paste credentials into chat.
 
-If a request expires or was already denied, restart Connect from the AI app.
-Keep your working connection and schedules until TZH verifies the replacement.
-Do not leave duplicate TZH servers or overlapping reminder senders enabled.
+## Updates
 
-## Future updates
+Keep using the same OpenAI directory plugin. Use the update/refresh option
+available in your host and start a new chat after skill updates. An ordinary
+compatible update does not require reinstalling, adding a marketplace, cloning
+source or reauthorizing. New permissions require consent; expired/revoked
+connections require sign-in again. Updates activate no reminder schedule.
 
-Keep the same GitHub marketplace. Refresh it and install the available plugin
-version when it appears, then start a new chat.
-Compatible skill updates do not require adding the marketplace or consenting
-again. Additional permissions need a new consent flow; expired or revoked
-connections require authentication again. Installing an update starts no schedule.
+If you already use an older connection, keep it working until TZH verifies the
+replacement and checks other devices and schedules. Do not run duplicate senders.

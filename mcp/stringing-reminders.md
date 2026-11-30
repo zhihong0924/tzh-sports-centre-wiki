@@ -63,14 +63,10 @@ enter the message manually. A chat-list preview alone does not confirm sending.
 Messages use the saved EN/ZH/MS preference. Already marked-sent stages are skipped. Use one sender and one job per customer
 per run. If sending succeeds but recording is lost, a later run may send again.
 
-Existing active, unexpired tokens receive all current MCP permissions, including
-Stringing reminders, through the owner-approved release update. No replacement
-token is needed. Expired/revoked tokens are unchanged and remain invalid. New
-tokens select **Stringing reminders** in MCP Access Tokens. After updating the
-workspace and server, reconnect the MCP connection to load the renamed reminder
-tools. Existing tokens do not need replacement.
-
-![Stringing reminders permission](../images/stringing/reminders-permission-desktop.jpg)
+Authorize **Stringing reminders** when connecting the TZH plugin. If that
+permission is missing, reconnect and select it. A working connection is not
+approval to send messages or activate a schedule. Keep existing approved
+schedules until the replacement has passed its supervised send-and-record test.
 
 </details>
 
@@ -90,5 +86,5 @@ update may cause a duplicate.
 </details>
 
 For guided setup, copy the [stringing scheduler setup prompt](https://github.com/zhihong0924/tzh-sports-centre-mcp/blob/main/prompts/setup-stringing-reminder-scheduler.md)
-into your updated Codex workspace. Codex asks for run time, selected stages and
+into a Codex project with the TZH plugin enabled. Codex asks for run time, selected stages and
 payment follow-up waiting days before activating the schedule.

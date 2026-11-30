@@ -1,8 +1,10 @@
-# MCP · Use the Codex assistant
+# MCP · Use the TZH plugin
 
 [← Overview](../overview.md)
 
-Start with [access and setup](getting-started.md), then choose a task:
+The shared plugin targets ChatGPT mobile, desktop/web and Codex. Public directory
+availability is pending OpenAI review and final acceptance. Start with
+[access and setup](getting-started.md), then choose a task:
 
 | Task | Guide | Permission |
 |---|---|---|
@@ -12,7 +14,7 @@ Start with [access and setup](getting-started.md), then choose a task:
 | Change concrete lesson duration/price | [Lesson changes](lesson-management.md) | Lesson management |
 | Query or record attendance | [Attendance](attendance.md) | Lesson management |
 | Today’s class reminders (awaiting deployment) | [Lesson reminders](lesson-reminders.md) | Lesson management |
-| Stringing reminders and feedback (awaiting deployment) | [Stringing reminders](stringing-reminders.md) | Stringing reminders; existing tokens inherit on release |
+| Stringing reminders and feedback (awaiting deployment) | [Stringing reminders](stringing-reminders.md) | Stringing reminders |
 | Create already-paid manual invoices | [Manual invoices](manual-invoices.md) | Manual invoices |
 
 [Function reference](functions.md) lists the exact names and purpose of every current server function, including invoice compatibility tools.
@@ -21,4 +23,4 @@ Ask in ordinary language, identify the right person/lesson, then inspect the res
 
 The assistant uses only the authorised MCP connection for private TZH records. It must report missing tools/permissions rather than bypassing them. Examples below use fictional names; replace them with your intended records in your private connected workspace.
 
-[Install the Codex plugin and connect your TZH account](plugin-connect.md).
+[Install the shared OpenAI plugin and connect your TZH account](plugin-connect.md).
