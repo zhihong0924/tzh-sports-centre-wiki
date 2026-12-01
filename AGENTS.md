@@ -22,3 +22,7 @@ Apply this style by default to new and revised website guides. MCP guides should
 Use `https://tzhsports.vercel.app/` for client website links; never use localhost URLs in published guides.
 
 Weekly changelog pages are a single list with one update per bullet. Each bullet links to its relevant step-by-step guide or guide section. Keep screenshots and walkthroughs in those guides, not as standalone images or walkthrough links on the weekly page.
+
+## Branches and worktrees
+
+Follow the application repository's `AGENTS.md` (Branch and worktree naming/lifecycle). Wiki work for an application change uses the identical branch name and worktree name under this repository's `.claude/worktrees/`, created from local `main`, and merges with or after the application branch it documents. Never edit the root `main` checkout directly.
