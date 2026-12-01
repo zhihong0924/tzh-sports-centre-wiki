@@ -25,4 +25,4 @@ Weekly changelog pages are a single list with one update per bullet. Each bullet
 
 ## Branches and worktrees
 
-Follow the application repository's `AGENTS.md` (Branch and worktree naming/lifecycle). Wiki work for an application change uses the identical branch name and worktree name under this repository's `.claude/worktrees/`, created from local `main`, and merges with or after the application branch it documents. Never edit the root `main` checkout directly.
+Follow the application repository's `AGENTS.md` (Branch and worktree naming/lifecycle). Wiki work for an application change uses the identical branch name, with its worktree at this repository's `.worktrees/<feature-slug>`, created from local `main`, and merges with or after the application branch it documents. Never edit the root `main` checkout directly.
