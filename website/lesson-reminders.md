@@ -21,7 +21,7 @@ drafts while this page stays open.
 
 ![Mobile lesson reminder editor](../images/lesson-reminders/mobile.png)
 
-For sending setup, see [Today's lesson reminders in Codex](../mcp/lesson-reminders.md).
+To send a reminder yourself from the website, see [Lesson students](lesson-students.md) (awaiting deployment). For scheduled sending, see [Today's lesson reminders in Codex](../mcp/lesson-reminders.md).
 
 For fee messages, choose **Lesson fees**, or [open fee reminders directly](https://tzhsports.vercel.app/admin/reminders?view=fees).
 Upload/paste the CSV, check the fee message preview, then open each WhatsApp chat
