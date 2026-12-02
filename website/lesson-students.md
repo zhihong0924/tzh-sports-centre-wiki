@@ -49,7 +49,7 @@ The student opens the link on their phone, without logging in. The form opens in
 <details>
 <summary><strong>4 · Read feedback and student details</strong></summary>
 
-New answers appear under **Recent feedback**. Under **Students**, search by name, email or phone, then select a student to see their contact details, upcoming and recent classes, attendance, reminders and feedback. Guests who share one WhatsApp number, such as siblings booked with a parent's phone, are listed as separate students by name.
+New answers appear under **Recent feedback**. Under **Students**, search by name, email or phone, then select a student to see their contact details, upcoming and recent classes, attendance, reminders and feedback. Guests who share one WhatsApp number, such as siblings booked with a parent's phone, are listed as separate students by name. A guest without a phone number is matched by email instead, and a guest with neither a phone nor an email appears once per class, so two different people are never combined.
 
 ![Student details with class history and feedback](../images/lesson-students/student-details-desktop.jpg)
 
