@@ -31,7 +31,7 @@ The wording comes from [WhatsApp Reminders → Class reminders](lesson-reminders
 
 **Students → Ask for feedback → Ask for feedback.** Classes that ended in the last 7 days appear here. Choose the language, then **Open WhatsApp**, send, and choose **Mark as sent**. The badge changes to **Awaiting feedback**.
 
-Each class has one private feedback link. **Resend link** sends the same link again. Students recorded as absent or no-show are not listed. If you record a student as absent or no-show after sending the link, the link stops accepting answers.
+The wording comes from [WhatsApp Reminders → Class reminders → After-class feedback request](lesson-reminders.md#edit-the-after-class-feedback-request). Each class has one private feedback link. **Resend link** sends the same link again. Students recorded as absent or no-show are not listed. If you record a student as absent or no-show after sending the link, the link stops accepting answers.
 
 ![Feedback request with the private link](../images/lesson-students/feedback-request-desktop.jpg)
 
