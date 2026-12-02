@@ -28,7 +28,7 @@ Sign in, then open [Admin Dashboard](https://tzhsports.vercel.app/admin). Its sh
 | Use admin tools in English, Chinese or Malay | [Admin languages](website/admin-language.md) |
 | Create/review court bookings and manage recurring court sessions | [Court operations](website/admin-courts.md) |
 | Settle recurring court/lesson payments and award automatic points | [Recurring payments and points](website/recurring-payments-points.md) |
-| Edit class-today WhatsApp wording (Preview) | [Lesson reminder templates](website/lesson-reminders.md) |
+| Edit lesson reminder, lesson feedback and fee reminder WhatsApp wording | [WhatsApp reminder messages](website/lesson-reminders.md) |
 | Create lessons, enroll students, record attendance and settle fees | [Lesson Management](website/admin-lessons.md) |
 | See student details, send today's class reminder or ask for class feedback (awaiting deployment) | [Lesson students](website/lesson-students.md) |
 | Arrange lessons at an external venue without a centre court | [Off-site lessons](website/offsite-lessons.md) |

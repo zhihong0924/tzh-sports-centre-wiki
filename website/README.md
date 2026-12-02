@@ -21,7 +21,7 @@
 
 - [Court operations](admin-courts.md)
 - [Recurring payments and points](recurring-payments-points.md)
-- [Today’s lesson reminder templates](lesson-reminders.md) (Preview; awaiting deployment)
+- [WhatsApp reminder messages](lesson-reminders.md) (new card layout awaiting deployment)
 - [Lesson Management](admin-lessons.md)
 - [Lesson students, class reminders and feedback](lesson-students.md) (awaiting deployment)
 - [Off-site lessons](offsite-lessons.md)

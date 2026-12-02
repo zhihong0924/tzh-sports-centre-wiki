@@ -1,38 +1,39 @@
-# Edit today's class reminder
+# Edit WhatsApp reminder messages
 
-**Role:** Administrator. **Availability:** Live. Scheduled sending needs approved server contact hours and WhatsApp setup.
+**Role:** Administrator. **Availability:** The message cards below and **Lesson feedback** are awaiting deployment; the live site still shows the older Class reminders / Lesson fees layout. Scheduled sending needs approved server contact hours and WhatsApp setup.
 
-Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders), then
-choose **Class reminders**. The editor and example preview are on this page.
+Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose a message:
 
-1. Choose **Message language**: English, 中文 or Bahasa Malaysia.
-2. Edit **Message template** using the supported placeholders below the box.
-3. Check **Preview with fictional data**, then click **Save template**.
+- **Lesson reminder**: sent on the day of class.
+- **Lesson feedback**: sent after class ends.
+- **Lesson fee reminder**: prepared from a CSV and opened in WhatsApp by hand.
 
-The Codex schedule uses the latest saved wording in its selected language. Saving
-here does not send a message or start a schedule. **Use default wording** restores
-a draft; click **Save template** to keep it.
+Each wording card shows **Customised: English** (or the languages you saved) or **Default wording**.
 
-![Lesson reminder template and fictional preview](../images/lesson-reminders/desktop.png)
+## Edit the lesson reminder
 
-On a phone, the editor and preview stack in one column. The Save action follows
-the preview. Switching between **Class reminders** and **Lesson fees** keeps your
-drafts while this page stays open.
+1. Choose **Lesson reminder**, then a language: English, 中文 or Bahasa Malaysia. Each language shows **saved**, **default** or **unsaved**.
+2. Edit the **Message**. Tap a detail such as **+ Student name** to put it where your cursor is.
+3. Check **What the student sees**, then click **Save English** (the button names the language you are editing).
+
+**Discard changes** goes back to your saved wording. **Reset to default** puts the built-in wording back; click **Save** to keep it. If someone else saved first, click **Load latest wording** and make your change again. Saving does not send a message or start a schedule. The Codex schedule uses the latest saved wording.
+
+![Lesson reminder card, language tabs, detail buttons and fictional preview](../images/lesson-reminders/desktop.png)
+
+On a phone the cards and editor stack in one column. Your unsaved edits stay while you switch cards or languages on this page.
 
 ![Mobile lesson reminder editor](../images/lesson-reminders/mobile.png)
 
-## Edit the after-class feedback request
+## Edit the lesson feedback request
 
-**Availability:** Awaiting deployment.
+Choose **Lesson feedback**, or [open it directly](https://tzhsports.vercel.app/admin/reminders?view=feedback). Edit and save it the same way. The message must include **Feedback link**; otherwise **Save** stays off. New requests from [Lesson students → Ask for feedback](lesson-students.md) use the saved wording; languages you have not saved keep the default.
 
-On the same **Class reminders** page, scroll to **After-class feedback request**. Choose the language, edit the wording, check the preview and click **Save template**. It must include `{{feedback_link}}`, otherwise **Save template** stays off. New requests from [Lesson students → Ask for feedback](lesson-students.md) use the saved wording; languages you have not saved keep the default.
-
-![After-class feedback request editor with fictional preview](../images/lesson-students/feedback-template-desktop.jpg)
+![Lesson feedback editor with fictional preview](../images/lesson-students/feedback-template-desktop.jpg)
 
 To send a reminder yourself from the website, see [Lesson students](lesson-students.md) (awaiting deployment). For scheduled sending, see [Today's lesson reminders in Codex](../mcp/lesson-reminders.md).
 
-For fee messages, choose **Lesson fees**, or [open fee reminders directly](https://tzhsports.vercel.app/admin/reminders?view=fees).
-Upload/paste the CSV, check the fee message preview, then open each WhatsApp chat
-manually. This section does not record payments or send automatically.
+## Prepare lesson fee reminders
 
-![Separate lesson-fee preparation workspace](../images/lesson-reminders/fees.png)
+Choose **Lesson fee reminder**, or [open it directly](https://tzhsports.vercel.app/admin/reminders?view=fees). Upload or paste the CSV, check the fee message preview, then open each WhatsApp chat by hand. This does not record payments or send automatically.
+
+![Lesson fee reminder card with CSV preparation](../images/lesson-reminders/fees.png)
