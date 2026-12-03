@@ -30,7 +30,7 @@ Sign in, then open [Admin Dashboard](https://tzhsports.vercel.app/admin). Its sh
 | Settle recurring court/lesson payments and award automatic points | [Recurring payments and points](website/recurring-payments-points.md) |
 | Edit lesson reminder, lesson feedback and fee reminder WhatsApp wording | [WhatsApp reminder messages](website/lesson-reminders.md) |
 | Create lessons, enroll students, record attendance and settle fees | [Lesson Management](website/admin-lessons.md) |
-| See student details, send today's class reminder or ask for class feedback (awaiting deployment) | [Lesson students](website/lesson-students.md) |
+| See student details, send today's class reminder or ask for class feedback | [Lesson students](website/lesson-students.md) |
 | Arrange lessons at an external venue without a centre court | [Off-site lessons](website/offsite-lessons.md) |
 | Review a student's account or reconcile historical records | [Student Accounts and audits](website/student-accounts.md) |
 | Assign coaches and complete Foundation, Level and Skill Tree reviews | [Player Development](website/player-development.md) |

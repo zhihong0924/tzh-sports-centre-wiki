@@ -9,7 +9,7 @@
 5. Use **Attendance** once a lesson ends. Record present, eligible absence or absence without replacement; use the distinct centre-cancellation action when the centre caused it. Review the proposed replacement and billing effects.
 6. Work through **Attendance to review** using its period filters. A recorded row leaves the missing-attendance queue; **View account** opens Student Accounts.
 7. Use **Member Fees** to search/sort accounts, open statements, review receipts or record an actually received offline payment.
-   Use **Students** for student details, today's class reminders and class feedback: see [Lesson students](lesson-students.md) (awaiting deployment).
+   Use **Students** for student details, today's class reminders and class feedback: see [Lesson students](lesson-students.md).
 
 8. Open [Replacement Tokens](https://tzhsports.vercel.app/admin/replacement-tokens) to find available live tokens or lifetime audit credits. Choose the replacement-booking action, select an eligible future lesson with space, and confirm the free replacement enrollment. Live tokens match the original lesson type and duration; audit credits follow their separate lifetime-credit workflow. Void a live token only after checking the reason.
 

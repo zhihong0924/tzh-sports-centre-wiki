@@ -21,9 +21,9 @@
 
 - [Court operations](admin-courts.md)
 - [Recurring payments and points](recurring-payments-points.md)
-- [WhatsApp reminder messages](lesson-reminders.md) (new card layout awaiting deployment)
+- [WhatsApp reminder messages](lesson-reminders.md)
 - [Lesson Management](admin-lessons.md)
-- [Lesson students, class reminders and feedback](lesson-students.md) (awaiting deployment)
+- [Lesson students, class reminders and feedback](lesson-students.md)
 - [Off-site lessons](offsite-lessons.md)
 - [Student Accounts and audits](student-accounts.md)
 - [Player Development](player-development.md)

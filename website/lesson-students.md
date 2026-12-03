@@ -2,7 +2,6 @@
 
 **Administrator**
 [Open Lesson Management → Students](https://tzhsports.vercel.app/admin/lesson-fees?tab=students)
-**Availability:** Awaiting deployment.
 
 Open the step you need. Screenshots use fictional students.
 
@@ -13,7 +12,7 @@ Open the step you need. Screenshots use fictional students.
 
 **Students → Today's class reminders → Send reminder.** Choose the **Message language**, check or edit the message, then choose **Open WhatsApp** and send it in WhatsApp. Come back and choose **Mark as sent**.
 
-The wording comes from [WhatsApp Reminders → Lesson reminder](lesson-reminders.md#edit-the-lesson-reminder). Opening WhatsApp does not record anything; only **Mark as sent** does. A class marked here is also skipped by the Codex reminder schedule, so the student is not reminded twice.
+The wording comes from [WhatsApp Reminders → Lesson reminder](lesson-reminders.md#edit-the-lesson-reminder). Opening WhatsApp does not record anything; only **Mark as sent** does. The Codex reminder schedule skips enrollments already marked as sent.
 
 ![Class reminder ready to open in WhatsApp](../images/lesson-students/reminder-desktop.jpg)
 
@@ -31,7 +30,7 @@ The wording comes from [WhatsApp Reminders → Lesson reminder](lesson-reminders
 
 **Students → Ask for feedback → Ask for feedback.** Classes that ended in the last 7 days appear here. Choose the language, then **Open WhatsApp**, send, and choose **Mark as sent**. The badge changes to **Awaiting feedback**.
 
-The wording comes from [WhatsApp Reminders → Lesson feedback](lesson-reminders.md#edit-the-lesson-feedback-request). Each class has one private feedback link. **Resend link** sends the same link again. Students recorded as absent or no-show are not listed. If you record a student as absent or no-show after sending the link, the link stops accepting answers.
+The wording comes from [WhatsApp Reminders → Lesson feedback](lesson-reminders.md#edit-the-lesson-feedback-request). Each enrolled student gets one private feedback link per class. **Resend link** sends the same link again. Students recorded as absent or no-show are not listed. If you record a student as absent or no-show after sending the link, the link stops accepting answers.
 
 ![Feedback request with the private link](../images/lesson-students/feedback-request-desktop.jpg)
 

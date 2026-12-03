@@ -1,6 +1,6 @@
 # Edit WhatsApp reminder messages
 
-**Role:** Administrator. **Availability:** The message cards below and **Lesson feedback** are awaiting deployment; the live site still shows the older Class reminders / Lesson fees layout. Scheduled sending needs approved server contact hours and WhatsApp setup.
+**Role:** Administrator. Scheduled sending needs approved server contact hours and WhatsApp setup.
 
 Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose a message:
 
@@ -32,7 +32,7 @@ Choose **Lesson feedback**, or [open it directly](https://tzhsports.vercel.app/a
 
 ![Lesson feedback editor with fictional preview](../images/lesson-students/feedback-template-desktop.jpg)
 
-To send a reminder yourself from the website, see [Lesson students](lesson-students.md) (awaiting deployment). For scheduled sending, see [Today's lesson reminders in Codex](../mcp/lesson-reminders.md).
+To send a reminder yourself from the website, see [Lesson students](lesson-students.md). For scheduled sending, see [Today's lesson reminders in Codex](../mcp/lesson-reminders.md).
 
 ## Prepare lesson fee reminders
 
