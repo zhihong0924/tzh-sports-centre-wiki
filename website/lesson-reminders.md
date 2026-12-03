@@ -7,6 +7,7 @@ Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choo
 - **Lesson reminder**: sent on the day of class.
 - **Lesson feedback**: sent after class ends.
 - **Lesson fee reminder**: prepared from a CSV and opened in WhatsApp by hand.
+- **Social game reminder** and **Social game feedback** (awaiting deployment): used by [Social Games](admin-social-games.md).
 
 Each wording card shows **Customised: English** (or the languages you saved) or **Default wording**.
 

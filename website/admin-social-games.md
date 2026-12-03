@@ -1,0 +1,87 @@
+# Social games: players, attendance, reminders and feedback · quick guide
+
+**Administrator** · Awaiting deployment
+[Open Admin → Social Games](https://tzhsports.vercel.app/admin/social-games)
+
+Open the step you need. Screenshots use fictional players.
+
+![A game with its players, payments and reminders](../images/social-games/game-desktop.jpg)
+
+<details>
+<summary><strong>1 · Create a game</strong></summary>
+
+**Games → New game.** The date starts on the next weekly game without a game yet, and times, fees, player limit, level and venue fill in from the weekly schedule. Change anything you need, then **Create game**.
+
+Each game has a shorter session and a full session, each with its own fee. **Edit** changes a game later; new fees apply only to players who have not paid. **Cancel game** can be undone with **Restore**. **Delete** appears only while a game has no players.
+
+![New game filled in from the weekly schedule](../images/social-games/new-game-desktop.jpg)
+
+</details>
+
+<details>
+<summary><strong>2 · Add players</strong></summary>
+
+In the game, type a name or phone number in **Add a player**, then select a saved player or a member account. For someone new, choose **New player**, enter their name, WhatsApp number (with country code) and level, then **Add to game**.
+
+Saved players are reused for every game, so their history and feedback follow them. If the name and number already exist, the search switches to that player so you can add them instead. You can add players past the player limit; the count turns orange.
+
+</details>
+
+<details>
+<summary><strong>3 · Record attendance and payment</strong></summary>
+
+For each player choose **Attendance** (**Joined**, **Attended**, **No-show**, **Cancelled**) and the **Session**. Choose **Mark paid RMxx** when they pay; it turns green. Once the game starts, **Mark everyone attended** records all joined players at once.
+
+Paid is a record for the organiser only. It does not create an invoice, revenue, points or a receipt.
+
+</details>
+
+<details>
+<summary><strong>4 · Send reminders before the game</strong></summary>
+
+**Send reminders (n)** opens each player in turn. Choose the **Message language**, check or edit the message, then **Open WhatsApp** and send it. Come back and choose **Mark as sent & next**, or **Skip**. Opening WhatsApp does not record anything.
+
+![Reminder ready to open in WhatsApp](../images/social-games/reminder-desktop.jpg)
+
+| Badge | Meaning |
+|---|---|
+| **Reminder not sent** | Ready to send |
+| **Reminder sent** | Already reminded for this game |
+| **No valid WhatsApp number** | Edit the player under **Players** first |
+
+</details>
+
+<details>
+<summary><strong>5 · Ask for feedback after the game</strong></summary>
+
+After the game ends, **Ask for feedback (n)** works the same way. Each player gets one private link for the game; **Resend link** sends the same link. Players recorded as **No-show** or **Cancelled** are not asked, and their link stops working.
+
+![Feedback request with the private link](../images/social-games/feedback-request-desktop.jpg)
+
+The player opens the link on their phone without logging in, rates how much they enjoyed it, says whether the games were too easy, about right or too hard, and can name who they want to play with or against.
+
+![Player feedback form on a phone](../images/social-games/feedback-form-mobile.jpg)
+
+</details>
+
+<details>
+<summary><strong>6 · Use feedback to plan games</strong></summary>
+
+Answers appear on the player's row in the game, with their games played, no-shows, average enjoyment and level-fit history.
+
+![Feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
+
+The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. **Players** shows each player's details and recent games.
+
+![Feedback tab filtered by level fit](../images/social-games/feedback-tab-desktop.jpg)
+
+</details>
+
+<details>
+<summary><strong>7 · Change the message wording</strong></summary>
+
+Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose **Social game reminder** or **Social game feedback**. Edit each language and **Save**. The feedback message must keep the feedback link.
+
+![Social game feedback wording](../images/social-games/wording-desktop.jpg)
+
+</details>
