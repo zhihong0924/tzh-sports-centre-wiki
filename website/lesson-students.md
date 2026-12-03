@@ -46,7 +46,18 @@ The student opens the link on their phone, without logging in. The form opens in
 </details>
 
 <details>
-<summary><strong>4 · Read feedback and student details</strong></summary>
+<summary><strong>4 · Add or edit a student's phone number</strong></summary>
+
+**Students → select a registered student → Add phone number** or **Edit phone number**. Choose the country code, enter the number, and select **Save**. The updated account number is available for WhatsApp reminders and feedback requests.
+
+**Availability:** The inline editor is awaiting deployment.
+
+![Phone editor in the expanded student row](../images/lesson-students/phone-editor.png)
+
+</details>
+
+<details>
+<summary><strong>5 · Read feedback and student details</strong></summary>
 
 New answers appear under **Recent feedback**. Under **Students**, search by name, email or phone, then select a student to see their contact details, upcoming and recent classes, attendance, reminders and feedback. Guests who share one WhatsApp number, such as siblings booked with a parent's phone, are listed as separate students by name. A guest without a phone number is matched by email instead, and a guest with neither a phone nor an email appears once per class, so two different people are never combined.
 
