@@ -50,8 +50,6 @@ The student opens the link on their phone, without logging in. The form opens in
 
 **Students → select a registered student → Add phone number** or **Edit** next to the saved number. Choose the country code, enter the number, and select **Save**. The updated account number is available for WhatsApp reminders and feedback requests. If another account already uses that number, **Save** shows an error and keeps the existing number.
 
-**Availability:** The inline editor is awaiting deployment.
-
 ![Edit beside the saved phone number in dark mode](../images/lesson-students/phone-edit-dark.png)
 
 ![Phone editor in the expanded student row](../images/lesson-students/phone-editor.png)
