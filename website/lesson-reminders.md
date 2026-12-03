@@ -16,9 +16,11 @@ Each wording card shows **Customised: English** (or the languages you saved) or 
 2. Edit the **Message**. Tap a detail such as **+ Student name** to put it where your cursor is.
 3. Check **What the student sees**, then click **Save English** (the button names the language you are editing).
 
-**Discard changes** goes back to your saved wording. **Reset to default** puts the built-in wording back; click **Save** to keep it. If someone else saved first, click **Load latest wording** and make your change again. If saving fails (for example, no connection), your draft stays on the page; click **Save** again. Saving does not send a message or start a schedule. The Codex schedule uses the latest saved wording.
+**Discard changes** goes back to your saved wording. **Reset to default** puts the built-in wording back; click **Save** to keep it. If someone else saved first, click **Load latest wording** for that language and make your change again. Drafts in other languages stay on the page. If one of those languages also changed, saving it will show its own conflict. If saving fails (for example, no connection), your draft stays on the page; click **Save** again. Saving does not send a message or start a schedule. The Codex schedule uses the latest saved wording.
 
 ![Lesson reminder card, language tabs, detail buttons and fictional preview](../images/lesson-reminders/desktop.png)
+
+![Load latest wording after another administrator saves a change](../images/lesson-reminders/template-conflict.png)
 
 On a phone the cards and editor stack in one column. Your unsaved edits stay while you switch cards or languages on this page.
 
