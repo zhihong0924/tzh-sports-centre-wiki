@@ -48,9 +48,11 @@ The student opens the link on their phone, without logging in. The form opens in
 <details>
 <summary><strong>4 · Add or edit a student's phone number</strong></summary>
 
-**Students → select a registered student → Add phone number** or **Edit phone number**. Choose the country code, enter the number, and select **Save**. The updated account number is available for WhatsApp reminders and feedback requests.
+**Students → select a registered student → Add phone number** or **Edit** next to the saved number. Choose the country code, enter the number, and select **Save**. The updated account number is available for WhatsApp reminders and feedback requests.
 
 **Availability:** The inline editor is awaiting deployment.
+
+![Edit beside the saved phone number in dark mode](../images/lesson-students/phone-edit-dark.png)
 
 ![Phone editor in the expanded student row](../images/lesson-students/phone-editor.png)
 
