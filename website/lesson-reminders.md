@@ -2,6 +2,8 @@
 
 **Role:** Administrator. Scheduled sending needs approved server contact hours and WhatsApp setup.
 
+> Awaiting deployment: WhatsApp Reminders becomes a daily send page with **Edit wording** on each tab. See [Send today's WhatsApp messages](daily-messages.md).
+
 Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose a message:
 
 - **Lesson reminder**: sent on the day of class.

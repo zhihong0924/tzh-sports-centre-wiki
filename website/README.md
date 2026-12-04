@@ -21,6 +21,7 @@
 
 - [Court operations](admin-courts.md)
 - [Recurring payments and points](recurring-payments-points.md)
+- [Send today's WhatsApp messages](daily-messages.md) (awaiting deployment)
 - [WhatsApp reminder messages](lesson-reminders.md)
 - [Lesson Management](admin-lessons.md)
 - [Lesson students, class reminders and feedback](lesson-students.md)
