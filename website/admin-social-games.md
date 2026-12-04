@@ -49,6 +49,8 @@ Paid is a record for the organiser only. It does not create an invoice, revenue,
 | **Reminder sent** | Already reminded for this game |
 | **No valid WhatsApp number** | Edit the player under **Players** first |
 
+If you **Edit** the game's date, time or venue after sending reminders, every player goes back to **Reminder not sent** so you can send the new details. Changing only fees, player limit or notes keeps them as sent.
+
 </details>
 
 <details>
