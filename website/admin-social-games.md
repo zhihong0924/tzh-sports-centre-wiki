@@ -12,9 +12,13 @@ Open the step you need. Screenshots use fictional players.
 
 **Games → New game.** The date starts on the next weekly game without a game yet, and times, fees, player limit, level and venue fill in from the weekly schedule. Change anything you need, then **Create game**.
 
-Each game has a shorter session and a full session, each with its own fee. **Edit** changes a game later; new fees apply only to players who have not paid. **Cancel game** can be undone with **Restore**. **Delete** appears only while a game has no players.
+Each game has a shorter session and a full session, each with its own fee. **Edit** changes a game later; new fees apply only to players who have not paid. **Cancel game** can be undone with **Restore**. **Delete** appears only while a game has no players. Cancelling and deleting ask you to confirm first.
 
 ![New game filled in from the weekly schedule](../images/social-games/new-game-desktop.jpg)
+
+**Same game next week:** open a game and choose **Duplicate**. The date moves one week on (or the next free week), with the same time, fees and venue. **Create game** adds all its players as **Joined** and unpaid, with no reminders or feedback sent. Archived players are left out.
+
+![Duplicate a game for next week](../images/social-games/duplicate-desktop.jpg)
 
 </details>
 
@@ -26,6 +30,10 @@ Every player has a member account, so their name and WhatsApp number are the sam
 If nobody matches, choose **Create account for "…"**, enter their name, WhatsApp number (with country code) and level, then **Create account & add**. This creates a member account for them. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
 
 Players are reused for every game, so their history and feedback follow them. You can add players past the player limit; the count turns orange.
+
+To take someone off a game, choose **×** on their row, then **Remove player**. Their account and history stay. A player who has paid or has a feedback link can't be removed; set them to **Cancelled** instead.
+
+![Confirm before removing a player](../images/social-games/remove-player-desktop.jpg)
 
 </details>
 
@@ -41,7 +49,7 @@ Paid is a record for the organiser only. It does not create an invoice, revenue,
 <details>
 <summary><strong>4 · Send reminders before the game</strong></summary>
 
-**Send reminders (n)** opens each player in turn. Choose the **Message language**, check or edit the message, then the green **Open WhatsApp** button and send it. Come back and choose **Mark as sent & next**, or **Skip**. Opening WhatsApp does not record anything.
+**Send reminders (n)** opens each player in turn. Choose the **Message language**, check or edit the message, then the green **Open WhatsApp** button and send it. Come back and choose **Mark as sent & next**. Opening WhatsApp does not record anything. To stop, close the window; next time it offers only the players not yet marked sent.
 
 ![Reminder ready to open in WhatsApp](../images/social-games/reminder-desktop.jpg)
 
@@ -84,7 +92,7 @@ The **Feedback** tab lists the latest answers; filter by **Too easy**, **About r
 <details>
 <summary><strong>7 · Change the message wording</strong></summary>
 
-Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose **Social game reminder** or **Social game feedback**. Edit each language and **Save**. The feedback message must keep the feedback link.
+In a game, choose **Edit reminder wording** or **Edit feedback wording** under the send button, or open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose **Social game reminder** or **Social game feedback**. Edit each language and **Save**. The feedback message must keep the feedback link.
 
 ![Social game feedback wording](../images/social-games/wording-desktop.jpg)
 
