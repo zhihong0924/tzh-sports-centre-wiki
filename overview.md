@@ -31,7 +31,7 @@ Sign in, then open [Admin Dashboard](https://tzhsports.vercel.app/admin). Its sh
 | Edit lesson, social game and fee reminder WhatsApp wording | [WhatsApp reminder messages](website/lesson-reminders.md) |
 | Create lessons, enroll students, record attendance and settle fees | [Lesson Management](website/admin-lessons.md) |
 | See student details, send today's class reminder or ask for class feedback | [Lesson students](website/lesson-students.md) |
-| Run social games: players, attendance, paid, reminders and feedback (awaiting deployment) | [Social games admin](website/admin-social-games.md) |
+| Run social games: players, attendance, paid, reminders and feedback | [Social games admin](website/admin-social-games.md) |
 | Arrange lessons at an external venue without a centre court | [Off-site lessons](website/offsite-lessons.md) |
 | Review a student's account or reconcile historical records | [Student Accounts and audits](website/student-accounts.md) |
 | Assign coaches and complete Foundation, Level and Skill Tree reviews | [Player Development](website/player-development.md) |

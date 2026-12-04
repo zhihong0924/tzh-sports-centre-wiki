@@ -24,7 +24,7 @@
 - [WhatsApp reminder messages](lesson-reminders.md)
 - [Lesson Management](admin-lessons.md)
 - [Lesson students, class reminders and feedback](lesson-students.md)
-- [Social games: players, attendance, reminders and feedback](admin-social-games.md) (awaiting deployment)
+- [Social games: players, attendance, reminders and feedback](admin-social-games.md)
 - [Off-site lessons](offsite-lessons.md)
 - [Student Accounts and audits](student-accounts.md)
 - [Player Development](player-development.md)

@@ -1,6 +1,6 @@
 # Social games: players, attendance, reminders and feedback · quick guide
 
-**Administrator** · Awaiting deployment
+**Administrator**
 [Open Admin → Social Games](https://tzhsports.vercel.app/admin/social-games)
 
 Open the step you need. Screenshots use fictional players.
