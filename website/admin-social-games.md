@@ -21,7 +21,7 @@ Each game has a shorter session and a full session, each with its own fee. **Edi
 <details>
 <summary><strong>2 · Add players</strong></summary>
 
-In the game, type a name or phone number in **Add a player**, then select a saved player or a member account. For someone new, choose **New player**, enter their name, WhatsApp number (with country code) and level, then **Add to game**.
+In the game, type a name or phone number in **Add a player**, then choose **+ Add** next to a saved player or member account. For someone new, choose **New player**, enter their name, WhatsApp number (with country code) and level, then **Add to game**.
 
 Saved players are reused for every game, so their history and feedback follow them. If the name and number already exist, the search switches to that player so you can add them instead. You can add players past the player limit; the count turns orange.
 
@@ -30,7 +30,7 @@ Saved players are reused for every game, so their history and feedback follow th
 <details>
 <summary><strong>3 · Record attendance and payment</strong></summary>
 
-For each player choose **Attendance** (**Joined**, **Attended**, **No-show**, **Cancelled**) and the **Session**. Choose **Mark paid RMxx** when they pay; it turns green. Once the game starts, **Mark everyone attended** records all joined players at once.
+For each player choose **Attendance** (**Joined**, **Attended**, **No-show**, **Cancelled**) and the **Session**. Choose **Mark paid RMxx** when they pay; it turns green with a tick. Choose it again to undo. Once the game starts, **Mark everyone attended (n)** records all joined players at once.
 
 Paid is a record for the organiser only. It does not create an invoice, revenue, points or a receipt.
 
@@ -39,7 +39,7 @@ Paid is a record for the organiser only. It does not create an invoice, revenue,
 <details>
 <summary><strong>4 · Send reminders before the game</strong></summary>
 
-**Send reminders (n)** opens each player in turn. Choose the **Message language**, check or edit the message, then **Open WhatsApp** and send it. Come back and choose **Mark as sent & next**, or **Skip**. Opening WhatsApp does not record anything.
+**Send reminders (n)** opens each player in turn. Choose the **Message language**, check or edit the message, then the green **Open WhatsApp** button and send it. Come back and choose **Mark as sent & next**, or **Skip**. Opening WhatsApp does not record anything.
 
 ![Reminder ready to open in WhatsApp](../images/social-games/reminder-desktop.jpg)
 
@@ -71,7 +71,7 @@ Answers appear on the player's row in the game, with their games played, no-show
 
 ![Feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
 
-The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. **Players** shows each player's details and recent games.
+The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Click the game date on an answer to open that game. **Players** shows each player's details and recent games.
 
 ![Feedback tab filtered by level fit](../images/social-games/feedback-tab-desktop.jpg)
 
