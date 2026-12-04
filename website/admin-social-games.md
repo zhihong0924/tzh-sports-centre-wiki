@@ -27,7 +27,7 @@ Each game has a shorter session and a full session, each with its own fee. **Edi
 
 Every player has a member account, so their name and WhatsApp number are the same as in **Admin → Users**. In the game, type a name or phone number in **Add a player**, then choose **+ Add** next to the person. Accounts that have never played show **First social game**.
 
-If nobody matches, choose **Create account for "…"**, enter their name, WhatsApp number (with country code) and level, then **Create account & add**. This creates a member account for them. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
+If nobody matches, choose **Create account for "…"**, enter their name, WhatsApp number (with country code) and level, then **Create account & add**. The account is created when the player is successfully added. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
 
 Players are reused for every game, so their history and feedback follow them. You can add players past the player limit; the count turns orange.
 
@@ -42,14 +42,16 @@ To take someone off a game, choose **×** on their row, then **Remove player**. 
 
 For each player choose **Attendance** (**Joined**, **Attended**, **No-show**, **Cancelled**) and the **Session**. Choose **Mark paid RMxx** when they pay; it turns green with a tick. Choose it again to undo. Once the game starts, **Mark everyone attended (n)** records all joined players at once.
 
-Paid is a record for the organiser only. It does not create an invoice, revenue, points or a receipt.
+Clearing **Paid** brings back the current session fee. Paid is a record for the organiser only. It does not create an invoice, revenue, points or a receipt.
 
 </details>
 
 <details>
 <summary><strong>4 · Send reminders before the game</strong></summary>
 
-**Send reminders (n)** opens each player in turn. Choose the **Message language**, check or edit the message, then the green **Open WhatsApp** button and send it. Come back and choose **Mark as sent & next**. Opening WhatsApp does not record anything. To stop, close the window; next time it offers only the players not yet marked sent.
+**Send reminders (n)** opens each player in turn. Choose the **Message language**, check or edit the message, then the green **Open WhatsApp** button and send it. Come back and choose **Mark as sent & next**. Opening WhatsApp does not record anything. If the game details or player’s contact changed while the reminder was open, close and reopen it to get the updated draft. To stop, close the window; next time it offers only the players not yet marked sent.
+
+![Reminder closed to sending after the game details change](../images/social-games/stale-reminder-desktop.jpg)
 
 ![Reminder ready to open in WhatsApp](../images/social-games/reminder-desktop.jpg)
 
