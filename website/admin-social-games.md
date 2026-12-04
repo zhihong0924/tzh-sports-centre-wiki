@@ -21,9 +21,11 @@ Each game has a shorter session and a full session, each with its own fee. **Edi
 <details>
 <summary><strong>2 · Add players</strong></summary>
 
-In the game, type a name or phone number in **Add a player**, then choose **+ Add** next to a saved player or member account. For someone new, choose **New player**, enter their name, WhatsApp number (with country code) and level, then **Add to game**.
+Every player has a member account, so their name and WhatsApp number are the same as in **Admin → Users**. In the game, type a name or phone number in **Add a player**, then choose **+ Add** next to the person. Accounts that have never played show **First social game**.
 
-Saved players are reused for every game, so their history and feedback follow them. If the name and number already exist, the search switches to that player so you can add them instead. You can add players past the player limit; the count turns orange.
+If nobody matches, choose **Create account for "…"**, enter their name, WhatsApp number (with country code) and level, then **Create account & add**. This creates a member account for them. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
+
+Players are reused for every game, so their history and feedback follow them. You can add players past the player limit; the count turns orange.
 
 </details>
 
@@ -73,7 +75,7 @@ Answers appear on the player's row in the game, with their games played, no-show
 
 ![Feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
 
-The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Click the game date on an answer to open that game. **Players** shows each player's details and recent games.
+The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
 
 ![Feedback tab filtered by level fit](../images/social-games/feedback-tab-desktop.jpg)
 
