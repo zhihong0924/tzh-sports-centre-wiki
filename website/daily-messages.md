@@ -2,7 +2,7 @@
 
 **Role:** Administrator · **Page:** [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders)
 
-Everything due today sits in four tabs. Each tab shows how many messages are ready. The page opens on **Courts** (awaiting deployment; until then it opens on **Lessons**, with Courts last).
+Everything due today sits in four tabs. Each tab shows how many messages are ready. The page opens on **Courts**.
 
 | Tab | Messages |
 |---|---|
