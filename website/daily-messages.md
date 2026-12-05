@@ -2,12 +2,13 @@
 
 **Role:** Administrator · **Page:** [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders)
 
-Everything due today sits in three tabs. Each tab shows how many messages are ready.
+Everything due today sits in four tabs. Each tab shows how many messages are ready.
 
 | Tab | Messages |
 |---|---|
 | **Lessons** | Class reminders (classes today), lesson feedback (last 7 days), lesson fee CSV tool at the bottom |
 | **Social games** | Game reminders (games today), game feedback (last 7 days) |
+| **Courts** | Court booking reminders (bookings today), court booking feedback (last 7 days), feedback received *(awaiting deployment)* |
 | **Stringing** | Payment reminders, ready for pickup, paid confirmations, feedback requests, restring reminders |
 
 Feedback and other after-the-event messages stay on the page for 7 days.
@@ -57,9 +58,32 @@ Messages open in the customer's saved language. If the wording needs a detail th
 </details>
 
 <details>
-<summary>4. Change the wording</summary>
+<summary>4. Court booking reminders and feedback (awaiting deployment)</summary>
 
-Click **Edit wording** on a tab, choose the message and language, edit, then **Save**. Saving does not send anything. Stringing feedback wording shows a warning if you remove the feedback link. Use **Insert Feedback link** to put it back. Closing with unsaved changes asks first.
+Open the **Courts** tab. Each customer gets one message per day listing all their courts and times, for members and guests, one-off and recurring bookings.
+
+| Section | Shows |
+|---|---|
+| Court booking reminders today | Customers booked today, until their last booking starts. If the booking changes after you sent it, the row shows **Booking changed since the reminder** so you can send again. |
+| Court booking feedback | Booking days in the last 7 days, once the customer's last booking has ended |
+| Feedback received | The latest replies with star ratings and comments |
+
+Guests have no account: to fix a guest's number, correct it on the booking in **Schedule**.
+
+![Courts tab with reminders, a changed booking and a guest without a number](../images/daily-messages/courts-desktop.jpg)
+
+The customer opens the feedback link, rates **Overall**, **Court condition** and **Cleanliness** (1–5 stars) and can add a comment. No login is needed and they can reply once.
+
+![Court feedback form on a phone](../images/daily-messages/court-feedback-mobile.jpg)
+
+![Feedback received on the Courts tab](../images/daily-messages/court-feedback-received.png)
+
+</details>
+
+<details>
+<summary>5. Change the wording</summary>
+
+Click **Edit wording** on a tab, choose the message and language, edit, then **Save**. Saving does not send anything. Court feedback wording cannot be saved without the feedback link. Stringing feedback wording shows a warning if you remove the feedback link. Use **Insert Feedback link** to put it back. Closing with unsaved changes asks first.
 
 ![Warning below the stringing feedback message](../images/daily-messages/feedback-link-warning.png)
 
