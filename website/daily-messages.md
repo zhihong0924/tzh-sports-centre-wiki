@@ -2,8 +2,6 @@
 
 **Role:** Administrator · **Page:** [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders)
 
-> **Awaiting deployment.** This page replaces the wording cards on WhatsApp Reminders once released. Until then, use [Edit WhatsApp reminder messages](lesson-reminders.md).
-
 Everything due today sits in three tabs. Each tab shows how many messages are ready.
 
 | Tab | Messages |

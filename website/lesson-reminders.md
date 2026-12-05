@@ -2,16 +2,11 @@
 
 **Role:** Administrator. Scheduled sending needs approved server contact hours and WhatsApp setup.
 
-> Awaiting deployment: WhatsApp Reminders becomes a daily send page with **Edit wording** on each tab. See [Send today's WhatsApp messages](daily-messages.md).
-
-Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose a message:
-
-- **Lesson reminder**: sent on the day of class.
-- **Lesson feedback**: sent after class ends.
-- **Lesson fee reminder**: prepared from a CSV and opened in WhatsApp by hand.
-- **Social game reminder** and **Social game feedback**: used by [Social Games](admin-social-games.md).
-
-Each wording card shows **Customised: English** (or the languages you saved) or **Default wording**.
+Open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders), choose
+**Lessons**, then click **Edit wording**. Choose **Lesson reminder** or
+**Lesson feedback** in the editor. For social game wording, use **Edit wording**
+on the **Social games** tab. For the daily sending workflow, see
+[Send today's WhatsApp messages](daily-messages.md).
 
 ## Edit the lesson reminder
 
@@ -25,7 +20,7 @@ Each wording card shows **Customised: English** (or the languages you saved) or 
 
 ![Load latest wording after another administrator saves a change](../images/lesson-reminders/template-conflict.png)
 
-On a phone the cards and editor stack in one column. Your unsaved edits stay while you switch cards or languages on this page.
+On a phone the editor stacks in one column. Unsaved edits stay in the editor while you switch message types or languages.
 
 ![Mobile lesson reminder editor](../images/lesson-reminders/mobile.png)
 
@@ -39,6 +34,6 @@ To send a reminder yourself from the website, see [Lesson students](lesson-stude
 
 ## Prepare lesson fee reminders
 
-Choose **Lesson fee reminder**, or [open it directly](https://tzhsports.vercel.app/admin/reminders?view=fees). Upload or paste the CSV, check the fee message preview, then open each WhatsApp chat by hand. This does not record payments or send automatically.
+Expand **Lesson fee reminder** at the bottom of the **Lessons** tab, or [open it directly](https://tzhsports.vercel.app/admin/reminders?view=fees). Upload or paste the CSV, check the fee message preview, then open each WhatsApp chat by hand. This does not record payments or send automatically.
 
 ![Lesson fee reminder card with CSV preparation](../images/lesson-reminders/fees.png)
