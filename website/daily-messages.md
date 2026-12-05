@@ -8,7 +8,7 @@ Everything due today sits in four tabs. Each tab shows how many messages are rea
 |---|---|
 | **Lessons** | Class reminders (classes today), lesson feedback (last 7 days), lesson fee CSV tool at the bottom |
 | **Social games** | Game reminders (games today), game feedback (last 7 days) |
-| **Courts** | Court booking reminders (bookings today), court booking feedback (last 7 days), feedback received *(awaiting deployment)* |
+| **Courts** | Court booking reminders (bookings today), court booking feedback (last 7 days), feedback received |
 | **Stringing** | Payment reminders, ready for pickup, paid confirmations, feedback requests, restring reminders |
 
 Feedback and other after-the-event messages stay on the page for 7 days.
@@ -58,7 +58,7 @@ Messages open in the customer's saved language. If the wording needs a detail th
 </details>
 
 <details>
-<summary>4. Court booking reminders and feedback (awaiting deployment)</summary>
+<summary>4. Court booking reminders and feedback</summary>
 
 Open the **Courts** tab. Each customer gets one message per day listing all their courts and times, for members and guests, one-off and recurring bookings.
 

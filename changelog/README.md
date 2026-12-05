@@ -4,7 +4,7 @@
 
 | Week (2026) | Changes |
 |---|---|
-| [30 November–6 December](2026-11-30.md) | Lesson students and feedback; court booking messages awaiting deployment; ChatGPT plugin awaiting review |
+| [30 November–6 December](2026-11-30.md) | Lesson students and feedback; court booking messages; ChatGPT plugin awaiting review |
 | [23–29 November](2026-11-23.md) | Website and MCP updates |
 | [16–22 November](2026-11-16.md) | Website and MCP updates |
 | [9–15 November](2026-11-09.md) | Website updates awaiting deployment |
