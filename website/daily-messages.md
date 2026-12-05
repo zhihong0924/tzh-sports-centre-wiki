@@ -68,7 +68,9 @@ Open the **Courts** tab. Each customer gets one message per day listing all thei
 | Court booking feedback | Booking days in the last 7 days, once the customer's last booking has ended |
 | Feedback received | The latest replies with star ratings and comments |
 
-Guests have no account: to fix a guest's number, correct it on the booking in **Schedule**.
+Guests have no account: to fix a guest's number, correct it on the booking in **Schedule**. Their sent messages and feedback link stay with the booking; a reminder already sent is offered again so you can send it to the new number.
+
+If a booking moves to another day, its earlier message stays on the old day and the new day starts unsent.
 
 ![Courts tab with reminders, a changed booking and a guest without a number](../images/daily-messages/courts-desktop.jpg)
 
