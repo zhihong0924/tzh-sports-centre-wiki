@@ -68,13 +68,13 @@ Open the **Courts** tab. Each customer gets one message per day listing all thei
 | Court booking feedback | Booking days in the last 7 days, once the customer's last booking has ended |
 | Feedback received | The latest replies with star ratings and comments |
 
-Guests have no account: to fix a guest's number, correct it on the booking in **Schedule**. Their sent messages and feedback link stay with the booking; a reminder already sent is offered again so you can send it to the new number.
+To correct a guest's number, edit the booking in **Schedule**, then reopen the message to use the new number. A corrected guest number gets a new feedback link. If the booking or recipient changes while a message is open, close the draft and reopen it when prompted.
 
 If a booking moves to another day, its earlier message stays on the old day and the new day starts unsent.
 
 ![Courts tab with reminders, a changed booking and a guest without a number](../images/daily-messages/courts-desktop.jpg)
 
-The customer opens the feedback link, rates **Overall**, **Court condition** and **Cleanliness** (1–5 stars) and can add a comment. No login is needed and they can reply once.
+The feedback link covers the original customer's bookings included when it was prepared. If one of those bookings is reassigned, the old link can become unavailable. The customer opens the feedback link, rates **Overall**, **Court condition** and **Cleanliness** (1–5 stars) and can add a comment. No login is needed and they can reply once.
 
 ![Court feedback form on a phone](../images/daily-messages/court-feedback-mobile.jpg)
 
