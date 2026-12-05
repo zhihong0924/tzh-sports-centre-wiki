@@ -2,13 +2,13 @@
 
 **Role:** Administrator · **Page:** [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders)
 
-Everything due today sits in four tabs. Each tab shows how many messages are ready.
+Everything due today sits in four tabs. Each tab shows how many messages are ready. The page opens on **Courts** (awaiting deployment; until then it opens on **Lessons**, with Courts last).
 
 | Tab | Messages |
 |---|---|
+| **Courts** | Court booking reminders (bookings today), court booking feedback (last 7 days), feedback received |
 | **Lessons** | Class reminders (classes today), lesson feedback (last 7 days), lesson fee CSV tool at the bottom |
 | **Social games** | Game reminders (games today), game feedback (last 7 days) |
-| **Courts** | Court booking reminders (bookings today), court booking feedback (last 7 days), feedback received |
 | **Stringing** | Payment reminders, ready for pickup, paid confirmations, feedback requests, restring reminders |
 
 Feedback and other after-the-event messages stay on the page for 7 days.
@@ -72,7 +72,7 @@ To correct a guest's number, edit the booking in **Schedule**, then reopen the m
 
 If a booking moves to another day, its earlier message stays on the old day and the new day starts unsent.
 
-![Courts tab with reminders, a changed booking and a guest without a number](../images/daily-messages/courts-desktop.jpg)
+![Courts tab with reminders and a guest without a number](../images/daily-messages/courts-desktop.jpg)
 
 The feedback link covers the original customer's bookings included when it was prepared. If one of those bookings is reassigned, the old link can become unavailable. The customer opens the feedback link, rates **Overall**, **Court condition** and **Cleanliness** (1–5 stars) and can add a comment. No login is needed and they can reply once.
 
