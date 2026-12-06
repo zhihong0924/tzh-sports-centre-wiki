@@ -26,9 +26,13 @@ Older trial numbers without a country code show **Country code needs confirmatio
 
 Paste a full number with spaces, such as `+44 7700 900983`, or search its local
 form `07700 900983`. Review the matching name and email before selecting a person.
-This also applies to Student Accounts, Member Activity, stringing customer/member
-search, points and invoice member pickers. Local-number searches may match more
-than one country.
+This also applies to Social Games **Add a player**, Student Accounts, Member
+Activity, stringing customer/member search, points and invoice member pickers.
+Local-number searches may match more than one country.
+
+*Awaiting deployment:* an older account whose number was saved with spaces or
+dashes, such as `+60 12-555 0101`, is also found when you type `0125550101`,
+`+60125550101` or `012-555 0101`.
 
 ![Find an international number using local formatting](../images/phone-numbers/search-mobile.jpg)
 
