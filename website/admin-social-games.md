@@ -81,9 +81,9 @@ The player opens the link on their phone without logging in, rates how much they
 <details>
 <summary><strong>6 · Use feedback to plan games</strong></summary>
 
-Answers appear on the player's row in the game, with their games played, no-shows, average enjoyment and level-fit history.
+Answers appear on the player's row in the game, with their games played, no-shows, average enjoyment and level-fit history. The top of the game counts everyone's answers for **Level fit**, **Waiting time** and **Partner coordination** (for example **Too long ×1**), so you can see at a glance whether the session ran too slowly or players struggled together.
 
-![Feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
+![Answer counts on the game and feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
 
 The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Each answer also shows **Waiting time** and **Partner coordination** (green when fine, amber when worth acting on), and an open game counts them next to **Level fit**. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
 
