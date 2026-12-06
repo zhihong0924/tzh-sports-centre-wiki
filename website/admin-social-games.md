@@ -85,9 +85,9 @@ Answers appear on the player's row in the game, with their games played, no-show
 
 ![Answer counts on the game and feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
 
-The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Each answer also shows **Waiting time** and **Partner coordination** (green when fine, amber when worth acting on), and an open game counts them next to **Level fit**. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
+The **Feedback** tab lists the latest answers. Use the three filter rows (**Level fit**, **Waiting time** and **Partner coordination**) on their own or together: for example **Too easy** with **Too long** shows only players who found the games too easy *and* waited too long. The number beside each choice counts all answers; **Clear filters** shows everything again. *Awaiting deployment:* the waiting-time and partner-coordination filters. Each answer also shows **Waiting time** and **Partner coordination** (green when fine, amber when worth acting on), and an open game counts them next to **Level fit**. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
 
-![Feedback tab filtered by level fit](../images/social-games/feedback-tab-desktop.jpg)
+![Feedback tab with level, waiting time and partner coordination filters](../images/social-games/feedback-tab-desktop.jpg)
 
 </details>
 
