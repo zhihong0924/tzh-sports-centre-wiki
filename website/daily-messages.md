@@ -2,8 +2,6 @@
 
 **Role:** Administrator · **Page:** [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders)
 
-*Sub-tabs: awaiting deployment.*
-
 Everything due today sits in four tabs. The page opens on **Courts**. Inside each tab, a second row of sub-tabs shows one list at a time. Each tab and sub-tab shows how many messages are ready.
 
 | Tab | Sub-tabs |

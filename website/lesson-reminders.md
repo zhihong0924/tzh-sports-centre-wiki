@@ -34,6 +34,6 @@ To send a reminder yourself from the website, see [Lesson students](lesson-stude
 
 ## Prepare lesson fee reminders
 
-Open **Lessons → Fee reminders** (before the sub-tabs are deployed: expand **Lesson fee reminder** at the bottom of the **Lessons** tab), or [open it directly](https://tzhsports.vercel.app/admin/reminders?view=fees). Upload or paste the CSV, check the fee message preview, then open each WhatsApp chat by hand. This does not record payments or send automatically.
+Open **Lessons → Fee reminders**, or [open it directly](https://tzhsports.vercel.app/admin/reminders?view=fees). Upload or paste the CSV, check the fee message preview, then open each WhatsApp chat by hand. This does not record payments or send automatically.
 
 ![Lesson fee reminder card with CSV preparation](../images/lesson-reminders/fees.png)
