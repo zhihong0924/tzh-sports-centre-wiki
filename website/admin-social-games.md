@@ -85,7 +85,7 @@ Answers appear on the player's row in the game, with their games played, no-show
 
 ![Feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
 
-The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Each answer also shows **Waiting time** and **Partner coordination** (green when fine, amber when worth acting on), and an open game counts them next to **Level fit**. Answers sent before these questions were added show neither. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
+The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Each answer also shows **Waiting time** and **Partner coordination** (green when fine, amber when worth acting on), and an open game counts them next to **Level fit**. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
 
 ![Feedback tab filtered by level fit](../images/social-games/feedback-tab-desktop.jpg)
 
