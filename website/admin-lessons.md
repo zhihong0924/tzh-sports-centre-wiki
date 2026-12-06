@@ -55,3 +55,25 @@ entitlements.
 ![Recurring lesson action scope and confirmation on desktop](../images/lesson-scoped-actions-desktop.jpg)
 
 ![Cancellation confirmation on mobile](../images/lesson-scoped-actions-mobile.jpg)
+
+## Cancel one lesson from the Admin Schedule list
+
+**Awaiting deployment.** Role: admin. Open
+[Admin Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons),
+choose the date and find the lesson in the list. Click the red **Cancel lesson**
+button (circle with a cross) at the end of its row.
+
+The window **Cancel this lesson?** names the lesson type, date and time. Click
+**Keep lesson** to leave it unchanged, or **Cancel lesson** to cancel it.
+
+**Expected:** "Lesson cancelled" appears, the lesson leaves the list and its court
+time is free. For a recurring lesson only that date is cancelled; to cancel more
+dates, use **Details** and choose a scope as above.
+
+The same rules as the lesson window apply. If a student has paid, sent a receipt,
+had attendance recorded or holds a replacement credit from the lesson, the window
+shows who and why, for example *Demo Mei has a paid lesson fee for the lesson on
+Sat, 19 Dec 2026, so this change can't be made.* Nothing is cancelled. Sort out
+the fee in Member Fees, or record a centre cancellation in **Attendance**.
+
+![Cancel this lesson? confirmation on the Admin Schedule list](../images/schedule-cancel-lesson-desktop.jpg)
