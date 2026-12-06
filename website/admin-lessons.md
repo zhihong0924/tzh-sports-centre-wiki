@@ -6,14 +6,14 @@
 2. Choose **Create Lesson** or **Create Recurring Lesson**. Enter the schedule and students/assistants. Per-session lessons allow custom duration, fee and capacity; monthly-flat lessons use their configured values. A success message confirms the new lesson. If the date is before today, tick **I'm adding a past lesson on purpose** first, because past lessons are charged too (awaiting deployment).
 3. Click a lesson for settings, notes, students and assistants, then save. After **Save Changes**, choose **This lesson**, **This and upcoming lessons**, or **All lessons**, then **Apply changes**. If other dates in that range have their own time, duration or fee, a yellow note lists them before they are overwritten; choose **This lesson** to keep them (awaiting deployment).
 4. Use **Enrollment** for the selected date to add/remove students. Registered students need the student role; capacity and duplicates are checked. The bin button asks **Remove student from this lesson?** first; choose **Remove student** or **Keep student**. It cannot remove a student who has paid, sent a receipt, has attendance recorded or has replacement history: the message names the student, date and reason, and says "No changes were applied" (awaiting deployment). Settle those through **Member Fees** or **Attendance** instead.
-5. Use **Attendance** once a lesson ends. Record present, eligible absence or absence without replacement; use the distinct centre-cancellation action when the centre caused it. Review the proposed replacement and billing effects.
+5. Use **Attendance** once a lesson ends. Record present, eligible absence or absence without replacement. If the centre cancels a class (before or after it), use **Centre cancelled**: see [Cancel a lesson because of the centre](#cancel-a-lesson-because-of-the-centre).
 6. Work through **Attendance to review** using its period filters. A recorded row leaves the missing-attendance queue; **View account** opens Student Accounts.
 7. Use **Member Fees** to search/sort accounts, open statements, review receipts or record an actually received offline payment. **Use outstanding** fills the current balance; amounts can have at most 2 decimal places (awaiting deployment).
    Use **Students** for student details, today's class reminders and class feedback: see [Lesson students](lesson-students.md).
 
 8. Open [Replacement Tokens](https://tzhsports.vercel.app/admin/replacement-tokens) to find available live tokens or lifetime audit credits. Choose the replacement-booking action, select an eligible future lesson with space, and confirm the free replacement enrollment. Live tokens match the original lesson type and duration; audit credits follow their separate lifetime-credit workflow. Void a live token only after checking the reason.
 
-**Expected:** Schedule, Enrollment and Attendance keep the selected date. Missing attendance is not proof of absence, and billing is based on enrollment. Eligible absence/centre cancellation can issue or restore replacement entitlements while retaining the original billable treatment. Replacement-funded sessions remain free.
+**Expected:** Schedule, Enrollment and Attendance keep the selected date. The address bar keeps the tab and date (for example `?tab=attendance&date=2026-12-19`), so a refresh or a shared link opens the same view; without a date the page opens on today in Malaysia time. On a phone, a small arrow at the right of the tabs shows there are more tabs to swipe to (awaiting deployment). Missing attendance is not proof of absence, and billing is based on enrollment. Eligible absence/centre cancellation can issue or restore replacement entitlements while retaining the original billable treatment. Replacement-funded sessions remain free.
 
 For recurring lesson-fee payments and automatic loyalty awards, follow [Recurring payments and points](recurring-payments-points.md#recurring-lessons).
 
@@ -74,6 +74,30 @@ The same rules as the lesson window apply. If a student has paid, sent a receipt
 had attendance recorded or holds a replacement credit from the lesson, the window
 shows who and why, for example *Demo Mei has a paid lesson fee for the lesson on
 Sat, 19 Dec 2026, so this change can't be made.* Nothing is cancelled. Sort out
-the fee in Member Fees, or record a centre cancellation in **Attendance**.
+the fee in Member Fees, or, if the centre is cancelling the class, click **Open
+Attendance for this date** in the same window and use **Centre cancelled**.
 
 ![Cancel this lesson? confirmation on the Admin Schedule list](../images/schedule-cancel-lesson-desktop.jpg)
+
+## Cancel a lesson because of the centre
+
+**Awaiting deployment.** Role: admin. Use this when the centre cancels a class,
+for example bad weather or the coach is unavailable, including classes students
+have already paid for.
+
+1. Open [Lesson Management → Attendance](https://tzhsports.vercel.app/admin/lesson-fees?tab=attendance)
+   and choose the date (or follow **Open Attendance for this date** from the
+   Admin Schedule cancel window).
+2. On the lesson, click **Centre cancelled**.
+3. Read **Centre cancel this lesson?**. It names the lesson, date and time and
+   lists what happens: registered students are still charged and each gets a
+   replacement credit (a student who booked with a credit gets it back instead),
+   guests are removed with no charge, and the court time is released.
+4. Click **Centre cancel lesson**, or **Keep lesson** to leave it unchanged.
+
+**Expected:** "Lesson centre cancelled" appears with the number of replacement
+credits issued and returned. The lesson leaves the day's list, each registered
+student's attendance shows Centre cancelled, and their replacement credit
+appears under Replacement Tokens. The action is recorded in the admin audit log.
+
+![Centre cancel this lesson? confirmation in Attendance](../images/centre-cancel-lesson-desktop.jpg)
