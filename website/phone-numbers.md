@@ -30,9 +30,10 @@ This also applies to Social Games **Add a player**, Student Accounts, Member
 Activity, stringing customer/member search, points and invoice member pickers.
 Local-number searches may match more than one country.
 
-*Awaiting deployment:* an older account whose number was saved with spaces or
+An older account whose number was saved with spaces or
 dashes, such as `+60 12-555 0101`, is also found when you type `0125550101`,
-`+60125550101` or `012-555 0101`.
+`+60125550101` or `012-555 0101`. If a `+60` search misses an older number
+saved in local format, search with the full local number starting with `0`.
 
 ![Find an international number using local formatting](../images/phone-numbers/search-mobile.jpg)
 
