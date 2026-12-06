@@ -76,7 +76,6 @@ If a booking moves to another day, its earlier message stays on the old day and 
 
 ![Courts tab with its three sub-tabs, reminders listing one court and time per line](../images/daily-messages/courts-desktop.jpg)
 
-*Grouping by day: awaiting deployment.*
 
 ![Court feedback requests in day blocks, newest day open](../images/daily-messages/court-feedback-by-date-desktop.jpg)
 
