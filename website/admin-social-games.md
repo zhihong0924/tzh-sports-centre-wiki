@@ -72,7 +72,7 @@ After the game ends, **Ask for feedback (n)** works the same way. Each player ge
 
 ![Feedback request with the private link](../images/social-games/feedback-request-desktop.jpg)
 
-The player opens the link on their phone without logging in, rates how much they enjoyed it, says whether the games were too easy, about right or too hard, and can name who they want to play with or against.
+The player opens the link on their phone without logging in, rates how much they enjoyed it, says whether the games were too easy, about right or too hard, how long they waited between games (too long, about right or too short) and how well they worked with their partners (poor, OK or good), and can name who they want to play with or against. All four rating questions must be answered before sending. *Awaiting deployment:* the waiting-time and partner-coordination questions.
 
 ![Player feedback form on a phone](../images/social-games/feedback-form-mobile.jpg)
 
@@ -85,7 +85,7 @@ Answers appear on the player's row in the game, with their games played, no-show
 
 ![Feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
 
-The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
+The **Feedback** tab lists the latest answers; filter by **Too easy**, **About right** or **Too hard** to find players who need different games. Each answer also shows **Waiting time** and **Partner coordination** (green when fine, amber when worth acting on), and an open game counts them next to **Level fit**. Answers sent before these questions were added show neither. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
 
 ![Feedback tab filtered by level fit](../images/social-games/feedback-tab-desktop.jpg)
 
