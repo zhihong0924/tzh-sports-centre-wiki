@@ -66,15 +66,15 @@ Open the **Courts** tab. Each customer gets one message per day listing all thei
 
 | Sub-tab | Shows |
 |---|---|
-| **Reminders** | Customers booked today, until their last booking starts. If the booking changes after you sent it, the row shows **Booking changed since the reminder** so you can send again. |
-| **Feedback requests** | Booking days in the last 7 days, once the customer's last booking has ended. Each customer shows one court and time per line (for example **Court 1 6–7pm**, then **Court 2 7–8pm**); back-to-back bookings on the same court show as one time. One block per booking day, newest first. Only the newest day with messages to send is open; tap a day to open or close it. Each day has its own **Send (n)** for that day only; the number is how many are ready. A grey **n can't send** means some rows on that day need a fix first; open the day to see why. **Send (n)** at the top sends every day in turn. |
+| **Reminders** | Customers booked today, until their last booking starts. Today's date shows once above the list, and each customer shows one court and time per line (back-to-back bookings on one court show as one time). If the booking changes after you sent it, the row shows **Booking changed since the reminder** so you can send again. |
+| **Feedback requests** | Booking days in the last 7 days, once the customer's last booking has ended. Each customer shows one court and time per line, as on **Reminders**. One block per booking day, newest first. Only the newest day with messages to send is open; tap a day to open or close it. Each day has its own **Send (n)** for that day only; the number is how many are ready. A grey **n can't send** means some rows on that day need a fix first; open the day to see why. **Send (n)** at the top sends every day in turn. |
 | **Feedback received** | The latest replies with star ratings and comments |
 
 To correct a guest's number, edit the booking in **Schedule**, then reopen the message to use the new number. A corrected guest number gets a new feedback link. If the booking or recipient changes while a message is open, close the draft and reopen it when prompted.
 
 If a booking moves to another day, its earlier message stays on the old day and the new day starts unsent.
 
-![Courts tab with its three sub-tabs](../images/daily-messages/courts-desktop.jpg)
+![Courts tab with its three sub-tabs, reminders listing one court and time per line](../images/daily-messages/courts-desktop.jpg)
 
 *Grouping by day: awaiting deployment.*
 
