@@ -68,8 +68,6 @@ Guests booked without an account cannot have a number saved here.
 <details>
 <summary>4. Social game reminders and feedback requests</summary>
 
-> Awaiting deployment: these changes to social game messages are not on the live site yet.
-
 **Social games → Reminders** lists players in today's games. Today's date shows once above the list, and each player shows the game time and venue, for example **9pm–12am · Demo Hall**.
 
 **Social games → Feedback requests** lists games that ended in the last 7 days, one block per game day, newest first.
