@@ -45,7 +45,13 @@ Guests booked without an account cannot have a number saved here.
 </details>
 
 <details>
-<summary>3. Lesson feedback requests</summary>
+<summary>3. Lesson reminders and feedback requests</summary>
+
+> Awaiting deployment: showing the date once on lesson reminders is not on the live site yet.
+
+**Lessons → Reminders** lists today's classes. Today's date shows once above the list, and each student shows the class time and lesson type, for example **6–7pm · Small Group Kids**.
+
+![Lesson reminders with today's date shown once](../images/daily-messages/lesson-reminders-desktop.jpg)
 
 **Lessons → Feedback requests** lists classes that ended in the last 7 days, one block per class day, newest first. Each student shows the class time and lesson type, for example **6–7pm · Small Group Kids**.
 
