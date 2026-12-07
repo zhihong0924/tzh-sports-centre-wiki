@@ -47,8 +47,6 @@ Guests booked without an account cannot have a number saved here.
 <details>
 <summary>3. Lesson feedback requests</summary>
 
-> Awaiting deployment: day blocks for lesson feedback are not on the live site yet.
-
 **Lessons → Feedback requests** lists classes that ended in the last 7 days, one block per class day, newest first. Each student shows the class time and lesson type, for example **6–7pm · Small Group Kids**.
 
 1. Only the newest day with messages to send is open; tap a day to open or close it.

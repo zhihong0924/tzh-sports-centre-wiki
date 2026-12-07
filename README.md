@@ -6,7 +6,7 @@
 
 | Week (2026) | Changes |
 |---|---|
-| [7–13 December](changelog/2026-12-07.md) | Lesson feedback day blocks (awaiting deployment) |
+| [7–13 December](changelog/2026-12-07.md) | Lesson feedback day blocks |
 | [30 November–6 December](changelog/2026-11-30.md) | Daily WhatsApp send page and sub-tabs; lesson students and feedback; social games admin; ChatGPT plugin awaiting review |
 | [23–29 November](changelog/2026-11-23.md) | Website and MCP updates |
 | [16–22 November](changelog/2026-11-16.md) | Website and MCP updates |
