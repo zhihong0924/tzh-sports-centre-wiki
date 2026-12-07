@@ -45,7 +45,26 @@ Guests booked without an account cannot have a number saved here.
 </details>
 
 <details>
-<summary>3. Stringing messages</summary>
+<summary>3. Lesson feedback requests</summary>
+
+> Awaiting deployment: day blocks for lesson feedback are not on the live site yet.
+
+**Lessons → Feedback requests** lists classes that ended in the last 7 days, one block per class day, newest first. Each student shows the class time and lesson type, for example **6–7pm · Small Group Kids**.
+
+1. Only the newest day with messages to send is open; tap a day to open or close it.
+2. Click that day's **Send (n)** to send only that day's students. The number is how many are ready.
+3. A grey **n can't send** means some students on that day need a fix first, usually **Add number**.
+
+**Send (n)** at the top still sends every day in turn.
+
+![Lesson feedback requests in day blocks, newest day open](../images/daily-messages/lesson-feedback-by-date-desktop.jpg)
+
+![Lesson feedback day blocks on a phone](../images/daily-messages/lesson-feedback-by-date-mobile.jpg)
+
+</details>
+
+<details>
+<summary>4. Stringing messages</summary>
 
 | Sub-tab | Shows |
 |---|---|
@@ -60,7 +79,7 @@ Messages open in the customer's saved language. If the wording needs a detail th
 </details>
 
 <details>
-<summary>4. Court booking reminders and feedback</summary>
+<summary>5. Court booking reminders and feedback</summary>
 
 Open the **Courts** tab. Each customer gets one message per day listing all their courts and times, for members and guests, one-off and recurring bookings.
 
@@ -90,7 +109,7 @@ The feedback link covers the original customer's bookings included when it was p
 </details>
 
 <details>
-<summary>5. Change the wording</summary>
+<summary>6. Change the wording</summary>
 
 Click **Edit wording** on a tab. It opens on the message for the sub-tab you are on. Choose the message and language, edit, then **Save**. Saving does not send anything. Court feedback wording cannot be saved without the feedback link. Stringing feedback wording shows a warning if you remove the feedback link. Use **Insert Feedback link** to put it back. Closing with unsaved changes asks first.
 
