@@ -98,8 +98,6 @@ Answers appear on the player's row in the game, with their games played, no-show
 
 The **Feedback** tab lists the latest answers. Use the four filter rows (**Level fit**, **Waiting time**, **Partners and opponents** and **Evenly matched**) on their own or together: for example **Too easy** with **Too long** shows only players who found the games too easy *and* waited too long. The number beside each choice counts all answers. If the search fails, select **Try again**. **Clear filters** shows every response again. Answers are green when fine and amber when worth acting on. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
 
-Answers sent before the new form keep their enjoyment stars, partner coordination and partner preference, and still show them.
-
 ![Feedback tab with level, waiting time, partners and evenly matched filters](../images/social-games/feedback-tab-desktop.jpg)
 
 </details>
