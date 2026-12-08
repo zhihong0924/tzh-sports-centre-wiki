@@ -72,7 +72,18 @@ After the game ends, **Ask for feedback (n)** works the same way. Each player ge
 
 ![Feedback request with the private link](../images/social-games/feedback-request-desktop.jpg)
 
-The player opens the link on their phone without logging in, rates how much they enjoyed it, says whether the games were too easy, about right or too hard, how long they waited between games (too long, about right or too short) and how well they worked with their partners (poor, OK or good), and can name who they want to play with or against. All four rating questions must be answered before sending.
+*New feedback form: awaiting deployment.*
+
+The player opens the link on their phone without logging in and picks one card for each of four questions:
+
+| Question | Choices |
+|---|---|
+| 对局强度 · Game intensity | 偏轻松 · 刚刚好 · 偏吃力 |
+| 轮场等待 · Waiting for a court | 偏短 · 刚刚好 · 偏长 |
+| 搭档与对手的变化 · Partners and opponents | 大多相同 · 偶尔更换 · 经常更换 |
+| 双方实力是否接近？ · Evenly matched? | 多数接近 · 一半接近 · 少数接近 |
+
+They can add what they'd most like changed next time, then tap **提交反馈**. All four questions must be answered before sending. The form opens in the WhatsApp message's language; **EN / 中文 / BM** at the top switches it.
 
 ![Player feedback form on a phone](../images/social-games/feedback-form-mobile.jpg)
 
@@ -81,13 +92,15 @@ The player opens the link on their phone without logging in, rates how much they
 <details>
 <summary><strong>6 · Use feedback to plan games</strong></summary>
 
-Answers appear on the player's row in the game, with their games played, no-shows, average enjoyment and level-fit history. The top of the game counts everyone's answers for **Level fit**, **Waiting time** and **Partner coordination** (for example **Too long ×1**), so you can see at a glance whether the session ran too slowly or players struggled together.
+Answers appear on the player's row in the game, with their games played, no-shows and level-fit history. The top of the game counts everyone's answers for **Level fit**, **Waiting time**, **Partners and opponents** and **Evenly matched** (for example **Too long ×1**), so you can see at a glance whether the session ran too slowly or the sides were uneven.
 
 ![Answer counts on the game and feedback on a player's row](../images/social-games/roster-feedback-desktop.jpg)
 
-The **Feedback** tab lists the latest answers. Use the three filter rows (**Level fit**, **Waiting time** and **Partner coordination**) on their own or together: for example **Too easy** with **Too long** shows only players who found the games too easy *and* waited too long. The number beside each choice counts all answers. Matching responses appear when the search finishes. If it fails, select **Try again**. **Clear filters** shows every response again. Each answer also shows **Waiting time** and **Partner coordination** (green when fine, amber when worth acting on), and an open game counts them next to **Level fit**. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
+The **Feedback** tab lists the latest answers. Use the four filter rows (**Level fit**, **Waiting time**, **Partners and opponents** and **Evenly matched**) on their own or together: for example **Too easy** with **Too long** shows only players who found the games too easy *and* waited too long. The number beside each choice counts all answers. If the search fails, select **Try again**. **Clear filters** shows every response again. Answers are green when fine and amber when worth acting on. Click the game date on an answer to open that game. **Players** shows each player's details and recent games. **Edit** there changes their name and number on their account too.
 
-![Feedback tab with level, waiting time and partner coordination filters](../images/social-games/feedback-tab-desktop.jpg)
+Answers sent before the new form keep their enjoyment stars, partner coordination and partner preference, and still show them.
+
+![Feedback tab with level, waiting time, partners and evenly matched filters](../images/social-games/feedback-tab-desktop.jpg)
 
 </details>
 
