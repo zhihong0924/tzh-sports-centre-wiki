@@ -72,8 +72,6 @@ After the game ends, **Ask for feedback (n)** works the same way. Each player ge
 
 ![Feedback request with the private link](../images/social-games/feedback-request-desktop.jpg)
 
-*New feedback form: awaiting deployment.*
-
 The player opens the link on their phone without logging in and picks one card for each of four questions:
 
 | Question | Choices |
