@@ -2,8 +2,6 @@
 
 **Role:** Administrator · **Page:** [Approvals](https://tzhsports.vercel.app/admin/approvals)
 
-> Awaiting deployment.
-
 Four tabs hold what is waiting for an admin. The page opens on **Court bookings**. Each tab shows how many items are waiting, and the counts update every minute and after every action.
 
 | Tab | What you do there |
