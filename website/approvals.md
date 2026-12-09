@@ -4,34 +4,23 @@
 
 > Awaiting deployment.
 
-Four tabs hold what is waiting for an admin. Each tab shows how many items are waiting, and the counts update every minute and after every action.
+Four tabs hold what is waiting for an admin. The page opens on **Court bookings**. Each tab shows how many items are waiting, and the counts update every minute and after every action.
 
 | Tab | What you do there |
 |---|---|
-| **Trial requests** | Contact new enquiries and update their status |
 | **Court bookings** | **Booking receipts** (one-off bookings) · **Recurring receipts** (recurring bookings) |
-| **Shop** | Approve or reject order receipts |
 | **Stringing requests** | Receive requested rackets |
+| **Shop** | Approve or reject order receipts |
+| **Trial requests** | Contact new enquiries and update their status |
 
-Each tab uses the same buttons and confirmations as its usual page (Trial Requests, Schedule, Shop, Stringing), and those pages still work. The admin bell opens this page for these items.
+Each tab uses the same buttons and confirmations as its usual page (Schedule, Stringing, Shop, Trial Requests), and those pages still work. The admin bell opens this page for these items.
 
-The page link keeps the tab, so you can bookmark it, for example [Court bookings → Recurring receipts](https://tzhsports.vercel.app/admin/approvals?tab=courts&section=recurring).
+The page link keeps the tab, so you can bookmark it, for example [Court bookings → Recurring receipts](https://tzhsports.vercel.app/admin/approvals?section=recurring).
 
 ![Court bookings tab on Booking receipts](../images/approvals/court-receipts-desktop.jpg)
 
 <details>
-<summary>1. Contact a new trial request</summary>
-
-1. Open **Trial requests**. It opens on **New**.
-2. Message the customer from their WhatsApp number.
-3. Change the status to **Contacted** (or **Trial Scheduled** with a date, time and court) and click **Save**.
-
-The request leaves the **New** list and the count goes down.
-
-</details>
-
-<details>
-<summary>2. Approve a court booking receipt</summary>
+<summary>1. Approve a court booking receipt</summary>
 
 1. Open **Court bookings** → **Booking receipts**.
 2. Check the receipt, then click the green tick and confirm.
@@ -41,10 +30,22 @@ Approving confirms the booking, marks it paid and awards the member's points. Ap
 </details>
 
 <details>
-<summary>3. Approve a recurring booking receipt</summary>
+<summary>2. Approve a recurring booking receipt</summary>
 
 1. Open **Court bookings** → **Recurring receipts**. The list opens on **Receipt pending**.
 2. Expand the customer, click **Review receipt**, check it and click **Approve**.
+
+</details>
+
+<details>
+<summary>3. Receive a requested racket</summary>
+
+1. Open **Stringing requests**. Each request shows the racket, the customer and the string they chose.
+2. Click **Receive racket**. The string fee is filled in from **Strings & prices**; change it if needed, add grommets if needed, check the received date and click **Receive racket**.
+
+The job moves to the stringing workspace as received.
+
+![Stringing requests tab on a phone](../images/approvals/stringing-requests-mobile.jpg)
 
 </details>
 
@@ -59,13 +60,12 @@ Approving confirms the order and awards its points.
 </details>
 
 <details>
-<summary>5. Receive a requested racket</summary>
+<summary>5. Contact a new trial request</summary>
 
-1. Open **Stringing requests** and click **Receive racket**.
-2. Enter the string fee (and grommets if needed), check the received date and click **Receive racket**.
+1. Open **Trial requests**. It opens on **New**.
+2. Message the customer from their WhatsApp number.
+3. Change the status to **Contacted** (or **Trial Scheduled** with a date, time and court) and click **Save**.
 
-The job moves to the stringing workspace as received.
-
-![Stringing requests tab on a phone](../images/approvals/stringing-requests-mobile.jpg)
+The request leaves the **New** list and the count goes down.
 
 </details>
