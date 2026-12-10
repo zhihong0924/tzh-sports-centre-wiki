@@ -7,7 +7,7 @@ Four tabs hold what is waiting for an admin. The page opens on **Court bookings*
 | Tab | What you do there |
 |---|---|
 | **Court bookings** | **Booking receipts** (one-off bookings) · **Recurring receipts** (recurring bookings) |
-| **Stringing requests** | Receive requested rackets |
+| **Stringing requests** | **Requests** (receive requested rackets) · **Pickup schedule** (rackets due for pickup each day) |
 | **Shop** | Approve or reject order receipts |
 | **Trial requests** | Contact new enquiries and update their status |
 
@@ -50,7 +50,20 @@ The job moves to the stringing workspace as received.
 </details>
 
 <details>
-<summary>4. Approve a shop order</summary>
+<summary>4. Check today's racket pickups</summary>
+
+1. Open **Stringing requests**, then **Pickup schedule**. It opens on today and shows each racket due for pickup, with its customer, string, payment and status.
+2. Use the arrows, the date box or **Today** to change the day.
+3. Change a racket's status, click **Mark Paid**, **Edit** its pickup or open **Messages**, just as on the Stringing page.
+
+Pickup schedule has no waiting count. *This tab is awaiting deployment.*
+
+![Pickup schedule tab on a computer](../images/approvals/stringing-pickups-desktop.jpg)
+
+</details>
+
+<details>
+<summary>5. Approve a shop order</summary>
 
 1. Open **Shop**.
 2. Check the receipt, add an optional note, click **Approve** and confirm.
@@ -60,7 +73,7 @@ Approving confirms the order and awards its points.
 </details>
 
 <details>
-<summary>5. Contact a new trial request</summary>
+<summary>6. Contact a new trial request</summary>
 
 1. Open **Trial requests**. It opens on **New**.
 2. Message the customer from their WhatsApp number.
