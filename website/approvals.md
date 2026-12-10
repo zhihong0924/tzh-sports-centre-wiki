@@ -13,6 +13,8 @@ Four tabs hold what is waiting for an admin. The page opens on **Court bookings*
 
 Each tab uses the same buttons and confirmations as its usual page (Schedule, Stringing, Shop, Trial Requests), and those pages still work. The admin bell opens this page for these items.
 
+Every list looks the same: a title with its waiting count, a one-line description, status buttons such as **Pending Review** or **New**, then the items. **Refresh** at the top of the page reloads every list; on Schedule, Stringing, Shop and Trial Requests each list has its own refresh icon instead. *This layout is awaiting deployment.*
+
 The page link keeps the tab, so you can bookmark it, for example [Court bookings → Recurring receipts](https://tzhsports.vercel.app/admin/approvals?section=recurring).
 
 ![Court bookings tab on Booking receipts](../images/approvals/court-receipts-desktop.jpg)
