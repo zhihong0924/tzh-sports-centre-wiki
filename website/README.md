@@ -18,6 +18,7 @@
 ## Administrator and staff
 
 - [Admin languages](admin-language.md)
+- [Create a customer account while choosing a user](create-account-from-pickers.md) (awaiting deployment)
 
 - [Court operations](admin-courts.md)
 - [Recurring payments and points](recurring-payments-points.md)
