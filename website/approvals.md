@@ -13,7 +13,7 @@ Four tabs hold what is waiting for an admin. The page opens on **Court bookings*
 
 Each tab uses the same buttons and confirmations as its usual page (Schedule, Stringing, Shop, Trial Requests), and those pages still work. The admin bell opens this page for these items.
 
-Every list looks the same: a title with its waiting count, a one-line description, status buttons such as **Pending Review** or **New**, then the items. **Refresh** at the top of the page reloads every list; on Schedule, Stringing, Shop and Trial Requests each list has its own refresh icon instead. *This layout is awaiting deployment.*
+Every list looks the same: a title with its waiting count, a one-line description, status buttons such as **Pending Review** or **New**, then the items. **Refresh** at the top of the page reloads every list; on Schedule, Stringing, Shop and Trial Requests each list has its own refresh icon instead.
 
 The page link keeps the tab, so you can bookmark it, for example [Court bookings → Recurring receipts](https://tzhsports.vercel.app/admin/approvals?section=recurring).
 
@@ -56,7 +56,7 @@ The job moves to the stringing workspace as received.
 2. Use the arrows, the date box or **Today** to change the day.
 3. Change a racket's status, click **Mark Paid**, **Edit** its pickup or open **Messages**, just as on the Stringing page.
 
-Pickup schedule has no waiting count. *This tab is awaiting deployment.*
+Pickup schedule has no waiting count.
 
 ![Pickup schedule tab on a computer](../images/approvals/stringing-pickups-desktop.jpg)
 
