@@ -61,11 +61,11 @@ to be selected. Correct the search and choose a result to enable Save.
 
 **Add stringing → select a member → enter the racket name and tension.** Choose a model and colour from **String**. The catalogue price fills **String fee (RM)** and can be adjusted. Choose a **Grommet type** by its pack quantity and price, then enter the number used to calculate the fee.
 
-Open **Pickup schedule (optional)** to enter a date only without using a slot, or choose **Show pickup slots** and select a 30-minute slot. Leave the date blank to save as **Unscheduled**. Select **Save**.
+Open **Pickup schedule (optional)** and enter a **Date**, then any **Time (optional)**, such as 5:45 PM. Staff times never use a customer pickup slot, so they can fall outside published slots. Leave the date blank to save as **Unscheduled**. Select **Save**.
 
 ![Grommet pack price and calculated fee when adding stringing](../images/stringing/admin-grommet-pack-price.jpg)
 
-![Staff fee fields and date-only pickup](../images/stringing/staff-price-and-pickup-edit.jpg)
+![Staff pickup at any time](../images/admin-quality/stringing-staff-pickup-time.jpg)
 
 ![Saved date-only pickup on a phone](../images/stringing/staff-date-only-saved.jpg)
 
@@ -84,9 +84,9 @@ separate columns. Use **View feedback** on the customer header to read all their
 responses, with racket details and service dates. Use **Message** on a row to prepare a message
 for that job; opening the composer does not send it. Open **Details** for that specific job; **Edit stringing**
 can correct its racket name while it is unpaid and open.
-**Edit stringing** opens pickup automatically when a date is saved. Use **Show pickup slots** to choose a replacement, **Clear pickup time** to keep the date, or clear the date to remove pickup timing.
+**Edit stringing** opens pickup automatically when a date is saved. Change the date or time, use **Clear pickup time** to keep the date only, or clear the date to remove pickup timing.
 
-**Set or change timing later:** open **Details → … → Edit dates**, update the date or select a slot and **Save**. Paid open jobs can be rescheduled here. For a collected or cancelled job, keep the original time or make a date-only correction. A blank received date keeps the recorded date.
+**Set or change timing later:** open **Details → … → Edit dates**, update the date or time and **Save**. Paid open jobs can be rescheduled here. For a collected or cancelled job, keep the original time or make a date-only correction. A blank received date keeps the recorded date.
 
 For paid or completed jobs, use **Details → … → Edit**, enter the
 correct racket/string names and a reason, then **Save correction**. The change

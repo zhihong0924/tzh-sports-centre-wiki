@@ -3,8 +3,6 @@
 **Administrator**
 [Open the Admin Dashboard](https://tzhsports.vercel.app/admin)
 
-Awaiting deployment.
-
 When the customer you search for has no account, create it in place. You don't need to leave for **Admin → Users**. Screenshots use fictional customers.
 
 **Every user search works the same way:**
@@ -53,7 +51,7 @@ When a result already has the number, choose it. No create link appears.
 <details>
 <summary><strong>4. Assign a guest booking to a registered user</strong></summary>
 
-**Admin → Schedule → All Recurring Bookings → open a guest's booking → Assign to Registered User.** Search, or create the account, then choose **Assign User**.
+**Admin → Schedule → All Recurring Bookings → Assign User** on a guest's row. Search, or create the account, then choose **Assign User**.
 
 ![Create the account for a guest booking](../images/create-account/assign-registered-user.jpg)
 

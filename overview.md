@@ -21,7 +21,10 @@ Choose a task below. Each guide contains the page link, steps and expected resul
 
 ## Administrator and staff website
 
-Sign in, then open [Admin Dashboard](https://tzhsports.vercel.app/admin). Its shortcuts are grouped by task; recently opened tools move toward the top. Admin actions also appear in the navbar bell. A count leaves the bell when the underlying action is resolved.
+Sign in, then open [Admin Dashboard](https://tzhsports.vercel.app/admin). Its shortcuts are grouped by task; recently opened tools move toward the top. Type in **Search tools** (for example, *string* or *invoice*) to show only matching tools; clear the box or press Escape to see them all again.
+
+![Search tools on the Admin Dashboard](images/admin-quality/dashboard-search.jpg)
+ Admin actions also appear in the navbar bell. A count leaves the bell when the underlying action is resolved.
 
 | What you want to do | Guide |
 |---|---|

@@ -3,7 +3,10 @@
 [← Overview](../overview.md) · **Who:** Administrators
 
 1. Open [Lesson Management](https://tzhsports.vercel.app/admin/lesson-fees). **Schedule** shows concrete lessons with court, time, fee and student count.
-2. Choose **Create Lesson** or **Create Recurring Lesson**. Enter the schedule and students/assistants. Per-session lessons allow custom duration, fee and capacity; monthly-flat lessons use their configured values. A success message confirms the new lesson. If the date is before today, tick **I'm adding a past lesson on purpose** first, because past lessons are charged too.
+2. Choose **Create Lesson** or **Create Recurring Lesson**. Enter the schedule and students/assistants. Per-session lessons allow custom duration, fee and capacity; monthly-flat lessons use their configured values. A success message confirms the new lesson. If the date is before today, tick **I'm adding a past lesson on purpose** first, because past lessons are charged too. On [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons), **Recurring Lessons** groups the series by start month; the current month opens first.
+
+   ![Recurring lessons grouped by start month](../images/admin-quality/recurring-lessons-month-sections.jpg)
+
 3. Click a lesson for settings, notes, students and assistants, then save. After **Save Changes**, choose **This lesson**, **This and upcoming lessons**, or **All lessons**, then **Apply changes**. A series save shows a warning about customized dates in scope, even when you only edit notes; choose **This lesson** to keep them.
 
    ![Series confirmation warning about a customized lesson date](../images/lesson-series-save-warning.jpg)
