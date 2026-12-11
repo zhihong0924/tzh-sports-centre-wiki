@@ -120,7 +120,7 @@ Status changes do not send WhatsApp or record payment.
 <details>
 <summary><strong>5 · Daily routine</strong></summary>
 
-- **Timetable → Today:** work through pickups; “-” means unscheduled.
+- **Timetable → Today:** work through pickups; “-” means unscheduled. The same daily list is on [Approvals](approvals.md) → **Stringing requests → Pickup schedule** (awaiting deployment).
 - Use **Mark Paid** for unpaid jobs; paid jobs show their invoice link.
 - Update status as work finishes; use **Messages** for customer updates.
 - Check **Feedback** for replies and **Follow-ups** for due reminders.
