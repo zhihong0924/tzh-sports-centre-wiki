@@ -11,7 +11,7 @@
 
    ![Day filter set to Monday](../images/admin-quality/recurring-bookings-day-filter.jpg)
 
-5. Click a recurring timetable block. Choose **Change time** or **Cancel booking**, then pick **This occurrence**, **This and upcoming occurrences**, or **All occurrences** and confirm. See [Cancel a recurring booking](#cancel-a-recurring-booking).
+5. Click a recurring timetable block. Choose **Change Time** or **Cancel**, then pick **This occurrence**, **This and upcoming occurrences**, or **All occurrences** and confirm. See [Cancel a recurring booking](#cancel-a-recurring-booking).
 6. Use renewal/deactivation or selected bulk actions as needed. Renewals create a new unpaid cycle. **Assign User** links the latest active guest cycle to a chosen account; it does not transfer older history or backfill points.
 
 **Expected:** Conflicts and operating-hours checks can prevent saving. Deactivation stops the rule; cancelling one occurrence affects the selected date/scope. Review scope and payment state before confirming.
@@ -30,7 +30,7 @@ For receipt approval, counter settlement and automatic loyalty awards, follow [R
 
 **Awaiting deployment.** [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings), administrators.
 
-1. Click the recurring block on the timetable, then **Cancel booking**.
+1. Click the recurring block on the timetable, then **Cancel**.
 2. Choose what to cancel:
 
    | Choice | Cancels |
@@ -39,9 +39,9 @@ For receipt approval, counter settlement and automatic loyalty awards, follow [R
    | **This and upcoming occurrences** | That date and every later date |
    | **All occurrences** | Every date of the booking; past dates also leave the schedule |
 
-3. Click **Cancel Booking**. The court time becomes free and the member gets a cancellation email.
+3. Check the dates listed under the choices, then click **Cancel Booking**. For more than one date, confirm with **Yes, Cancel These Dates** or **Yes, Cancel All Dates**. The court time becomes free and the member gets a cancellation email.
 
-![Cancel booking with the three choices](../images/schedule-cancel/recurring-cancel-scopes.jpg)
+![Cancelling all dates, with the dates listed and the confirmation](../images/schedule-cancel/recurring-cancel-scopes.jpg)
 
 **Paid bookings:** no refund is made automatically and points and invoices do not change. The member is asked to collect the refund at the counter. After refunding, open the booking's **Occurrences** (or **Cancelled dates** under **Past Recurring Bookings**) and click **Mark Refunded** for that date. Unpaid bookings have nothing to refund.
 
