@@ -28,7 +28,7 @@ For receipt approval, counter settlement and automatic loyalty awards, follow [R
 
 ## Check who booked
 
-**Awaiting deployment.** [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings), administrators.
+[Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings), administrators.
 
 Click any booking on the timetable, one-off or recurring. The card at the top shows:
 
