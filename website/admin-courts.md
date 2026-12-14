@@ -41,6 +41,8 @@ For receipt approval, counter settlement and automatic loyalty awards, follow [R
 
 3. Check the dates listed under the choices, then click **Cancel Booking**. For more than one date, confirm with **Yes, Cancel These Dates** or **Yes, Cancel All Dates**. The court time becomes free and the member gets a cancellation email.
 
+Only today and later dates can be cancelled. If you open a past day, the dialog says the date has passed.
+
 ![Cancelling all dates, with the dates listed and the confirmation](../images/schedule-cancel/recurring-cancel-scopes.jpg)
 
 **Paid bookings:** no refund is made automatically and points and invoices do not change. The member is asked to collect the refund at the counter. After refunding, open the booking's **Occurrences** (or **Cancelled dates** under **Past Recurring Bookings**) and click **Mark Refunded** for that date. Unpaid bookings have nothing to refund.
