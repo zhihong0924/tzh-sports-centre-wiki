@@ -6,6 +6,7 @@
 
 | Week (2026) | Changes |
 |---|---|
+| [14–20 December](changelog/2026-12-14.md) | Check who booked from the timetable; clearer Change Time / Cancel switch |
 | [7–13 December](changelog/2026-12-07.md) | Approvals page; lesson and social game message updates; admin tool search; create accounts while choosing a user; staff pickups at any time; recurring lists by month; cancel recurring bookings from the timetable |
 | [30 November–6 December](changelog/2026-11-30.md) | Daily WhatsApp send page and sub-tabs; lesson students and feedback; social games admin; ChatGPT plugin awaiting review |
 | [23–29 November](changelog/2026-11-23.md) | Website and MCP updates |
