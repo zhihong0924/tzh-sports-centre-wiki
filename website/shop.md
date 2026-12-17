@@ -24,7 +24,7 @@ Press **Escape** or tap **×** before placing the order to return without reserv
 <details>
 <summary><strong>2 · Check when to collect</strong></summary>
 
-Open **My Orders** and check the status. After approval, choose **Invoice** or [download the PDF in My Invoices](payments-invoices.md#download-invoice).
+Open **My Orders** and check the status. Each order shows a short reference, such as **#K7M2Q9X4**, and when you placed it. Emails about the order use the same reference. After approval, choose **Invoice** or [download the PDF in My Invoices](payments-invoices.md#download-invoice).
 
 | Status | What to do |
 |---|---|
@@ -33,7 +33,7 @@ Open **My Orders** and check the status. After approval, choose **Invoice** or [
 | **Ready for collection** | Visit the counter during the displayed hours. |
 | **Collected** | Staff have recorded the handover. |
 
-![Examples of preparing, ready and collected orders](../images/schedule-collection/my-orders.png)
+![Ready and preparing orders with their references](../images/schedule-collection/my-orders.png)
 
 Collect at **SK Saint Xavier Ayer Itam, Jalan Sekolah La Salle, 11400 Ayer Itam, Penang**. Check today’s hours before you travel.
 

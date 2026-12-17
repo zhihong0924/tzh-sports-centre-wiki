@@ -49,9 +49,9 @@ The job moves to the stringing workspace as received.
 2. Use the arrows, the date box or **Today** to change the day.
 3. Change a racket's status, click **Mark Paid**, **Edit** its pickup or open **Messages**, just as on the Stringing page.
 
-**Time** shows the pickup time in Malaysia. A dash (—) means no specific time was entered. A date-only pickup still appears on that day.
+**Time** shows the pickup time in Malaysia, such as **6:00 PM**. A dash (—) means no specific time was entered. A date-only pickup still appears on that day.
 
-![A date-only pickup and an 18:00 pickup](../images/schedule-collection/pickup-time.png)
+![A date-only pickup and a 6:00 PM pickup](../images/schedule-collection/pickup-time.png)
 
 </details>
 
@@ -60,7 +60,7 @@ The job moves to the stringing workspace as received.
 <details>
 <summary>5. Approve a shop order and record collection</summary>
 
-1. Open [Shop](https://tzhsports.vercel.app/admin/approvals?tab=shop). Check the receipt and amount. To accept it, add any note, click **Approve** and confirm. This records payment and awards the member’s points once.
+1. Open [Shop](https://tzhsports.vercel.app/admin/approvals?tab=shop). Each order shows a short reference, such as **#K7M2Q9X4**, and when it was placed. Check the receipt and amount. To accept it, add any note, click **Approve** and confirm. This records payment and awards the member’s points once.
 2. In **In progress**, find the order marked **Preparing for collection**. When the items are ready at the counter, click **Mark ready for collection**.
 3. Verify the customer and hand over the items. Click **Mark as collected**. The order moves to **Completed**.
 

@@ -122,7 +122,7 @@ Status changes do not send WhatsApp or record payment.
 <details>
 <summary><strong>5 · Daily routine</strong></summary>
 
-- Open **Timetable → Today**. **Time** shows the pickup time in Malaysia. A dash (—) means no time was entered. A date-only pickup stays on the selected day.
+- Open **Timetable → Today**. **Time** shows the pickup time in Malaysia, such as **6:00 PM**. A dash (—) means no time was entered. A date-only pickup stays on the selected day.
 - The [Approvals pickup schedule](approvals.md#pickup-time) shows the same list.
 - Use **Mark Paid** for unpaid jobs. Paid jobs show their invoice link.
 - Update status as work finishes and use **Messages** for customer updates.

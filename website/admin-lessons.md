@@ -22,11 +22,11 @@ For external venues or times outside centre hours, see [Off-site lessons](offsit
 <details>
 <summary><strong>2 · Find a recurring lesson</strong></summary>
 
-In **Schedule → Lessons → Recurring Lessons**, choose **Day** and **Enrollment payment**. Use **Search** for a lesson type, court, venue, repeat pattern, time or note. For example, try Sunday, **Member fees** and “Footwork”.
+In **Schedule → Lessons → Recurring Lessons**, choose **Day** and **Enrollment payment**. Use **Search** for a student’s name or phone number, a lesson type, court, venue, repeat pattern, time or note. For example, try Sunday, **Member fees** and “Demo Mei”.
 
 **Member fees** means the student is billed separately. A series with different enrollment types can appear under several filters. Expand the series to check individual dates. Changing filters clears hidden selections.
 
-![Sunday series filtered by Member fees and Footwork](../images/schedule-collection/recurring-lessons.png)
+![Sunday series filtered by Member fees and a student name](../images/schedule-collection/recurring-lessons.png)
 
 </details>
 
