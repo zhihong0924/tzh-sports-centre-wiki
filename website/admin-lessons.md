@@ -1,109 +1,114 @@
 # Lesson Management
 
-[← Overview](../overview.md) · **Who:** Administrators
+**Administrator** · [Lesson Management](https://tzhsports.vercel.app/admin/lesson-fees) · [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons)
 
-1. Open [Lesson Management](https://tzhsports.vercel.app/admin/lesson-fees). **Schedule** shows concrete lessons with court, time, fee and student count.
-2. Choose **Create Lesson** or **Create Recurring Lesson**. Enter the schedule and students/assistants. Per-session lessons allow custom duration, fee and capacity; monthly-flat lessons use their configured values. A success message confirms the new lesson. If the date is before today, tick **I'm adding a past lesson on purpose** first, because past lessons are charged too. On [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons), **Recurring Lessons** groups the series by start month; the current month opens first.
+The recurring filters, drag controls and cancellation updates are awaiting deployment.
 
-   ![Recurring lessons grouped by start month](../images/admin-quality/recurring-lessons-month-sections.jpg)
+<details>
+<summary><strong>1 · Create a lesson</strong></summary>
 
-3. Click a lesson for settings, notes, students and assistants, then save. After **Save Changes**, choose **This lesson**, **This and upcoming lessons**, or **All lessons**, then **Apply changes**. A series save shows a warning about customized dates in scope, even when you only edit notes; choose **This lesson** to keep them.
-
-   ![Series confirmation warning about a customized lesson date](../images/lesson-series-save-warning.jpg)
-
-4. Use **Enrollment** for the selected date to add/remove students. Registered students need the student role; capacity and duplicates are checked. The bin button asks **Remove student from this lesson?** first; choose **Remove student** or **Keep student**. It cannot remove a student who has paid, sent a receipt, has attendance recorded or has replacement history: the message names the student, date and reason, and says "No changes were applied". Settle those through **Member Fees** or **Attendance** instead.
-5. Use **Attendance** once a lesson ends. Record present, eligible absence or absence without replacement. If the centre cancels a class (before or after it), use **Centre cancelled**: see [Cancel a lesson because of the centre](#cancel-a-lesson-because-of-the-centre).
-6. Work through **Attendance to review** using its period filters. A recorded row leaves the missing-attendance queue; **View account** opens Student Accounts.
-7. Use **Member Fees** to search/sort accounts, open statements, review receipts or record an actually received offline payment. **Use outstanding** fills the current balance; the minimum payment is RM0.01 and amounts can have at most 2 decimal places.
-   Use **Students** for student details, today's class reminders and class feedback: see [Lesson students](lesson-students.md).
-
-8. Open [Replacement Tokens](https://tzhsports.vercel.app/admin/replacement-tokens) to find available live tokens or lifetime audit credits. Choose the replacement-booking action, select an eligible future lesson with space, and confirm the free replacement enrollment. Live tokens match the original lesson type and duration; audit credits follow their separate lifetime-credit workflow. Void a live token only after checking the reason.
-
-**Expected:** Schedule, Enrollment and Attendance keep the selected date. The address bar keeps the tab and date (for example `?tab=attendance&date=2026-12-19`), so a refresh or a shared link opens the same view and date even on a device set to a different time zone; without a date the page opens on today in Malaysia time. On a phone, a small arrow at the right of the tabs shows there are more tabs to swipe to. Missing attendance is not proof of absence, and billing is based on enrollment. Eligible absence/centre cancellation can issue or restore replacement entitlements while retaining the original billable treatment. Replacement-funded sessions remain free.
-
-For recurring lesson-fee payments and automatic loyalty awards, follow [Recurring payments and points](recurring-payments-points.md#recurring-lessons).
-
-![Lesson management workspace](../images/features/lesson-management.png)
-
-![Attendance review](../images/features/attendance.png)
+1. In **Lesson Management → Schedule**, choose a date. **Schedule**, **Enrollment** and **Attendance** keep that date when you switch or refresh. On a phone, swipe the tabs for more options.
+2. Choose **Create Lesson** or **Create Recurring Lesson**. Add the time, venue, students and assistants. Per-session lessons allow custom duration, fee and capacity. Monthly-flat lessons use their configured values.
+3. Check the fee and save. Past lessons also incur charges, so tick **I'm adding a past lesson on purpose** only if the date is correct.
 
 ![One-off lesson creation](../images/features/lesson-create.png)
 
+For external venues or times outside centre hours, see [Off-site lessons](offsite-lessons.md).
+
+</details>
+
+<a id="find-recurring-lessons"></a>
+
+<details>
+<summary><strong>2 · Find a recurring lesson</strong></summary>
+
+In **Schedule → Lessons → Recurring Lessons**, choose **Day** and **Enrollment payment**. Use **Search** for a lesson type, court, venue, repeat pattern, time or note. For example, try Sunday, **Member fees** and “Footwork”.
+
+**Member fees** means the student is billed separately. A series with different enrollment types can appear under several filters. Expand the series to check individual dates. Changing filters clears hidden selections.
+
+![Sunday series filtered by Member fees and Footwork](../images/schedule-collection/recurring-lessons.png)
+
+</details>
+
+<a id="move-a-lesson"></a>
+
+<details>
+<summary><strong>3 · Move one lesson</strong></summary>
+
+1. Open **Schedule → Lessons** for today or a future date. Drag the dotted handle of a scheduled lesson within its court. Release at **Start at** or tap the handle to choose a time.
+2. Check the time, then choose **Save Time** or **Back**.
+
+Only this session moves. The date, court, duration and fee stay the same. A dashed preview needs a scheduled lesson first. A paid enrollment or a linked receipt can prevent a time change.
+
+![Dashed start guide below a lesson on Court 2](../images/schedule-collection/move-lesson.png)
+
+</details>
+
+<a id="apply-an-action-to-a-recurring-series"></a>
+
+<details>
+<summary><strong>4 · Edit a lesson or cancel several dates</strong></summary>
+
+Click the lesson in **Lesson Management → Schedule** or **Schedule → Lessons**.
+
+- To edit settings, notes, students or assistants, click **Save Changes**. Check the warning about customized dates, choose **This lesson**, **This and upcoming lessons** or **All lessons**, then **Apply changes**. **Back to editing** keeps your draft.
+- To cancel, click **Cancel Lesson**, choose the scope and click **Confirm cancellation**. This discards unsaved edits. Cancelling upcoming or all lessons stops new sessions for that series.
+
+Check the dates first. One conflict or protected record blocks the whole action. Apply the [counter refund steps](#cancel-one-lesson-from-the-admin-schedule-list) for any paid dates.
+
+![Lesson scope and confirmation](../images/lesson-scoped-actions-desktop.jpg)
+
+</details>
+
+<a id="cancel-one-lesson-from-the-admin-schedule-list"></a>
+
+<details>
+<summary><strong>5 · Cancel a lesson and handle a counter refund</strong></summary>
+
+1. Open [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons). Pick the date and click **Cancel lesson** at the end of the row.
+2. Check the lesson, date and time. Choose **Keep lesson** to go back or **Cancel lesson** to release that court time. For a recurring lesson, only this date is cancelled.
+3. If paid, handle the refund at the counter. The website keeps the payment history, points and invoices unchanged. It issues no automatic refund or replacement credit.
+
+![Single lesson cancellation and counter refund instructions](../images/schedule-collection/cancel-lesson.png)
+
+An unresolved receipt, attendance, replacement credit, recorded revenue or accrued salary can block cancellation. Read the reason before trying again.
+
+</details>
+
+<a id="cancel-a-lesson-because-of-the-centre"></a>
+
+<details>
+<summary><strong>6 · Cancel a class and issue replacement credits</strong></summary>
+
+Use this separate option when the centre cancels a class and registered students should keep the charge and get a replacement.
+
+1. Open [Attendance](https://tzhsports.vercel.app/admin/lesson-fees?tab=attendance) and choose the date.
+2. Click **Centre cancelled**, check the lesson and choose **Centre cancel lesson** or **Keep lesson**.
+
+The court is released. Registered students get a replacement credit or their original credit back. Guests leave without a charge. The confirmation shows the credits issued and returned.
+
+![Centre cancellation confirmation in Attendance](../images/centre-cancel-lesson-desktop.jpg)
+
+</details>
+
+<details>
+<summary><strong>7 · Manage students, attendance and fees</strong></summary>
+
+- **Enrollment** → add students for the selected date. Registered students need the student role. Use the bin button and **Remove student** or **Keep student**. A payment, receipt, attendance record or replacement history can prevent removal.
+- **Attendance** → after the lesson, record present, eligible absence or absence without replacement. Use **Attendance to review** and **View account** for missing records. Billing follows enrollment.
+- **Member Fees** → review statements and receipts. For money received offline, enter the amount or **Use outstanding** for the balance. Confirm only after payment. The minimum is RM0.01.
+
+![Attendance review](../images/features/attendance.png)
+
+See [Lesson students](lesson-students.md) for reminders and feedback, and [Recurring payments and points](recurring-payments-points.md#recurring-lessons) for payments.
+
+</details>
+
+<details>
+<summary><strong>8 · Book a replacement</strong></summary>
+
+Open [Replacement Tokens](https://tzhsports.vercel.app/admin/replacement-tokens). Choose a live token or lifetime audit credit, select an eligible future lesson with space and confirm. Live tokens match the original type and duration. Replacement-funded sessions remain free.
+
 ![Replacement administration](../images/features/replacements-admin.png)
 
-For external venues and times outside centre operating hours, see [Off-site lessons](offsite-lessons.md).
-
-
-## Apply an action to a recurring series
-
-**Awaiting deployment.** Open [Lesson Management → Schedule](https://tzhsports.vercel.app/admin/lesson-fees),
-choose the date and click the lesson. The same window is available from
-[Admin Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons).
-
-Make your changes to settings, notes, students or assistants, then click **Save
-Changes**. The window asks **Apply changes to which lessons?** Choose **This
-lesson**, **This and upcoming lessons**, or **All lessons**, then click **Apply
-changes**. **Back to editing** keeps your unsaved work. Each prompt requires a
-fresh choice. Unrelated students and occurrence-specific assistants are kept.
-
-To cancel instead, click **Cancel Lesson**. Choose the scope in **Cancel which
-lessons?**, then click **Confirm cancellation**.
-This releases the affected court times and keeps history. Cancelling upcoming or
-all lessons also stops the series from generating more sessions; earlier lessons
-remain when you choose upcoming. Cancellation does not save other pending edits.
-
-If any lesson is full, conflicts or has protected payment, attendance, replacement
-or salary history, the whole action is rejected. Nothing is partially saved.
-Review the error and reopen a stale window before retrying. No refund or replacement
-credit is created here; use **Attendance** for centre cancellations with replacement
-entitlements.
-
-![Recurring lesson action scope and confirmation on desktop](../images/lesson-scoped-actions-desktop.jpg)
-
-![Cancellation confirmation on mobile](../images/lesson-scoped-actions-mobile.jpg)
-
-## Cancel one lesson from the Admin Schedule list
-
-**Awaiting deployment.** Role: admin. Open
-[Admin Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons),
-choose the date and find the lesson in the list. Click the red **Cancel lesson**
-button (circle with a cross) at the end of its row.
-
-The window **Cancel this lesson?** names the lesson type, date and time. Click
-**Keep lesson** to leave it unchanged, or **Cancel lesson** to cancel it.
-
-**Expected:** "Lesson cancelled" appears, the lesson leaves the list and its court
-time is free. For a recurring lesson only that date is cancelled; to cancel more
-dates, use **Details** and choose a scope as above.
-
-The same rules as the lesson window apply. If a student has paid, sent a receipt,
-had attendance recorded or holds a replacement credit from the lesson, the window
-shows who and why, for example *Demo Mei has a paid lesson fee for the lesson on
-Sat, 19 Dec 2026, so this change can't be made.* Nothing is cancelled. Sort out
-the fee in Member Fees, or, if the centre is cancelling the class, click **Open
-Attendance for this date** in the same window and use **Centre cancelled**.
-
-![Cancel this lesson? confirmation on the Admin Schedule list](../images/schedule-cancel-lesson-desktop.jpg)
-
-## Cancel a lesson because of the centre
-
-**Awaiting deployment.** Role: admin. Use this when the centre cancels a class,
-for example bad weather or the coach is unavailable, including classes students
-have already paid for.
-
-1. Open [Lesson Management → Attendance](https://tzhsports.vercel.app/admin/lesson-fees?tab=attendance)
-   and choose the date (or follow **Open Attendance for this date** from the
-   Admin Schedule cancel window).
-2. On the lesson, click **Centre cancelled**.
-3. Read **Centre cancel this lesson?**. It names the lesson, date and time and
-   lists what happens: registered students are still charged and each gets a
-   replacement credit (a student who booked with a credit gets it back instead),
-   guests are removed with no charge, and the court time is released.
-4. Click **Centre cancel lesson**, or **Keep lesson** to leave it unchanged.
-
-**Expected:** "Lesson centre cancelled" appears with the number of replacement
-credits issued and returned. The lesson leaves the day's list, each registered
-student's attendance shows Centre cancelled, and their replacement credit
-appears under Replacement Tokens. The action is recorded in the admin audit log.
-
-![Centre cancel this lesson? confirmation in Attendance](../images/centre-cancel-lesson-desktop.jpg)
+</details>

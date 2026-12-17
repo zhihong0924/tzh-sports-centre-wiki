@@ -2,22 +2,9 @@
 
 **Role:** Administrator · **Page:** [Approvals](https://tzhsports.vercel.app/admin/approvals)
 
-Four tabs hold what is waiting for an admin. The page opens on **Court bookings**. Each tab shows how many items are waiting, and the counts update every minute and after every action.
+The new search, pickup time display and shop collection steps are awaiting deployment.
 
-| Tab | What you do there |
-|---|---|
-| **Court bookings** | **Booking receipts** (one-off bookings) · **Recurring receipts** (recurring bookings) |
-| **Stringing requests** | **Requests** (receive requested rackets) · **Pickup schedule** (rackets due for pickup each day) |
-| **Shop** | Approve or reject order receipts |
-| **Trial requests** | Contact new enquiries and update their status |
-
-Each tab uses the same buttons and confirmations as its usual page (Schedule, Stringing, Shop, Trial Requests), and those pages still work. The admin bell opens this page for these items.
-
-Every list looks the same: a title with its waiting count, a one-line description, status buttons such as **Pending Review** or **New**, then the items. **Refresh** at the top of the page reloads every list; on Schedule, Stringing, Shop and Trial Requests each list has its own refresh icon instead.
-
-The page link keeps the tab, so you can bookmark it, for example [Court bookings → Recurring receipts](https://tzhsports.vercel.app/admin/approvals?section=recurring).
-
-![Court bookings tab on Booking receipts](../images/approvals/court-receipts-desktop.jpg)
+Choose a tab to see its waiting items. **Refresh** reloads all lists. You can bookmark a specific queue, such as [Recurring receipts](https://tzhsports.vercel.app/admin/approvals?section=recurring).
 
 <details>
 <summary>1. Approve a court booking receipt</summary>
@@ -25,7 +12,11 @@ The page link keeps the tab, so you can bookmark it, for example [Court bookings
 1. Open **Court bookings** → **Booking receipts**.
 2. Check the receipt, then click the green tick and confirm.
 
-Approving confirms the booking, marks it paid and awards the member's points. Approved and rejected receipts stay under **Approved** and **Rejected / Cancelled**.
+Approving confirms payment and awards the member’s points.
+
+To find a previous decision, choose **Approved** or **Rejected / Cancelled**, select a booking month or **All Dates**, then search by name or phone. Check the number under the name.
+
+![Cancelled guest booking found by phone number](../images/schedule-collection/review-cancelled.png)
 
 </details>
 
@@ -41,13 +32,15 @@ Approving confirms the booking, marks it paid and awards the member's points. Ap
 <summary>3. Receive a requested racket</summary>
 
 1. Open **Stringing requests**. Each request shows the racket, the customer and the string they chose.
-2. Click **Receive racket**. The string fee is filled in from **Strings & prices**; change it if needed, add grommets if needed, check the received date and click **Receive racket**.
+2. Click **Receive racket**. The string fee is filled in from **Strings & prices**. Change it if needed, add grommets if needed, check the received date and click **Receive racket**.
 
 The job moves to the stringing workspace as received.
 
 ![Stringing requests tab on a phone](../images/approvals/stringing-requests-mobile.jpg)
 
 </details>
+
+<a id="pickup-time"></a>
 
 <details>
 <summary>4. Check today's racket pickups</summary>
@@ -56,19 +49,24 @@ The job moves to the stringing workspace as received.
 2. Use the arrows, the date box or **Today** to change the day.
 3. Change a racket's status, click **Mark Paid**, **Edit** its pickup or open **Messages**, just as on the Stringing page.
 
-Pickup schedule has no waiting count.
+**Time** shows the pickup time in Malaysia. A dash (—) means no specific time was entered. A date-only pickup still appears on that day.
 
-![Pickup schedule tab on a computer](../images/approvals/stringing-pickups-desktop.jpg)
+![A date-only pickup and an 18:00 pickup](../images/schedule-collection/pickup-time.png)
 
 </details>
 
+<a id="shop-collection"></a>
+
 <details>
-<summary>5. Approve a shop order</summary>
+<summary>5. Approve a shop order and record collection</summary>
 
-1. Open **Shop**.
-2. Check the receipt, add an optional note, click **Approve** and confirm.
+1. Open [Shop](https://tzhsports.vercel.app/admin/approvals?tab=shop). Check the receipt and amount. To accept it, add any note, click **Approve** and confirm. This records payment and awards the member’s points once.
+2. In **In progress**, find the order marked **Preparing for collection**. When the items are ready at the counter, click **Mark ready for collection**.
+3. Verify the customer and hand over the items. Click **Mark as collected**. The order moves to **Completed**.
 
-Approving confirms the order and awards its points.
+![Ready and collected actions for two different orders](../images/schedule-collection/orders-admin.png)
+
+Members can follow progress in [My Orders](shop.md#collect-order). Earlier delivery orders keep their original steps.
 
 </details>
 

@@ -1,29 +1,53 @@
 # Commerce, points, vouchers and promotions
 
-[← Overview](../overview.md) · **Who:** Administrators
+**Administrator** · [Admin Shop](https://tzhsports.vercel.app/admin/shop) · [Overview](../overview.md)
 
-## Shop
+Self-collection for new shop orders is awaiting deployment.
 
-Open [Admin Shop](https://tzhsports.vercel.app/admin/shop). Maintain products, prices, stock and active visibility; assign Item Types and reusable option groups. Text groups list choices; Date groups offer day offsets; Time groups use weekday/weekend pickup windows. Review receipts in **Orders**, confirm approval/rejection, then progress approved orders through packing, shipping and delivery as appropriate.
+<a id="shop"></a>
 
-## Points
+<details>
+<summary><strong>1 · Manage products and orders</strong></summary>
 
-Open [Points Management](https://tzhsports.vercel.app/admin/points). Maintain reusable policies or select members for policy/free-form awards or deductions. Review the calculated change before confirming. Use a reason so the member history explains the adjustment. Paid purchases earn points automatically; do not duplicate those awards manually. MCP supports positive awards only.
+In **Products**, set the price, stock and visibility. Assign **Item Types** and option groups. Text groups list choices, Date groups offer day offsets and Time groups use weekday or weekend pickup windows.
 
-See [Recurring payments and points](recurring-payments-points.md) for the court and lesson payment actions that award points automatically.
+New products show **Self-collection only**. In **Orders**, follow [Approve a shop order and record collection](approvals.md#shop-collection). Orders placed earlier for delivery keep their original steps.
 
-## Vouchers
+![Product card showing stock and self-collection](../images/schedule-collection/product-admin.png)
 
-Open [Vouchers](https://tzhsports.vercel.app/admin/vouchers). Create a template with image/label, assign an active voucher to selected accounts, then check member claims in **Voucher Claims Pending Check**. **Available to claim** supports **Claim for user** at the counter; **Checked history** retains completed claims.
+</details>
 
-## Promotions
+<a id="points"></a>
 
-Open [Membership Promotions](https://tzhsports.vercel.app/admin/membership-promos). Choose **Add Promotion**, upload a desktop image and optional square mobile image, add a caption, and save. Edit, activate/deactivate, reorder or delete slides. Check Home and Memberships for the resulting order; without a mobile image the desktop image is used.
+<details>
+<summary><strong>2 · Award or deduct points</strong></summary>
 
-![Shop administration](../images/features/shop-admin.png)
+Open [Points Management](https://tzhsports.vercel.app/admin/points). Select members and a policy or custom amount. Check the change, enter a reason and confirm. Paid purchases earn points automatically. Avoid awarding them twice. MCP supports positive awards only.
+
+See [Recurring payments and points](recurring-payments-points.md) for court and lesson awards.
+
+![Point award and deduction controls](../images/features/points-admin.png)
+
+</details>
+
+<a id="vouchers"></a>
+
+<details>
+<summary><strong>3 · Issue or check a voucher</strong></summary>
+
+Open [Vouchers](https://tzhsports.vercel.app/admin/vouchers). Create a template with an image and label, assign an active voucher to a member and review claims in **Voucher Claims Pending Check**. Use **Available to claim → Claim for user** at the counter. **Checked history** retains completed claims.
 
 ![Voucher management](../images/features/vouchers-admin.png)
 
+</details>
+
+<a id="promotions"></a>
+
+<details>
+<summary><strong>4 · Update a promotion</strong></summary>
+
+Open [Membership Promotions](https://tzhsports.vercel.app/admin/membership-promos). Choose **Add Promotion**, upload a desktop image and optional square mobile image, add a caption and save. Activate the slide and check Home and Memberships. If no mobile image is provided, the desktop image is used.
+
 ![Promotion management](../images/features/promotions-admin.png)
 
-![Point award and deduction controls](../images/features/points-admin.png)
+</details>

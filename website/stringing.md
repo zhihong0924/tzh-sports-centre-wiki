@@ -3,7 +3,7 @@
 **Administrator**
 [Open Stringing](https://tzhsports.vercel.app/admin/stringing)
 
-Open the step you need. Screenshots use fictional customers.
+The daily pickup time display is awaiting deployment.
 
 For a complete example, follow [one customer visit from request through collection, feedback and follow-up](stringing-complete-visit.md).
 
@@ -117,12 +117,15 @@ Status changes do not send WhatsApp or record payment.
 
 </details>
 
+<a id="pickup-time"></a>
+
 <details>
 <summary><strong>5 · Daily routine</strong></summary>
 
-- **Timetable → Today:** work through pickups; “-” means unscheduled. The same daily list is on [Approvals](approvals.md) → **Stringing requests → Pickup schedule**.
-- Use **Mark Paid** for unpaid jobs; paid jobs show their invoice link.
-- Update status as work finishes; use **Messages** for customer updates.
+- Open **Timetable → Today**. **Time** shows the pickup time in Malaysia. A dash (—) means no time was entered. A date-only pickup stays on the selected day.
+- The [Approvals pickup schedule](approvals.md#pickup-time) shows the same list.
+- Use **Mark Paid** for unpaid jobs. Paid jobs show their invoice link.
+- Update status as work finishes and use **Messages** for customer updates.
 - Check **Feedback** for replies and **Follow-ups** for due reminders.
 
 <a id="record-full-payment"></a>
@@ -134,13 +137,11 @@ Invoice links align with **Mark Paid** in the Payment column.
 **Payment received?** In the timetable Payment column, choose **Mark Paid** →
 review the fees and payment date → confirm full payment. The same button is on
 mobile job cards and in job Details. Confirming records money received and awards
-points; a brief confirmation appears and the row shows its invoice link. Progress
+points. A brief confirmation appears and the row shows its invoice link. Progress
 stays unchanged. Cancel records nothing. If the invoice is unavailable, use
 **Retry invoice**.
 
-![Mark Paid in the timetable Payment column](../images/stringing/timetable-mark-paid-desktop.png)
-
-![Mark Paid on a mobile job card](../images/stringing/timetable-mark-paid-mobile.png)
+![Date-only and timed pickups on a phone](../images/schedule-collection/pickup-mobile.png)
 
 ![Paid jobs show the invoice link](../images/stringing/timetable-paid-invoice-desktop.png)
 

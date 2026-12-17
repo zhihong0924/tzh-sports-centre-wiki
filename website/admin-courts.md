@@ -1,77 +1,104 @@
 # Court operations
 
-[← Overview](../overview.md) · **Who:** Administrators
+**Administrator** · [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings)
 
-1. Open [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings), pick a date and inspect the timetable. Create a one-off booking through its booking-creation control; check the member/guest, court, sport and time before saving. Admin-created settled bookings record payment already received.
-2. In **Court Booking Reviews**, review pending receipts. Check the detail/receipt and displayed points before confirming approval or rejection.
-3. Use **Approved**, **Rejected / Cancelled** and their booking-month filters to find records. For an agreed test booking, open **Details → Edit → Cancel Booking** and review the Yes/No confirmation. Cancellation releases slots, reverses awarded points up to the available balance and records no refund.
-4. In recurring bookings, create a rule with its dates, recurrence, court, time and payment requirement. Expand a member with **View bookings** for rule actions and **Occurrences**. Bookings are grouped by start month (**Starts Dec 2026**, with a count); the current month opens first. Use **Day** to show only the rules that run on, for example, Monday.
+The contact shortcuts, drag controls, review search and month filter are awaiting deployment.
 
-   ![Recurring bookings grouped by start month](../images/admin-quality/recurring-bookings-month-sections.jpg)
+<details>
+<summary><strong>1 · Book a court</strong></summary>
 
-   ![Day filter set to Monday](../images/admin-quality/recurring-bookings-day-filter.jpg)
+1. Pick a date and check **Operating**. If the centre closes at 11 PM, bookings can end at 11 PM. To extend that day, use **Edit Operating Hours** first.
+2. Choose **Add Booking** or **Add Recurring**. Select a member or enter guest details, then check the sport, court and time. For a series, choose the dates, repeat pattern and payment requirement.
+3. Check payment before saving. Mark a booking paid only when you have received the money.
 
-5. Click a recurring timetable block. Check who booked on the card at the top (see [Check who booked](#check-who-booked)), then choose **Change Time** or **Cancel**, then pick **This occurrence**, **This and upcoming occurrences**, or **All occurrences** and confirm. See [Cancel a recurring booking](#cancel-a-recurring-booking).
-6. Use renewal/deactivation or selected bulk actions as needed. Renewals create a new unpaid cycle. **Assign User** links the latest active guest cycle to a chosen account; it does not transfer older history or backfill points.
+A one-off booking normally needs an hour. A [30-minute booking](30-minute-court-bookings.md) fits only between two occupied slots on the same court. Opening and closing boundaries don't count.
 
-**Expected:** Conflicts and operating-hours checks can prevent saving. Deactivation stops the rule; cancelling one occurrence affects the selected date/scope. Review scope and payment state before confirming.
+</details>
 
-**Closing-time selection (awaiting deployment):** Check the schedule's
-**Operating** line before creating a booking. An 11:00 PM close allows
-11:00 PM as the end time, but excludes 11:30 PM and midnight. To book later,
-use **Edit Operating Hours** to extend the selected date's closing time first.
-A midnight close offers 11:00 PM, 11:30 PM and 12:00 AM as end times.
+<a id="check-who-booked"></a>
 
-For receipt approval, counter settlement and automatic loyalty awards, follow [Recurring payments and points](recurring-payments-points.md#recurring-court-bookings).
+<details>
+<summary><strong>2 · Check who booked</strong></summary>
 
-![Approved booking review](../images/2026-10-12-13/booking-reviews.png)
+Click a one-off or recurring block. Check the name, **Member** or **Guest** tag, phone, date, time and payment. Tap the phone number to call.
 
-## Check who booked
+Click a member’s name or **View member activity** to see bookings, lessons and payments. **← Back to schedule** returns to the same day. Guests have no activity page.
 
-[Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings), administrators.
+![Member name, phone and activity link above Change Time](../images/schedule-collection/booking-contact.png)
 
-Click any booking on the timetable, one-off or recurring. The card at the top shows:
+</details>
 
-- the name, with **Member** or **Guest**
-- the phone number (tap to call); **No phone** or **No name** when the booking has none
-- court, **One-off** or the repeat (for example **Every Sunday**), date and time
-- **Paid**, **Unpaid**, **Exempt** or **Cancelled**
+<a id="move-a-booking"></a>
 
-For a member, **View member activity** opens their bookings, lessons and payments. **← Back to schedule** returns to the same day. Guests have no activity page.
+<details>
+<summary><strong>3 · Move a booking to another time</strong></summary>
 
-![One-off booking card with phone and View member activity](../images/schedule-cancel/one-off-booking-card.jpg)
+1. On today’s timetable or a future date, drag the dotted handle on a confirmed booking up or down the same court. Release at the dashed **Start at** line. You can also tap the handle or focus it and press Enter.
+2. Check **New start time**. Click **Save Time** or **Back** to leave the booking unchanged.
 
-## Cancel a recurring booking
+The court, date and duration stay the same. A one-off keeps its charge. For a recurring booking the new time’s rate applies to this date only. To change several dates, click the block and use **Change Time**.
 
-[Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings), administrators.
+![Dashed start guide on Court 1](../images/schedule-collection/move-court.png)
 
-1. Click the recurring block on the timetable, then **Cancel**.
-2. Choose what to cancel:
+![Review the new time before saving](../images/schedule-collection/move-review.png)
 
-   | Choice | Cancels |
-   |---|---|
-   | **This occurrence** | Only the date you clicked |
-   | **This and upcoming occurrences** | That date and every later date |
-   | **All occurrences** | Every date of the booking; past dates also leave the schedule |
+</details>
 
-3. Check the dates listed under the choices, then click **Cancel Booking**. For more than one date, confirm with **Yes, Cancel These Dates** or **Yes, Cancel All Dates**. The court time becomes free. Members get a cancellation email; guests have no account, so no email is sent.
+<a id="review-search"></a>
 
-Only today and later dates can be cancelled. If you open a past day, the dialog says the date has passed.
+<details>
+<summary><strong>4 · Look up an approved, rejected or cancelled booking</strong></summary>
 
-![Cancelling all dates, with the dates listed and the confirmation](../images/schedule-cancel/recurring-cancel-scopes.jpg)
+In **Court Booking Reviews**, choose **Approved** or **Rejected / Cancelled**. Pick a booking month or **All Dates**, then search by name or phone. Check the number under the customer’s name before opening **Details**.
 
-**Paid bookings:** no refund is made automatically and points and invoices do not change. The member is asked to collect the refund at the counter. After refunding, open the booking's **Occurrences** (or **Cancelled dates** under **Past Recurring Bookings**) and click **Mark Refunded** for that date. Unpaid bookings have nothing to refund.
+![Approved court booking found by member name](../images/schedule-collection/review-search.png)
 
-![Cancelled dates with one refunded](../images/schedule-cancel/cancelled-dates-refunds.png)
+To check a new receipt, use [Approvals](approvals.md).
 
-One-off bookings keep a single cancel: click the booking, then **Edit → Cancel Booking**.
+</details>
 
-## 30-minute bookings
+<a id="recurring-month"></a>
 
-**Available:** One-off court bookings require at least one hour for
-either sport unless the selected half-hour is surrounded by occupied slots on
-the same court/date. This check also applies to admin creation. Check the
-schedule before saving; opening and closing boundaries do not qualify. A paid
-half-hour member booking earns points from its actual half-hour payment.
+<details>
+<summary><strong>5 · Find an active recurring booking</strong></summary>
 
-Try the [30-minute court booking test guide](30-minute-court-bookings.md).
+In **All Recurring Bookings**, choose **Month**. December includes a series that started in November and continues into December. **All months** clears the filter.
+
+Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookings**. The **Starts** headings show when each cycle began. Check the selected rows before a bulk action.
+
+![December results include an earlier series that is still active](../images/schedule-collection/recurring-month.png)
+
+Renewing creates an unpaid cycle. **Assign User** links the latest active guest cycle to the chosen account. Older history and points stay unchanged. See [Recurring payments and points](recurring-payments-points.md#recurring-court-bookings).
+
+</details>
+
+<a id="cancel-a-recurring-booking"></a>
+
+<details>
+<summary><strong>6 · Cancel a recurring booking</strong></summary>
+
+1. Open a recurring block for today or a later date. Choose **Cancel**. The selected **Change Time** or **Cancel** tab is blue.
+2. Check the scope and the list of dates.
+
+| Choice | Dates removed from the timetable |
+|---|---|
+| **This occurrence** | The date you clicked |
+| **This and upcoming occurrences** | That date and every later date |
+| **All occurrences** | Every date, including earlier dates |
+
+3. Click **Cancel Booking**. For multiple dates, confirm **Yes, Cancel These Dates** or **Yes, Cancel All Dates**. This frees the court. Members receive an email. Guests have no account email.
+
+![Cancellation scope and affected dates](../images/schedule-cancel/recurring-cancel-scopes.jpg)
+
+For paid dates, refund at the counter. Points and invoices stay unchanged. After the refund, choose **Occurrences** or **Past Recurring Bookings → Cancelled dates** and click **Mark Refunded** for that date.
+
+![Cancelled dates with a recorded refund](../images/schedule-cancel/cancelled-dates-refunds.png)
+
+</details>
+
+<details>
+<summary><strong>7 · Cancel a one-off booking</strong></summary>
+
+Click the booking and choose **Edit → Cancel Booking**. Confirm to release the court. Cancellation reverses awarded points up to the available balance. Handle any refund at the counter.
+
+</details>

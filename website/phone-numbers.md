@@ -1,8 +1,11 @@
 # Enter a phone number
 
-**Public, member and administrator** · Preview only; awaiting production deployment.
+**Visitors, members and administrators** · [Register](https://tzhsports.vercel.app/register) · [Request a trial](https://tzhsports.vercel.app/lessons/trial) · [Account settings](https://tzhsports.vercel.app/account/settings)
 
-[Request a trial](https://tzhsports.vercel.app/lessons/trial) · [Register](https://tzhsports.vercel.app/register) · [Account settings](https://tzhsports.vercel.app/account/settings)
+The phone updates and sign-up guidance are awaiting deployment.
+
+<details>
+<summary><strong>1 · Enter or update a number</strong></summary>
 
 1. Choose **Country code**. All 11 ASEAN countries appear first (Malaysia and Singapore lead), followed by Taiwan, China, Japan, South Korea, Hong Kong, Macao, Mongolia and North Korea, then other Asian countries and the rest of the world.
 2. Enter the phone number beside it. You can also paste the complete number with its `+` country code.
@@ -14,13 +17,30 @@ For a child’s trial request, choose a country code for the **Emergency contact
 
 ![Separate emergency contact country code](../images/phone-numbers/emergency-mobile.jpg)
 
-Changing a user’s name, email or roles keeps an unchanged older phone number; choose its country code when you edit the phone itself.
+Changing a user’s name, email or roles keeps an unchanged older phone number. Choose its country code when you edit the phone itself.
 
 Administrators use the same control when creating or editing users, guest court bookings and guest lesson students. Optional guest phone fields can remain blank. For [WhatsApp reminder imports](https://tzhsports.vercel.app/admin/reminders), include the full international number in each phone column, such as `+60123456789`.
 
 Older trial numbers without a country code show **Country code needs confirmation**. Confirm the complete number with the customer before contacting them. A phone’s country code does not confirm where the customer lives.
 
-## Find an existing contact
+</details>
+
+<a id="phone-already-registered"></a>
+
+<details>
+<summary><strong>2 · Recover an account if a phone number is already registered</strong></summary>
+
+1. If **Register** says your number is already registered, choose **Contact the counter**. Give the administrator your email address so they can verify your details and link it to the existing account.
+2. After the administrator confirms the email, choose [Forgot Password](https://tzhsports.vercel.app/forgot-password) to set your password. You can then sign in with that email.
+
+![Registration help with the counter and password reset links](../images/schedule-collection/phone-help.png)
+
+</details>
+
+<a id="find-an-existing-contact"></a>
+
+<details>
+<summary><strong>3 · Find an existing contact</strong></summary>
 
 **Administrator** · [Open Users](https://tzhsports.vercel.app/admin/users)
 
@@ -39,6 +59,8 @@ saved in local format, search with the full local number starting with `0`.
 
 Recurring guest court bookings with the same name and equivalent old Malaysian
 local / new `+60` number appear together. Converting a guest to a registered user
-still applies only to the latest active cycle; it does not mark a payment paid.
+still applies only to the latest active cycle. It does not mark a payment paid.
 
 ![Equivalent guest phone formats in one contact group](../images/phone-numbers/guest-group-mobile.jpg)
+
+</details>

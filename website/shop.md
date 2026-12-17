@@ -1,17 +1,44 @@
 # Shop and orders
 
-[← Overview](../overview.md) · **Who:** Visitors browse; members purchase
+**Visitors can browse. Members can buy.** · [Shop](https://tzhsports.vercel.app/shop) · [My Orders](https://tzhsports.vercel.app/my-orders)
 
-For a racket service request, use [Customer stringing](customer-stringing.md).
+Self-collection for new orders is awaiting deployment. For racket service, use [Customer stringing](customer-stringing.md).
 
-1. Open [Shop](https://tzhsports.vercel.app/shop). Select a product tab and search within it.
-2. Open a product, choose its required options (such as string, pickup date/time), set quantity, and add it to the cart.
-3. Review every cart line and checkout. Pay via the displayed QR and upload the receipt before the payment window ends.
-4. Open [My Orders](https://tzhsports.vercel.app/my-orders) to check receipt review and fulfillment. An active unpaid order offers receipt upload.
-5. After approval, download its **Invoice**. When a shipped order arrives, use **Mark as delivered**.
+<a id="place-order"></a>
 
-**Expected:** Stock is reserved while the payment window is active. Approval finalizes the order and member points; rejection/expiry releases reserved stock. Rejected orders are terminal, so ask the centre before placing a replacement order. Options remain visible in order history even if the product later changes.
+<details>
+<summary><strong>1 · Place a self-collection order</strong></summary>
 
-![Shop catalog](../images/features/shop.png)
+1. Choose a product and any required options. Set the quantity and select **Add to cart**.
+2. Open the cart and choose **Checkout**. Check the total, collection address and **Today’s hours**. Hours can change by date.
+3. Choose a payment method and **Place order**. Pay using the displayed QR code and upload the receipt before the timer ends. You can resume an active payment in **My Orders**.
 
-![Order history and delivery confirmation](../images/features/my-orders.png)
+![Checkout with the collection address, daily hours and total](../images/schedule-collection/checkout.png)
+
+Stock is held during payment. Approval confirms the order and awards points. Rejection or expiry releases the stock. Contact the centre before replacing a rejected order.
+
+</details>
+
+<a id="collect-order"></a>
+
+<details>
+<summary><strong>2 · Check when to collect</strong></summary>
+
+Open **My Orders** and check the status. After approval, you can download the **Invoice**.
+
+| Status | What to do |
+|---|---|
+| **Pending approval** | Wait for staff to check the receipt. |
+| **Preparing for collection** | Payment is approved. Wait for the order to be ready. |
+| **Ready for collection** | Visit the counter during the displayed hours. |
+| **Collected** | Staff have recorded the handover. |
+
+![Examples of preparing, ready and collected orders](../images/schedule-collection/my-orders.png)
+
+Collect at **SK Saint Xavier Ayer Itam, Jalan Sekolah La Salle, 11400 Ayer Itam, Penang**. Check today’s hours before you travel.
+
+![Collection location and hours displayed in the shop](../images/schedule-collection/shop.png)
+
+Earlier delivery orders keep their original delivery steps.
+
+</details>
