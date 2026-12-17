@@ -67,7 +67,7 @@ Check the dates first. One conflict or protected record blocks the whole action.
 
 1. Open [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons). Pick the date and click **Cancel lesson** at the end of the row.
 2. Check the lesson, date and time. Choose **Keep lesson** to go back or **Cancel lesson** to release that court time. For a recurring lesson, only this date is cancelled.
-3. If paid, handle the refund at the counter. The website keeps the payment history, points and invoices unchanged. It issues no automatic refund or replacement credit.
+3. If paid, handle the refund at the counter. The website keeps the payment history, points and invoices unchanged. It issues no automatic refund or replacement credit. Affected members can check [My Lessons → Cancelled lessons](lessons.md#cancelled-lessons).
 
 ![Single lesson cancellation and counter refund instructions](../images/schedule-collection/cancel-lesson.png)
 

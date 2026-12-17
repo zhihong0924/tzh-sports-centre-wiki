@@ -36,7 +36,7 @@ Click a member’s name or **View member activity** to see bookings, lessons and
 1. On today’s timetable or a future date, drag the dotted handle on a confirmed booking up or down the same court. Release at the dashed **Start at** line. You can also tap the handle or focus it and press Enter.
 2. Check **New start time**. Click **Save Time** or **Back** to leave the booking unchanged.
 
-The court, date and duration stay the same. A one-off keeps its charge. For a recurring booking the new time’s rate applies to this date only. To change several dates, click the block and use **Change Time**.
+The court, date and duration stay the same. A one-off keeps its charge. For an unpaid recurring booking, the new rate applies to this date only. Check **Details** before [recording payment](recurring-payments-points.md#recurring-court-bookings). Members can [check the new time](court-bookings.md#changed-times) in **My Bookings**. To change several dates, click the block and use **Change Time**.
 
 ![Dashed start guide on Court 1](../images/schedule-collection/move-court.png)
 

@@ -1,48 +1,61 @@
-# Recurring courts and lessons: payments and points
+# Recurring court and lesson payments
 
-[← Overview](../overview.md) · **Who:** Administrators
+**Administrator** · [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings) · [Lesson Management → Member Fees](https://tzhsports.vercel.app/admin/lesson-fees?tab=fees)
 
-Registered members earn **1 loyalty point per complete RM received** when payment is finalized. Admins award these points by completing the payment workflow below. Do not add the same points separately in Points Management or through MCP.
+The changed-time breakdown in booking details is awaiting deployment.
 
-## What monthly renewal does
+Registered members earn one point per whole RM received. The website awards points when you confirm payment. Do not add the same points again in Points Management or through MCP.
 
-Eligible recurring court and lesson rules renew automatically into the next month. Renewal itself awards **no points**.
+<a id="recurring-court-bookings"></a>
 
-| Recurring activity | Result of renewal | Action that awards member points |
-|---|---|---|
-| Court booking | A new unpaid booking cycle, even when the previous cycle was paid | Approve its receipt or mark that cycle paid after receiving payment |
-| Lesson | Next month's lessons and enrollments, which feed the lesson-fee balance | Approve a lesson-fee receipt or record a received lesson-fee payment |
+<details>
+<summary><strong>1 · Check a court booking and record payment</strong></summary>
 
-Rules spanning multiple months or without an end date are not renewed by the monthly job. Review the next month's schedule before arranging payment.
+In **Schedule → Bookings**, expand the member under **All Recurring Bookings**. Open **Details** and check the account, court, dates, **Changed times** and total. In this example, just one Sunday costs RM18. The other nine cost RM15 each.
 
-## Recurring court bookings
+![Recurring booking with one changed Sunday and a total of RM153](../images/schedule-collection/staff-changed-time.png)
 
-1. Open [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings), find the recurring member row and expand it.
-2. Check the account, court, dates and time for the cycle being paid. Points require a registered member account; guest payments earn none.
-3. Complete **one** payment path:
-   - **Member uploaded a receipt:** Choose **Review receipt**, inspect the proof and cycle details, then **Approve**. Members submit proof from [My Payments](https://tzhsports.vercel.app/my-payments).
-   - **Payment received at the counter:** Open **Details**, choose **Mark as Paid (Counter Payment)** and confirm only after receiving the full cycle payment.
-   - **Several cycles paid:** Select the intended recurring rules and use bulk **Mark Paid**. Check every selected cycle before confirming, then review the individual results; some items can fail while others succeed.
-4. Confirm the cycle shows **Paid**. Its registered member earns points on the full settled cycle total automatically.
+| How the customer paid | What to do |
+|---|---|
+| Uploaded a receipt | Choose **Review receipt**. Match the proof to the amount due before approving. If you reject, give the member a reason so they can [replace the receipt](payments-invoices.md#pay-a-charge). |
+| Paid at the counter | Choose **Mark as Paid (Counter Payment)** and confirm after receiving the full amount. |
+| Paid for several cycles | Select only the paid cycles. Choose **Mark Paid** and check the result for each one. |
 
-**Example:** A fictional member's cycle totals RM240. Finalizing that cycle's payment awards **240 points**. Renewing it, uploading proof or rejecting proof awards none.
+Check for **Paid**. A member paying RM153 earns 153 points. Marking a new booking already paid also awards points immediately. Guests earn none. Linking a paid guest booking to a member later does not add points.
 
-When initially creating a recurring court rule, marking it already paid also awards member points immediately. Choose that state only when payment has already been received. Assigning an already-paid guest cycle to a member later does not backfill points.
+</details>
 
-## Recurring lessons
+<a id="recurring-lessons"></a>
 
-1. Open [Lesson Management → Member Fees](https://tzhsports.vercel.app/admin/lesson-fees?tab=fees), search for the member and check their statement and outstanding balance.
-2. Complete **one** payment path:
-   - **Member uploaded a receipt:** Choose **Review receipt**, inspect the amount and proof, then **Approve & Award … Points** (or **Approve** when no whole-RM points apply).
-   - **Payment received offline:** Choose **Record payment**. Enter the actual **Amount** received in RM, select **Payment method**, add optional **Notes**, then **Save payment**.
-3. Confirm the payment is recorded and the balance updates. Points follow the received payment amount, including partial payments; creating or renewing lessons does not award them.
+<details>
+<summary><strong>2 · Record a lesson-fee payment</strong></summary>
 
-**Example:** A fictional member owes RM180 but pays RM100 now. Recording that received payment awards **100 points**. A later finalized RM80 payment awards another **80 points**.
+1. In **Lesson Management → Member Fees**, search for the member. Check the statement and outstanding balance.
+2. For an uploaded receipt, select **Review receipt**, check the proof and amount, then choose **Approve & Award … Points** or **Approve**.
+3. For money received offline, use **Record payment** instead. Enter the amount received and payment method, add any notes and choose **Save payment**.
 
-Free replacement lessons do not earn spending points.
+Check the new balance. A member who pays RM100 towards RM180 earns 100 points now and 80 when they pay the rest. Free replacement lessons earn no spending points.
 
-## Check the award
+</details>
 
-Ask the member to open [My Points](https://tzhsports.vercel.app/my-points) and check the court-booking or lesson-fee payment entry. Paid invoices appear in [My Invoices](https://tzhsports.vercel.app/my-invoices); lesson payment records and statements are in [My Lesson Fees](https://tzhsports.vercel.app/my-lesson-fees).
+<a id="what-monthly-renewal-does"></a>
 
-Amounts are rounded down to complete RM: RM100.50 earns **100 points**. Pending/rejected receipts and unpaid cycles earn none. If a payment succeeds but its points entry appears missing, check the correct member account and payment record with the centre owner before making any manual award or recording the payment again.
+<details>
+<summary><strong>3 · Check a renewal</strong></summary>
+
+Check next month’s schedule before collecting payment. An eligible court booking renews as a new unpaid cycle even if the previous cycle was paid. Renewed lessons and enrollments feed into the lesson-fee balance.
+
+Rules spanning several months or with no end date do not renew automatically. Renewal alone awards no points.
+
+</details>
+
+<a id="check-the-award"></a>
+
+<details>
+<summary><strong>4 · Check the award</strong></summary>
+
+Ask the member to check [My Points](https://tzhsports.vercel.app/my-points), [My Invoices](https://tzhsports.vercel.app/my-invoices) and, for lessons, [My Lesson Fees](https://tzhsports.vercel.app/my-lesson-fees).
+
+RM100.50 earns 100 points. Pending and rejected receipts earn none. If points appear to be missing, verify the member account and payment with the centre owner before making any manual adjustment.
+
+</details>

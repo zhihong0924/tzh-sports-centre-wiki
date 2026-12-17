@@ -11,11 +11,11 @@ Self-collection for new orders is awaiting deployment. For racket service, use [
 
 1. Choose a product and any required options. Set the quantity and select **Add to cart**.
 2. Open the cart and choose **Checkout**. Check the total, collection address and **Today’s hours**. Hours can change by date.
-3. Choose a payment method and **Place order**. Pay using the displayed QR code and upload the receipt before the timer ends. You can resume an active payment in **My Orders**.
+3. Choose a payment method and **Place order**. Pay using the displayed QR code and upload the receipt before the timer ends. To resume an active payment, open **My Orders** from the bell. Once the receipt is waiting for approval, the reminder clears.
 
 ![Checkout with the collection address, daily hours and total](../images/schedule-collection/checkout.png)
 
-Stock is held during payment. Approval confirms the order and awards points. Rejection or expiry releases the stock. Contact the centre before replacing a rejected order.
+Press **Escape** or tap **×** before placing the order to return without reserving stock. Stock is held during payment. Approval confirms the order and awards points. Rejection or expiry releases the stock. Contact the centre before replacing a rejected order.
 
 </details>
 
@@ -24,7 +24,7 @@ Stock is held during payment. Approval confirms the order and awards points. Rej
 <details>
 <summary><strong>2 · Check when to collect</strong></summary>
 
-Open **My Orders** and check the status. After approval, you can download the **Invoice**.
+Open **My Orders** and check the status. After approval, choose **Invoice** or [download the PDF in My Invoices](payments-invoices.md#download-invoice).
 
 | Status | What to do |
 |---|---|

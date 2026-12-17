@@ -1,17 +1,44 @@
 # Payments, statements and invoices
 
-[← Overview](../overview.md) · **Who:** Signed-in members
+**Signed-in members** · [My Payments](https://tzhsports.vercel.app/my-payments) · [My Invoices](https://tzhsports.vercel.app/my-invoices)
 
-1. Open [My Payments](https://tzhsports.vercel.app/my-payments) for unpaid recurring court bookings, manual charges and finalized lesson-fee balances.
-2. Choose the item, check the amount, select Touch 'n Go or DuitNow, pay externally and upload the receipt. Avoid submitting another payment while one is under review.
-3. Refresh for the approval/rejection result. If a resubmission action is offered, read the reason and upload the corrected proof.
-4. Open [My Lesson Fees](https://tzhsports.vercel.app/my-lesson-fees) for month-by-month classes, charges and payment records. Its **Pay Now** leads to My Payments.
-5. Open [My Invoices](https://tzhsports.vercel.app/my-invoices), filter by date/type, and download a paid invoice. Shop invoices are also available in My Orders.
+The changed-time breakdown and mobile invoice layout are awaiting deployment.
 
-**Expected:** Pending/rejected receipts do not reduce balances. Lesson fees follow enrollment and the configured per-session/monthly model. An unpaid manual charge becomes an invoice only when payment is finalized. Lesson-fee invoices summarize payments; the statement contains lesson detail. Each complete RM of finalized registered-user spend earns one point. Check the website outcome even if an email does not arrive.
+<a id="pay-a-charge"></a>
 
-Receipt uploads are capped at 4 MiB; the browser attempts to shrink oversized supported images.
+<details>
+<summary><strong>1 · Pay a charge or replace a receipt</strong></summary>
+
+1. Open **My Payments → To Pay**. Choose a recurring booking, manual charge or lesson-fee balance. An ended recurring booking can still have an outstanding balance.
+2. Check **Changed times**, session prices and the total where shown. Select **Pay now** and choose Touch 'n Go or DuitNow. Pay externally and upload your receipt. The upload limit is 4 MiB.
+3. Check **Pending Review** before submitting anything else. If staff reject a receipt, read the reason under **To Pay**. Choose **Submit new receipt** on a rejected recurring booking and upload the corrected proof. Check this page even if you miss the email.
+
+![The changed session, two rates and amount to pay](../images/schedule-collection/member-pay-rates.png)
+
+Pending and rejected receipts leave the balance unchanged. You earn one point per whole RM when staff confirm eligible payment.
+
+</details>
+
+<a id="lesson-statement"></a>
+
+<details>
+<summary><strong>2 · Check lesson fees</strong></summary>
+
+Open [My Lesson Fees](https://tzhsports.vercel.app/my-lesson-fees) and choose a month. Check the classes, per-session or monthly charges and recorded payments. **Pay Now** takes you to **My Payments**.
 
 ![Lesson fee statement](../images/features/lesson-statement.png)
 
-![Payment workspace](../images/features/payments.png)
+</details>
+
+<a id="download-invoice"></a>
+
+<details>
+<summary><strong>3 · Download a paid invoice</strong></summary>
+
+Open **My Invoices**. Choose the date or a type such as **Shop**. Check the amount and tap **PDF**. Choose **Clear Filters** to start again.
+
+![Invoice filters, amounts and PDF links on a phone](../images/schedule-collection/member-mobile-invoices.png)
+
+A manual charge becomes an invoice after payment. For individual lesson details use the statement. Shop invoices are also available under [My Orders](https://tzhsports.vercel.app/my-orders).
+
+</details>
