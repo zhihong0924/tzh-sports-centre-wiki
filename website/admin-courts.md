@@ -70,6 +70,18 @@ Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookin
 
 ![December results include an earlier series that is still active](../images/schedule-collection/recurring-month.png)
 
+**On a compact desktop** · Awaiting deployment
+
+Find **Occurrences**, renew, payment and deactivate together on the right. Hover over an icon to check its action before clicking.
+
+![Recurring court actions at a desktop width of 1024 pixels](../images/schedule-collection/compact-court-actions.png)
+
+**On a phone** · Awaiting deployment
+
+Choose a sort field above the contacts and tap the arrow to reverse the order. Tap **View bookings**, then **Occurrences** for individual dates. **Mark Paid** records a counter payment after confirmation. **Deactivate** stops the series. To cancel one date, use **Cancel** beside that date.
+
+![Phone view of the court fee, booking actions and individual dates](../images/schedule-collection/mobile-recurring-court.png)
+
 Renewing creates an unpaid cycle. See [Recurring payments and points](recurring-payments-points.md#recurring-court-bookings).
 
 <a id="assign-guest"></a>

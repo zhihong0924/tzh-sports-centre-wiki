@@ -28,6 +28,12 @@ Use **Day**, **Enrollment payment** and **Search** together. Search by student n
 
 Check the fee, capacity and period in the row. Click **Occurrences** for the duration, limit, full notes and students on each available date, including dates outside the selected month.
 
+**On a phone** · Awaiting deployment
+
+Choose a sort field above the lessons and tap the arrow to reverse the order. Tap **Occurrences** on a lesson card to see the dates and students. **Renew** and **Deactivate** apply to the whole series.
+
+![Mobile lesson card with fee, capacity, dates and students](../images/schedule-collection/mobile-recurring-lesson.png)
+
 ![December shows a November series with session dates and students expanded](../images/schedule-collection/recurring-lessons.png)
 
 </details>
