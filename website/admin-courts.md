@@ -62,9 +62,11 @@ To check a new receipt, use [Approvals](approvals.md).
 <details>
 <summary><strong>5 · Find an active recurring booking</strong></summary>
 
-In **All Recurring Bookings**, choose **Month**. December includes a series that started in November and continues into December. **All months** clears the filter.
+**All Recurring Bookings** opens on this month. Find the member and click **View bookings**. December shows the November booking below because it continues into January.
 
-Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookings**. Click a member’s blue name, here or in **Details**, to open their activity. Guests have no activity page. The **Starts** headings show when each cycle began. Check the selected rows before a bulk action.
+Choose another **Month** to check that period. **This month** brings you back. **All months** shows current and upcoming bookings.
+
+Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookings**. Click a member’s blue name, here or in **Details**, to open their activity. Guests have no activity page. Each row shows its original start and end dates. Check the selected rows before a bulk action.
 
 ![December results include an earlier series that is still active](../images/schedule-collection/recurring-month.png)
 
