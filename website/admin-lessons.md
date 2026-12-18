@@ -2,7 +2,7 @@
 
 **Administrator** · [Lesson Management](https://tzhsports.vercel.app/admin/lesson-fees) · [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons)
 
-The recurring filters, drag controls and cancellation updates are awaiting deployment.
+The recurring month view, inline session details, drag controls and cancellation updates are awaiting deployment.
 
 <details>
 <summary><strong>1 · Create a lesson</strong></summary>
@@ -22,11 +22,13 @@ For external venues or times outside centre hours, see [Off-site lessons](offsit
 <details>
 <summary><strong>2 · Find a recurring lesson</strong></summary>
 
-In **Schedule → Lessons → Recurring Lessons**, choose **Day** and **Enrollment payment**. Use **Search** for a student’s name or phone number, a lesson type, court, venue, repeat pattern, time or note. For example, try Sunday, **Member fees** and “Demo Mei”.
+**Schedule → Lessons → Recurring Lessons** opens on this month. A series that started in November and continues into January appears in December. Pick another **Month**, use **All months** for current and upcoming lessons, or choose **This month** to return.
 
-**Member fees** means the student is billed separately. A series with different enrollment types can appear under several filters. Expand the series to check individual dates. Changing filters clears hidden selections.
+Use **Day**, **Enrollment payment** and **Search** together. Search by student name or phone, lesson type, court, venue, repeat pattern, time or note. **Member fees** means the student is billed separately. A series can match several payment filters. Changing filters clears hidden selections.
 
-![Sunday series filtered by Member fees and a student name](../images/schedule-collection/recurring-lessons.png)
+Check the fee, capacity and period in the row. Click **Occurrences** for the duration, limit, full notes and students on each available date, including dates outside the selected month.
+
+![December shows a November series with session dates and students expanded](../images/schedule-collection/recurring-lessons.png)
 
 </details>
 
