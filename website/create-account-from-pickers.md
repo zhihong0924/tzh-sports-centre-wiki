@@ -51,9 +51,9 @@ When a result already has the number, choose it. No create link appears.
 <details>
 <summary><strong>4. Assign a guest booking to a registered user</strong></summary>
 
-**Admin → Schedule → All Recurring Bookings → Assign User** on a guest's row. Search, or create the account, then choose **Assign User**.
+**Admin → Schedule → All Recurring Bookings → Assign User** on a guest's row. Search, or create the account, then confirm the [booking count](admin-courts.md#assign-guest). Assignment across start dates is awaiting deployment.
 
-![Create the account for a guest booking](../images/create-account/assign-registered-user.jpg)
+![Confirm the selected account and booking count](../images/schedule-collection/assign-all.png)
 
 </details>
 

@@ -59,7 +59,7 @@ saved in local format, search with the full local number starting with `0`.
 
 Recurring guest court bookings with the same name and equivalent old Malaysian
 local / new `+60` number appear together. Converting a guest to a registered user
-still applies only to the latest active cycle. It does not mark a payment paid.
+will cover [all current and upcoming bookings](admin-courts.md#assign-guest) after deployment. It does not mark a payment paid.
 
 ![Equivalent guest phone formats in one contact group](../images/phone-numbers/guest-group-mobile.jpg)
 

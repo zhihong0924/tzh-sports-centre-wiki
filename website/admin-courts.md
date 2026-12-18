@@ -2,7 +2,7 @@
 
 **Administrator** · [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings)
 
-The contact shortcuts, drag controls, review search and month filter are awaiting deployment.
+The contact shortcuts, drag controls, review search, month filter and group assignment update are awaiting deployment.
 
 <details>
 <summary><strong>1 · Book a court</strong></summary>
@@ -68,7 +68,17 @@ Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookin
 
 ![December results include an earlier series that is still active](../images/schedule-collection/recurring-month.png)
 
-Renewing creates an unpaid cycle. **Assign User** links the latest active guest cycle to the chosen account. Older history and points stay unchanged. See [Recurring payments and points](recurring-payments-points.md#recurring-court-bookings).
+Renewing creates an unpaid cycle. See [Recurring payments and points](recurring-payments-points.md#recurring-court-bookings).
+
+<a id="assign-guest"></a>
+
+**Assign a guest to a member** · Awaiting deployment
+
+Click **Assign User (5)** on the guest row, search for the member and check the phone number. The count includes every current and upcoming booking for that contact, even on other days or hidden by filters. For example, two Friday and three Sunday bookings move together.
+
+Click **Assign 5 Bookings** to confirm. If any booking fails, none move. Past rules, payments, invoices and points stay unchanged.
+
+![Review five bookings before assigning the guest](../images/schedule-collection/assign-all.png)
 
 </details>
 
