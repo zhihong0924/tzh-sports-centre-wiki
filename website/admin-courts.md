@@ -2,7 +2,7 @@
 
 **Administrator** · [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings)
 
-The contact shortcuts, drag controls, review search, month filter and group assignment update are awaiting deployment.
+The contact shortcuts, drag controls, review search, month filter, inline fees and group assignment update are awaiting deployment.
 
 <details>
 <summary><strong>1 · Book a court</strong></summary>
@@ -36,7 +36,7 @@ Click a member’s name or **View member activity** to see bookings, lessons and
 1. On today’s timetable or a future date, drag the dotted handle on a confirmed booking up or down the same court. Release at the dashed **Start at** line. You can also tap the handle or focus it and press Enter.
 2. Check **New start time**. Click **Save Time** or **Back** to leave the booking unchanged.
 
-The court, date and duration stay the same. A one-off keeps its charge. For an unpaid recurring booking, the new rate applies to this date only. Check **Details** before [recording payment](recurring-payments-points.md#recurring-court-bookings). Members can [check the new time](court-bookings.md#changed-times) in **My Bookings**. To change several dates, click the block and use **Change Time**.
+The court, date and duration stay the same. A one-off keeps its charge. For an unpaid recurring booking, the new rate applies to this date only. Check the fee under **Payment** before [recording payment](recurring-payments-points.md#recurring-court-bookings). Members can [check the new time](court-bookings.md#changed-times) in **My Bookings**. To change several dates, click the block and use **Change Time**.
 
 ![Dashed start guide on Court 1](../images/schedule-collection/move-court.png)
 
@@ -66,7 +66,7 @@ To check a new receipt, use [Approvals](approvals.md).
 
 Choose another **Month** to check that period. **This month** brings you back. **All months** shows current and upcoming bookings.
 
-Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookings**. Click a member’s blue name, here or in **Details**, to open their activity. Guests have no activity page. Each row shows its original start and end dates. Check the selected rows before a bulk action.
+Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookings**. Check the series total under **Payment**. Open **Occurrences** for the session limit, rates, changed times and individual dates. Click the member’s name to open their activity. Guests have no activity page. Each row shows its original start and end dates. Check the selected rows before a bulk action.
 
 ![December results include an earlier series that is still active](../images/schedule-collection/recurring-month.png)
 

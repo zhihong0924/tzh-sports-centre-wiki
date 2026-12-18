@@ -2,7 +2,7 @@
 
 **Administrator** · [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings) · [Lesson Management → Member Fees](https://tzhsports.vercel.app/admin/lesson-fees?tab=fees)
 
-The changed-time breakdown in booking details is awaiting deployment.
+Inline fees and the changed-time breakdown are awaiting deployment.
 
 Registered members earn one point per whole RM received. The website awards points when you confirm payment. Do not add the same points again in Points Management or through MCP.
 
@@ -11,9 +11,9 @@ Registered members earn one point per whole RM received. The website awards poin
 <details>
 <summary><strong>1 · Check a court booking and record payment</strong></summary>
 
-In **Schedule → Bookings**, expand the member under **All Recurring Bookings**. Open **Details** and check the account, court, dates, **Changed times** and total. In this example, just one Sunday costs RM18. The other nine cost RM15 each.
+In **Schedule → Bookings**, expand the member under **All Recurring Bookings**. Check the name, court, dates and series total under **Payment**. Open **Occurrences** to review **Changed times** and rates. In this example, just one Monday costs RM18. The other nine cost RM15 each.
 
-![Recurring booking with one changed Sunday and a total of RM153](../images/schedule-collection/staff-changed-time.png)
+![Recurring booking with one changed Monday and a total of RM153](../images/schedule-collection/staff-changed-time.png)
 
 | How the customer paid | What to do |
 |---|---|
