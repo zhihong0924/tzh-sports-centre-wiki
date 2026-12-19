@@ -2,14 +2,22 @@
 
 **Administrator** · [Schedule → Bookings](https://tzhsports.vercel.app/admin/schedule?tab=bookings)
 
-The contact shortcuts, drag controls, review search, month filter, inline fees and group assignment update are awaiting deployment.
+<a id="book-a-court"></a>
 
 <details>
 <summary><strong>1 · Book a court</strong></summary>
 
 1. Pick a date and check **Operating**. If the centre closes at 11 PM, bookings can end at 11 PM. To extend that day, use **Edit Operating Hours** first.
-2. Choose **Add Booking** or **Add Recurring**. Select a member or enter guest details, then check the sport, court and time. For a series, choose the dates, repeat pattern and payment requirement.
-3. Check payment before saving. Mark a booking paid only when you have received the money.
+2. Click an empty slot on the timetable, or choose **Add Booking**. **Create Booking** opens with that court and time filled in. Times already taken on that court are greyed out.
+3. Select a member or enter guest details, check the sport and time, then save. Mark a booking paid only when you have received the money.
+
+![Create Booking opened from an empty Court 2 slot](../images/schedule-quick-fixes/create-from-slot.jpg)
+
+**For a weekly or daily series**, choose **Add Recurring**. Start times begin when the centre opens on that day: 3:00 PM on weekdays and 9:00 AM on weekends. Changing the start date updates the list.
+
+If the court is taken on any date, the clash appears under the times straight away, for example *Conflicts with 1-to-1 Private lesson on Sat, 26 Dec 2026*. Pick another time or court; **Create Recurring Booking** stays off until the court is free. A message confirms the new series.
+
+![The clash shows before saving](../images/schedule-quick-fixes/recurring-clash.jpg)
 
 A one-off booking normally needs an hour. A [30-minute booking](30-minute-court-bookings.md) fits only between two occupied slots on the same court. Opening and closing boundaries don't count.
 
@@ -20,11 +28,23 @@ A one-off booking normally needs an hour. A [30-minute booking](30-minute-court-
 <details>
 <summary><strong>2 · Check who booked</strong></summary>
 
+Each block on the timetable shows the booker’s name. Lesson blocks show the lesson type, students and assistants.
+
+![Named court and lesson blocks](../images/schedule-quick-fixes/schedule-grid.jpg)
+
+On a phone, the times stay on the left while you scroll across courts.
+
+![Phone timetable with times pinned on the left](../images/schedule-quick-fixes/phone-schedule-grid.jpg)
+
 Click a one-off or recurring block. Check the name, **Member** or **Guest** tag, phone, date, time and payment. Tap the phone number to call.
 
 Click a member’s name or **View member activity** to see bookings, lessons and payments. **← Back to schedule** returns to the same day. Guests have no activity page.
 
 ![Member name, phone and activity link above Change Time](../images/schedule-collection/booking-contact.png)
+
+To cancel a one-off booking, click **Cancel Booking** in its details. Check the customer, court and time, then choose **Yes** or **No**. Cancelling does not refund money.
+
+![Cancel Booking from the booking details](../images/schedule-quick-fixes/booking-cancel.jpg)
 
 </details>
 
@@ -49,6 +69,8 @@ The court, date and duration stay the same. A one-off keeps its charge. For an u
 <details>
 <summary><strong>4 · Look up an approved, rejected or cancelled booking</strong></summary>
 
+When no receipts are waiting, **Court Booking Reviews** shows one line. Click **Show approved and rejected** to open it.
+
 In **Court Booking Reviews**, choose **Approved** or **Rejected / Cancelled**. Pick a booking month or **All Dates**, then search by name or phone. Check the number under the customer’s name before opening **Details**.
 
 ![Approved court booking found by member name](../images/schedule-collection/review-search.png)
@@ -62,7 +84,9 @@ To check a new receipt, use [Approvals](approvals.md).
 <details>
 <summary><strong>5 · Find an active recurring booking</strong></summary>
 
-**All Recurring Bookings** opens on this month. Find the member and click **View bookings**. December shows the November booking below because it continues into January.
+**All Recurring Bookings** opens on this month. Find the member and click **View bookings**. Their bookings are grouped by court: each court is named once, on the first row of its group. December shows the November booking below because it continues into January.
+
+![One member’s bookings grouped by court](../images/schedule-quick-fixes/recurring-by-court.jpg)
 
 Choose another **Month** to check that period. **This month** brings you back. **All months** shows current and upcoming bookings.
 
@@ -70,23 +94,29 @@ Narrow by **Day**, **Court**, **Payment** or **Search**, then open **View bookin
 
 ![December results include an earlier series that is still active](../images/schedule-collection/recurring-month.png)
 
-**On a compact desktop** · Awaiting deployment
+Each action names itself: **Renew**, **Review**, **Mark Paid** and **Deactivate**. **Mark Paid** asks you to confirm the amount, customer and schedule before recording money received at the counter.
+
+![Mark Paid names the amount and customer](../images/schedule-quick-fixes/mark-paid-confirm.jpg)
+
+**On a compact desktop**
 
 Find **Occurrences**, renew, payment and deactivate together on the right. Hover over an icon to check its action before clicking.
 
 ![Recurring court actions at a desktop width of 1024 pixels](../images/schedule-collection/compact-court-actions.png)
 
-**On a phone** · Awaiting deployment
+**On a phone**
 
-Choose a sort field above the contacts and tap the arrow to reverse the order. Tap **View bookings**, then **Occurrences** for individual dates. **Mark Paid** records a counter payment after confirmation. **Deactivate** stops the series. To cancel one date, use **Cancel** beside that date.
+Choose a sort field above the contacts and tap the arrow to reverse the order. Tap **View bookings**. A member with several courts sees a small court heading above each group. Tap **Occurrences** for individual dates. **Mark Paid** records a counter payment after confirmation. **Deactivate** stops the series. To cancel one date, use **Cancel** beside that date.
 
 ![Phone view of the court fee, booking actions and individual dates](../images/schedule-collection/mobile-recurring-court.png)
+
+![Phone bookings with a heading for each court](../images/schedule-quick-fixes/phone-recurring-by-court.jpg)
 
 Renewing creates an unpaid cycle. See [Recurring payments and points](recurring-payments-points.md#recurring-court-bookings).
 
 <a id="assign-guest"></a>
 
-**Assign a guest to a member** · Awaiting deployment
+**Assign a guest to a member**
 
 Click **Assign User (5)** on the guest row, search for the member and check the phone number. The count includes every current and upcoming booking for that contact, even on other days or hidden by filters. For example, two Friday and three Sunday bookings move together.
 

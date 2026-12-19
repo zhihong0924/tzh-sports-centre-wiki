@@ -6,12 +6,12 @@
 
 | Week (2026) | Changes |
 |---|---|
-| [14–20 December](changelog/2026-12-14.md) | Website updates awaiting deployment |
+| [14–20 December](changelog/2026-12-14.md) | Schedule and lesson management updates |
 | [7–13 December](changelog/2026-12-07.md) | Approvals page; lesson and social game message updates; admin tool search; create accounts while choosing a user; staff pickups at any time; recurring lists by month; cancel recurring bookings from the timetable |
 | [30 November–6 December](changelog/2026-11-30.md) | Daily WhatsApp send page and sub-tabs; lesson students and feedback; social games admin; ChatGPT plugin awaiting review |
 | [23–29 November](changelog/2026-11-23.md) | Website and MCP updates |
 | [16–22 November](changelog/2026-11-16.md) | Website and MCP updates |
-| [9–15 November](changelog/2026-11-09.md) | Website updates awaiting deployment |
+| [9–15 November](changelog/2026-11-09.md) | Court booking from empty slots, recurring clash check and courts grouped; lesson creation from the timetable; Member Fees months |
 | [2–8 November](changelog/2026-11-02.md) | Website updates |
 | [26 October–1 November](changelog/2026-10-26.md) | Customer and admin stringing |
 | [19–25 October](changelog/2026-10-19.md) | Website updates |

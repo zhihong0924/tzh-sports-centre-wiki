@@ -2,7 +2,7 @@
 
 **Administrator** · [Lesson Management](https://tzhsports.vercel.app/admin/lesson-fees) · [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons)
 
-The recurring month view, inline session details, drag controls and cancellation updates are awaiting deployment.
+<a id="create-a-lesson"></a>
 
 <details>
 <summary><strong>1 · Create a lesson</strong></summary>
@@ -12,6 +12,12 @@ The recurring month view, inline session details, drag controls and cancellation
 3. Check the fee and save. Past lessons also incur charges, so tick **I'm adding a past lesson on purpose** only if the date is correct.
 
 ![One-off lesson creation](../images/features/lesson-create.png)
+
+**From the timetable** · In [Schedule → Lessons](https://tzhsports.vercel.app/admin/schedule?tab=lessons), click an empty slot. **Add Lesson** opens with that court and start time. Court bookings show on this tab for reference only.
+
+![Add Lesson opened from an empty slot](../images/schedule-quick-fixes/add-lesson-from-slot.jpg)
+
+A guest name you typed but did not **Add** is still enrolled when you save. If the lesson is full or the phone has no country code, a message names the guest and nothing is saved.
 
 For external venues or times outside centre hours, see [Off-site lessons](offsite-lessons.md).
 
@@ -28,7 +34,7 @@ Use **Day**, **Enrollment payment** and **Search** together. Search by student n
 
 Check the fee, capacity and period in the row. Click **Occurrences** for the duration, limit, full notes and students on each available date, including dates outside the selected month.
 
-**On a phone** · Awaiting deployment
+**On a phone**
 
 Choose a sort field above the lessons and tap the arrow to reverse the order. Tap **Occurrences** on a lesson card to see the dates and students. **Renew** and **Deactivate** apply to the whole series.
 
@@ -99,14 +105,18 @@ The court is released. Registered students get a replacement credit or their ori
 
 </details>
 
+<a id="manage-fees"></a>
+
 <details>
 <summary><strong>7 · Manage students, attendance and fees</strong></summary>
 
 - **Enrollment** → add students for the selected date. Registered students need the student role. Use the bin button and **Remove student** or **Keep student**. A payment, receipt, attendance record or replacement history can prevent removal.
 - **Attendance** → after the lesson, record present, eligible absence or absence without replacement. Use **Attendance to review** and **View account** for missing records. Billing follows enrollment.
-- **Member Fees** → review statements and receipts. For money received offline, enter the amount or **Use outstanding** for the balance. Confirm only after payment. The minimum is RM0.01.
+- **Member Fees** → **Outstanding** is the full unpaid balance, including lessons already scheduled. **Classes** and **Charges** cover the month in their headings, such as *Dec 2026*. On a phone, each member is a card with **Record payment** on screen. Review statements and receipts. For money received offline, enter the amount or **Use outstanding** for the balance. Confirm only after payment. The minimum is RM0.01.
 
 ![Attendance review](../images/features/attendance.png)
+
+![Member Fees with the month in the Classes and Charges headings](../images/schedule-quick-fixes/member-fees-month.jpg)
 
 See [Lesson students](lesson-students.md) for reminders and feedback, and [Recurring payments and points](recurring-payments-points.md#recurring-lessons) for payments.
 
