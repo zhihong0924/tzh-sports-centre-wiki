@@ -3,7 +3,7 @@
 **Administrator**
 [Open Stringing](https://tzhsports.vercel.app/admin/stringing)
 
-The daily pickup time display is awaiting deployment.
+The daily pickup time display, **New string**, pickup day buttons and pickup date when marking Ready are awaiting deployment.
 
 For a complete example, follow [one customer visit from request through collection, feedback and follow-up](stringing-complete-visit.md).
 
@@ -59,13 +59,21 @@ to be selected. Correct the search and choose a result to enable Save.
 <details>
 <summary><strong>2 · Add stringing</strong></summary>
 
+<a id="add-stringing"></a>
+
 **Add stringing → select a member → enter the racket name and tension.** Choose a model and colour from **String**. The catalogue price fills **String fee (RM)** and can be adjusted. Choose a **Grommet type** by its pack quantity and price, then enter the number used to calculate the fee.
 
-Open **Pickup schedule (optional)** and enter a **Date**, then any **Time (optional)**, such as 5:45 PM. Staff times never use a customer pickup slot, so they can fall outside published slots. Leave the date blank to save as **Unscheduled**. Select **Save**.
+For a returning customer, the string and tension from their last job are filled in. Change them if needed.
+
+**String not listed?** Select **+ New string**, enter the model and colour and the price, then **Add string**. It is selected and its price fills the fee. Customers can also choose it.
+
+![Add a new string without leaving the form](../images/member-panel/new-string.jpg)
+
+Under **Pickup schedule (optional)**, select **Today**, **Tomorrow** or **In 3 days**, or enter a **Date**. Add any **Time (optional)**, such as 5:45 PM. Staff times never use a customer pickup slot, so they can fall outside published slots. Leave the date blank to save as **Unscheduled**. Select **Save**. Choose **View customer** in the confirmation to see all their jobs.
+
+![Choose a pickup day in one click](../images/member-panel/pickup-buttons.jpg)
 
 ![Grommet pack price and calculated fee when adding stringing](../images/stringing/admin-grommet-pack-price.jpg)
-
-![Staff pickup at any time](../images/admin-quality/stringing-staff-pickup-time.jpg)
 
 ![Saved date-only pickup on a phone](../images/stringing/staff-date-only-saved.jpg)
 
@@ -84,7 +92,7 @@ separate columns. Use **View feedback** on the customer header to read all their
 responses, with racket details and service dates. Use **Message** on a row to prepare a message
 for that job; opening the composer does not send it. Open **Details** for that specific job; **Edit stringing**
 can correct its racket name while it is unpaid and open.
-**Edit stringing** opens pickup automatically when a date is saved. Change the date or time, use **Clear pickup time** to keep the date only, or clear the date to remove pickup timing.
+In **Edit stringing**, change the pickup date or time, clear the time to keep the date only, or select **No pickup date** to remove it.
 
 **Set or change timing later:** open **Details → … → Edit dates**, update the date or time and **Save**. Paid open jobs can be rescheduled here. For a collected or cancelled job, keep the original time or make a date-only correction. A blank received date keeps the recorded date.
 
@@ -112,6 +120,12 @@ appearing in suggestions once no other job uses it.
 
 Received → In progress → Ready for pickup → Collected.
 Status changes do not send WhatsApp or record payment.
+
+<a id="ready-for-pickup"></a>
+
+**Ready for pickup** without a pickup date: choose the day and time in the same box, then **Confirm change**. Keep **Open the WhatsApp message next** ticked to see the message with that date. Select **Open WhatsApp** and send it yourself.
+
+![Set the pickup date while marking a racket ready](../images/member-panel/ready-pickup-date.jpg)
 
 ![Job details with status and payment controls](../images/stringing/job-first-details.png)
 

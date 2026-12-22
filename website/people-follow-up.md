@@ -34,9 +34,29 @@ Select any row (or card on a phone) to open that person's panel.
 - **Recent activity** shows the latest records. **View all activity** opens their [Member Activity](member-activity.md).
 - **Delete User** asks you to confirm. It retires a non-admin account's login and keeps its bookings, points and invoices.
 
-Points changes go through **Points Management**.
+![A member's panel with the Actions buttons](../images/member-panel/member-actions-mobile.jpg)
 
-![A user's panel with contact details, roles and recent activity](../images/features/users-admin-panel.jpg)
+</details>
+
+<a id="member-actions"></a>
+
+<details>
+<summary>3. Give points or vouchers, add stringing and record payment from one panel</summary>
+
+Awaiting deployment. Open the member's panel and use **Actions**.
+
+- **Points:** choose award or deduct, enter the points and a reason, then **Review**. Check the old and new balance and confirm.
+- **Voucher:** choose an active voucher, add a note if useful, then **Give voucher**. Create vouchers first in [Vouchers](https://tzhsports.vercel.app/admin/vouchers).
+- **New stringing:** the member's last string and tension are filled in. Enter the racket, choose a pickup day and **Save**. You return to the same panel.
+- **Stringing & payment:** see the latest 10 jobs. **Mark Paid → Confirm payment received** records the money, awards points and prepares the invoice. Confirm only after receiving payment; it cannot be reversed.
+
+The orange badge shows unpaid stringing. Select it to open the jobs.
+
+![Unpaid stringing and Mark Paid in the member's panel](../images/member-panel/member-actions.jpg)
+
+![Check the new balance before confirming points](../images/member-panel/points-review.jpg)
+
+To change points for several members together, use [Points Management](commerce-rewards.md#points).
 
 </details>
 
