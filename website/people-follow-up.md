@@ -43,7 +43,7 @@ Select any row (or card on a phone) to open that person's panel.
 <details>
 <summary>3. Give points or vouchers, add stringing and record payment from one panel</summary>
 
-Awaiting deployment. Open the member's panel and use **Actions**.
+Open the member's panel and use **Actions**.
 
 - **Points:** choose award or deduct, enter the points and a reason, then **Review**. Check the old and new balance and confirm.
 - **Voucher:** choose an active voucher, add a note if useful, then **Give voucher**. Create vouchers first in [Vouchers](https://tzhsports.vercel.app/admin/vouchers).

@@ -3,8 +3,6 @@
 **Administrator**
 [Open Stringing](https://tzhsports.vercel.app/admin/stringing)
 
-The daily pickup time display, **New string**, pickup day buttons and pickup date when marking Ready are awaiting deployment.
-
 For a complete example, follow [one customer visit from request through collection, feedback and follow-up](stringing-complete-visit.md).
 
 <details>
