@@ -164,9 +164,13 @@ Click the booking and choose **Edit → Cancel Booking**. Confirm to release the
 
 **Availability:** Awaiting deployment.
 
-1. Open the scheduled date and choose **View expired holds**. Click the member’s name to open the original booking.
+1. Open the scheduled date. Click the timetable cell marked **Expired hold**, then choose **View original booking** in **Create Booking**. The form shows the original name, time and amount whenever your selection overlaps an expired hold. For a different customer, choose **Create separate booking**.
 2. Check the full payment in the centre’s bank or payment account. Choose **Verify payment & restore**, enter a verification note and the transfer reference if available, then choose **Confirm paid & restore booking**.
 3. When the original time is free, the booking returns to the timetable as paid, with an invoice and eligible member points. If any part of the time was booked, agree on another slot or a refund with the member.
+
+![Expired hold at 6 PM on the Court 2 timetable](../images/expired-booking-recovery/timetable-marker.jpg)
+
+![The original booking shortcut in Create Booking](../images/expired-booking-recovery/original-booking-shortcut.jpg)
 
 ![Verifying a fictional RM36 payment for an expired Court 2 hold](../images/expired-booking-recovery/verify-payment.jpg)
 
