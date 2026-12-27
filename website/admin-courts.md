@@ -166,7 +166,7 @@ Click the booking and choose **Edit → Cancel Booking**. Confirm to release the
 
 1. Open the scheduled date. Click the timetable cell with **Expired hold** along its left edge, then choose **View original booking** in **Create Booking**. The form shows the original name, time and amount whenever your selection overlaps an expired hold. For a different customer, choose **Create separate booking**.
 2. Check the full payment in the centre’s bank or payment account. Choose **Verify payment & restore**, then **Confirm paid & restore booking**. Optionally enter the bank or e-wallet transaction ID in **Transfer reference**, or describe what you checked in **Payment verification note**.
-3. When the original time is free, the booking returns to the timetable as paid, with an invoice and eligible member points. Reopen the booking from the timetable or **Approved** to see the saved **Transfer reference** and **Payment verification note**. If any part of the time was booked, agree on another slot or a refund with the member.
+3. When the original time is free, the booking returns to the timetable as paid, with an invoice and eligible member points. To see the saved **Transfer reference** and **Payment verification note**, reopen the booking from the timetable or go to **Court Booking Reviews → Show approved and rejected → Approved**. If any part of the time was booked, agree on another slot or a refund with the member.
 
 ![Expired hold at 6 PM on the Court 2 timetable](../images/expired-booking-recovery/timetable-marker.jpg)
 
