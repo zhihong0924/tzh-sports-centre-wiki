@@ -12,6 +12,10 @@ On a phone, tap **Menu** beside **Book Court**. All three groups open together. 
 
 ![Phone menu with all destinations expanded](../images/features/site-menu-phone.png)
 
+Tap the globe beside the theme button to choose **English**, **Bahasa Malaysia** or **中文**. The page reloads in your selected language.
+
+![Language options beside the globe](../images/features/site-menu-language.png)
+
 ## Get started with your account
 
 1. Open [Home](https://tzhsports.vercel.app). Use the quick links for Book Court, Lessons, Shop, Stringing or Social Games. [About Us](https://tzhsports.vercel.app/about) contains the centre story, qualifications and contact information; tap a credential image to enlarge it.
