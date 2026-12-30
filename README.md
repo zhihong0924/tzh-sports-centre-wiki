@@ -6,7 +6,7 @@
 
 | Week (2026) | Changes |
 |---|---|
-| [28 December 2026–3 January 2027](changelog/2026-12-28.md) | Website menu preview |
+| [28 December 2026–3 January 2027](changelog/2026-12-28.md) | Website navigation |
 | [21–27 December](changelog/2026-12-21.md) | Member panel actions; faster stringing jobs and pickup dates |
 | [14–20 December](changelog/2026-12-14.md) | Schedule and lesson management updates |
 | [7–13 December](changelog/2026-12-07.md) | Approvals page; lesson and social game message updates; admin tool search; create accounts while choosing a user; staff pickups at any time; recurring lists by month; cancel recurring bookings from the timetable |

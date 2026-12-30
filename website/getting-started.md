@@ -4,7 +4,7 @@
 
 ## Find a page
 
-**Preview · Awaiting deployment.** Open [Home](https://tzhsports.vercel.app/). On desktop, point to **Activities**, **Services** or **TZH Club** in the top bar to see its links. For example, point to **Activities** and select **Social Games**. You can also click a category or use Enter and Tab.
+Open [Home](https://tzhsports.vercel.app/). On desktop, point to **Activities**, **Services** or **TZH Club** in the top bar to see its links. For example, point to **Activities** and select **Social Games**. You can also click a category or use Enter and Tab.
 
 ![Desktop navigation with Activities open](../images/features/site-menu-desktop.png)
 
