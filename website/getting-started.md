@@ -16,6 +16,14 @@ Tap the globe beside the theme button to choose **English**, **Bahasa Malaysia**
 
 ![Language options beside the globe](../images/features/site-menu-language.png)
 
+## Pause or play promotions
+
+*Awaiting deployment.*
+
+On [Home](https://tzhsports.vercel.app/) or [Memberships](https://tzhsports.vercel.app/memberships), tap the **Pause** button below the right edge of the promotion image. Tap **Play** to resume, or choose a dot below the image to open that slide.
+
+![Promotion carousel with the Play button on the right and slide dots in the center](../images/features/promotion-controls-phone.png)
+
 ## Get started with your account
 
 1. Open [Home](https://tzhsports.vercel.app). Use the quick links for Book Court, Lessons, Shop, Stringing or Social Games. [About Us](https://tzhsports.vercel.app/about) contains the centre story, qualifications and contact information; tap a credential image to enlarge it.
