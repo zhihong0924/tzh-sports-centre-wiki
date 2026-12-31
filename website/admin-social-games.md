@@ -108,3 +108,23 @@ In a game, choose **Edit reminder wording** or **Edit feedback wording** under t
 ![Social game feedback wording](../images/social-games/wording-desktop.jpg)
 
 </details>
+
+<details>
+<summary id="arrange-doubles"><strong>8 · Arrange doubles and show players the next match</strong></summary>
+
+**Local preview · awaiting deployment**
+
+1. Open a game and mark the players who are here **Attended**.
+2. Open **Arrange courts** and choose a court number. Select two players per team or tap **Suggest teams**. Suggestions favour longer waits, balanced teams and fewer repeat partners.
+3. Check the teams and tap **Save lineup**. Save before switching courts. Select **Start match** when everyone is free.
+
+![An organiser reviewing doubles teams on two courts](../images/social-games/arrange-courts.png)
+
+4. Open **Player display** on a screen you control. It shows current and upcoming teams and updates automatically. Keep the signed-in admin device with staff.
+5. Prepare the next four while a game is running. A player can queue while playing. Tap **Finish match** on their current court before starting their next one. **Clear queue** removes the upcoming lineup.
+
+![Player display showing the current match and the next teams](../images/social-games/player-display.png)
+
+Court numbers organise play at the venue. Booking and payment stay separate.
+
+</details>
