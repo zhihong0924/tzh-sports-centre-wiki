@@ -20,9 +20,9 @@ Tap the globe beside the theme button to choose **English**, **Bahasa Malaysia**
 
 *Awaiting deployment.*
 
-On [Home](https://tzhsports.vercel.app/) or [Memberships](https://tzhsports.vercel.app/memberships), tap the **Pause** button below the right edge of the promotion image. Tap **Play** to resume, or choose a dot below the image to open that slide.
+On [Home](https://tzhsports.vercel.app/) or [Memberships](https://tzhsports.vercel.app/memberships), tap the **Pause** button immediately to the right of the slide indicators. Tap **Play** to resume, or choose a dot below the image to open that slide.
 
-![Promotion carousel with the Play button on the right and slide dots in the center](../images/features/promotion-controls-phone.png)
+![Promotion carousel with the Play button directly after the slide indicators](../images/features/promotion-controls-phone.png)
 
 Select **Open promotion image in full screen** to enlarge the slide. Keyboard focus starts on **Close**. Use **Tab** to reach the arrow buttons or **Escape** to close. On a phone, tap **Close** in the top-right corner.
 
