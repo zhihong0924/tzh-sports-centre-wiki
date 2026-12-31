@@ -2,7 +2,7 @@
 
 [← Overview](../overview.md) · **Who:** Administrators
 
-1. Open [Student Accounts](https://tzhsports.vercel.app/admin/student-accounts). Check outstanding fees, students owing, amounts due this week, received payments this month and review work.
+1. Open [Lesson Management → Students → Student Accounts](https://tzhsports.vercel.app/admin/lesson-fees?tab=students&studentView=accounts) (new location awaiting deployment). Check outstanding fees, students owing, amounts due this week, received payments this month and review work.
 2. Search and open a student. Use **Summary**, **Lessons**, **Fee statement** and **Audit cases**. Search/filter history; pending receipts are not received money.
 3. For historical reconciliation, create a named audit case with a date range. Add lesson patterns and selected weekdays, historical payment entries, or signed fee/replacement corrections.
 4. Check every generated lesson date. The web form starts them as Attended; change exceptions to match your evidence. Add notes and proof images to the entry or exception they support.

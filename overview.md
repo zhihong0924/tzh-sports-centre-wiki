@@ -12,7 +12,7 @@ Choose a task below. Each guide contains the page link, steps and expected resul
 | Enter a phone number with its country code | [Phone numbers](website/phone-numbers.md) (Preview) |
 | Reserve a court, pay and see your bookings | [Court bookings](website/court-bookings.md) |
 | Try the isolated 30-minute court booking rule | [30-minute court bookings](website/30-minute-court-bookings.md) |
-| Choose social-game dates and contact the organiser | [Social games](website/social-games.md) |
+| Choose social-game dates and send a request | [Social games](website/social-games.md) |
 | Browse lessons, request a trial, check classes or request absence | [Lessons and replacements](website/lessons.md) |
 | Pay outstanding charges, check lesson fees or download invoices | [Payments and invoices](website/payments-invoices.md) |
 | Buy products and track shop orders | [Shop and orders](website/shop.md) |

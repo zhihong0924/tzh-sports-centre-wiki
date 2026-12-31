@@ -4,6 +4,19 @@
 
 Self-collection for new orders is awaiting deployment. For racket service, use [Customer stringing](customer-stringing.md).
 
+<a id="stringing-prices"></a>
+
+<details>
+<summary><strong>Check string prices and book stringing</strong></summary>
+
+Awaiting deployment. [Shop](https://tzhsports.vercel.app/shop) lists each string, colour and price under **Stringing prices**. Click **Schedule stringing** to [send a request and choose a pickup time](customer-stringing.md). You sign in first.
+
+On a phone, you can also tap **Stringing** in the bottom bar.
+
+![Stringing prices in the shop on a phone](../images/features/shop-stringing-prices-phone.png)
+
+</details>
+
 <a id="place-order"></a>
 
 <details>

@@ -2,7 +2,7 @@
 
 **Role:** Administrator · **Page:** [Approvals](https://tzhsports.vercel.app/admin/approvals)
 
-The new search, pickup time display and shop collection steps are awaiting deployment.
+The new search, pickup time display, shop collection and social game steps are awaiting deployment.
 
 Choose a tab to see its waiting items. **Refresh** reloads all lists. You can bookmark a specific queue, such as [Recurring receipts](https://tzhsports.vercel.app/admin/approvals?section=recurring).
 
@@ -78,5 +78,20 @@ Members can follow progress in [My Orders](shop.md#collect-order). Earlier deliv
 3. Change the status to **Contacted** (or **Trial Scheduled** with a date, time and court) and click **Save**.
 
 The request leaves the **New** list and the count goes down.
+
+</details>
+
+<a id="social-game-request"></a>
+
+<details>
+<summary>7. Approve a social game request</summary>
+
+1. Open [Social games](https://tzhsports.vercel.app/admin/approvals?tab=social), or click **Social game requests** in the bell.
+2. Check the player's name, WhatsApp number, date and session.
+3. Click **Approve** and confirm. The player joins that game's list. A new WhatsApp number gets a member account.
+
+![A social game request waiting for approval](../images/approvals/social-requests-desktop.png)
+
+[Create the game](admin-social-games.md) first if it is not scheduled yet. If the game is full or its time or fee has changed, the request stays waiting. **Reject** removes it from the list. The website does not message the player, so tell them your decision.
 
 </details>

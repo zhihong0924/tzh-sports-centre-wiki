@@ -52,6 +52,12 @@ to be selected. Correct the search and choose a result to enable Save.
 
 ![Search and select a registered customer](../images/stringing/direct-stringing-member-picker.png)
 
+<a id="walk-in-without-name"></a>
+
+**Don't know the name?** (awaiting deployment) Type the WhatsApp number → **Create account for "…"** → leave **Name** blank → **Create account**. The customer shows as **Name pending** and can receive WhatsApp updates. Add the name later in [Admin → Users](https://tzhsports.vercel.app/admin/users): search the number, open the customer and edit the name.
+
+![Create a walk-in customer from a WhatsApp number](../images/stringing/walk-in-phone-only.png)
+
 </details>
 
 <details>
@@ -59,9 +65,11 @@ to be selected. Correct the search and choose a result to enable Save.
 
 <a id="add-stringing"></a>
 
-**Add stringing → select a member → enter the racket name and tension.** Choose a model and colour from **String**. The catalogue price fills **String fee (RM)** and can be adjusted. Choose a **Grommet type** by its pack quantity and price, then enter the number used to calculate the fee.
+**Add stringing → select a member → enter the racket name and tension.** Choose the model from **String**, then its **Colour**. White is selected first when that model has it. The catalogue price fills **String fee (RM)** and can be adjusted. Choose a **Grommet type** by its pack quantity and price, then enter the number used to calculate the fee.
 
 For a returning customer, the string and tension from their last job are filled in. Change them if needed.
+
+![Separate model and colour choices](../images/stringing/model-and-colour.png)
 
 **String not listed?** Select **+ New string**, enter the model and colour and the price, then **Add string**. It is selected and its price fills the fee. Customers can also choose it.
 
