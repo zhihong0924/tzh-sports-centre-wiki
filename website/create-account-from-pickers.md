@@ -11,6 +11,12 @@ When the customer you search for has no account, create it in place. You don't n
 2. Below the results, choose **Create account for "…"**. A phone number you typed fills **WhatsApp number**; a local number such as 0113995502 becomes Malaysia (+60). A name you typed fills **Name**.
 3. Check the name and number, add an email if you have one, then choose **Create account**. The new account is selected straight away.
 
+<a id="name-unknown"></a>
+
+**Don't know the name?** (awaiting deployment) Leave **Name** and **Email** blank; only the WhatsApp number is needed. The account shows as **Name pending** until you add the name in **Admin → Users**. WhatsApp messages to them start with "Hi," and leave the name out. If you add an email, a name is required.
+
+![Name is optional in the create form](../images/create-account/name-optional-mobile.png)
+
 If a result already has the number you typed, the create link is hidden: choose that result. If you type a number that already has an account, the form shows that account with **Use … instead**.
 
 The new account is a member account. The customer cannot sign in until an email is added.

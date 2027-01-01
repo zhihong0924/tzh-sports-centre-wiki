@@ -27,7 +27,7 @@ Each game has a shorter session and a full session, each with its own fee. **Edi
 
 Every player has a member account, so their name and WhatsApp number are the same as in **Admin → Users**. In the game, type a name or phone number in **Add a player**, then choose **+ Add** next to the person. Accounts that have never played show **First social game**.
 
-If nobody matches, choose **Create account for "…"**, enter their name, WhatsApp number (with country code) and level, then **Create account & add**. The account is created when the player is successfully added. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
+If nobody matches, choose **Create account for "…"**, enter their WhatsApp number (with country code), name and level, then **Create account & add**. You can leave the name blank if you don't know it (awaiting deployment); the player shows as **Name pending** with their number. The account is created when the player is successfully added. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
 
 Players are reused for every game, so their history and feedback follow them. You can add players past the player limit; the count turns orange.
 
