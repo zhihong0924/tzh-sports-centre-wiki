@@ -87,8 +87,8 @@ The request leaves the **New** list and the count goes down.
 <summary>7. Approve a social game request</summary>
 
 1. Open [Social games](https://tzhsports.vercel.app/admin/approvals?tab=social), or click **Social game requests** in the bell.
-2. Check the player's name, WhatsApp number, date and session.
-3. Click **Approve** or **Reject** and confirm. Approving adds the player to that game. A new WhatsApp number gets a member account.
+2. Check the player's name, WhatsApp number, date and session. Each request says which account **Approve** will use, or that a new one will be created. An orange warning means the number belongs to an account with a different name, so check with the player first.
+3. Click **Approve** or **Reject** and confirm. Approving adds the player to that game.
 4. The WhatsApp reply opens. Choose the language, click **Open WhatsApp** and send it, then come back and click **Mark as sent**.
 
 ![A social game request waiting for approval](../images/approvals/social-requests-desktop.png)
