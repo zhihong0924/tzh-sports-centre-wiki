@@ -86,7 +86,7 @@ The request leaves the **New** list and the count goes down.
 <details>
 <summary>7. Approve a social game request</summary>
 
-[▶ Watch the walkthrough video](../videos/social-games-walkthrough.mp4) (2½ minutes)
+[Download the walkthrough video](https://github.com/zhihong0924/tzh-sports-centre-wiki/raw/main/videos/social-games-walkthrough.mp4) (2½ minutes, 8 MB)
 
 1. Open [Social games](https://tzhsports.vercel.app/admin/approvals?tab=social), or click **Social game requests** in the bell.
 2. Check the player's name, WhatsApp number, date and session. Each request says which account **Approve** will use, or that a new one will be created. An orange warning means the number belongs to an account with a different name, so check with the player first.
