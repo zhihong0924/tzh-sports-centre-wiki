@@ -116,6 +116,8 @@ In a game, choose **Edit reminder wording** or **Edit feedback wording** under t
 
 **Local preview · awaiting deployment**
 
+[Download the court arrangement video](https://github.com/zhihong0924/tzh-sports-centre-wiki/raw/main/videos/arrange-courts-walkthrough.mp4) (1½ minutes, 11 MB, no sound): from creating a game to the next rotation, with the player display alongside.
+
 1. Open a game and mark the players who are here **Attended**.
 2. Open **Arrange courts** and choose a court number. Select two players per team or tap **Suggest teams**. Suggestions favour longer waits, balanced teams and fewer repeat partners.
 3. Check the teams and tap **Save lineup**. Save before switching courts. Select **Start match** when everyone is free.
