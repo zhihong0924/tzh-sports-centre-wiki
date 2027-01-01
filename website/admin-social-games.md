@@ -112,17 +112,15 @@ In a game, choose **Edit reminder wording** or **Edit feedback wording** under t
 </details>
 
 <details>
-<summary id="arrange-doubles"><strong>8 · Arrange doubles and show players the next match</strong></summary>
+<summary id="arrange-doubles"><strong>8 · Arrange doubles and share the courts live</strong></summary>
 
-**Local preview · awaiting deployment**
+[Download the court arrangement video](https://github.com/zhihong0924/tzh-sports-centre-wiki/raw/main/videos/arrange-courts-walkthrough.mp4) (under 2 minutes, 21 MB, no sound): from creating a game to the next rotation, with a player's view alongside.
 
-[Download the court arrangement video](https://github.com/zhihong0924/tzh-sports-centre-wiki/raw/main/videos/arrange-courts-walkthrough.mp4) (1½ minutes, 18 MB, no sound): from creating a game to the next rotation, with the player display alongside.
-
-1. Open a game and choose **Courts**. Under **Not here yet**, tick each player in as they arrive.
-2. Choose the **Courts in use**, then **Fill every free court**. Longer waits play first, with balanced teams and fewer repeat partners.
+1. Open a game and choose **Courts**. Under **Not here yet**, tap each name as they arrive.
+2. Choose the **Courts in use**, up to 4, then **Fill every free court**. Longer waits play first, with balanced teams and fewer repeat partners.
 3. To change a seat, tap it and choose a player, or drag a name from the **Bench**. Choosing someone already in the match swaps the two. Then **Start match**.
 
-![The bench beside a court with its next game ready](../images/social-games/arrange-courts.png)
+![The bench and courts, with each player's level under the name](../images/social-games/arrange-courts.png)
 
 4. While a match is on, open **Next game** and use **Auto arrange** or fill the seats yourself.
 5. **Finish and put on court** ends the match and starts the next one. **Finish match** only ends it.
@@ -130,7 +128,18 @@ In a game, choose **Edit reminder wording** or **Edit feedback wording** under t
 
 Changes save as you make them, and other organisers see them within a few seconds.
 
-Open **Player display** on a screen you control. It shows current and upcoming teams and updates automatically; the bell on a court card shows **Ending soon** there. Keep the signed-in admin device with staff. Players without a name appear as **Name pending**, so add names first.
+### Let players follow on their phones
+
+1. Choose **Player display**, type a 6-digit code or press the dice, then **Save**.
+2. Choose **Copy link and code** and paste it into your WhatsApp group.
+
+![Set the code and copy the players' link](../images/social-games/player-display-code.png)
+
+Players open [the live courts link](https://tzhsports.vercel.app/social-games/live) and enter the code. No account is needed. The link never changes and always shows today's game, or the date of the next one.
+
+Save a new code to close the page for everyone until they enter it. Players see names and courts only. Those without a name appear as **Name pending**, so add names first.
+
+The bell on a court card shows **Ending soon** to players. For a screen at the venue, choose **Show this game on this screen** and keep that signed-in device with staff.
 
 ![Player display showing the current matches and the next teams](../images/social-games/player-display.png)
 
