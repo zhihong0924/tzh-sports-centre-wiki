@@ -13,7 +13,7 @@ When the customer you search for has no account, create it in place. You don't n
 
 <a id="name-unknown"></a>
 
-**Don't know the name?** (awaiting deployment) Leave **Name** and **Email** blank; only the WhatsApp number is needed. The account shows as **Name pending** until you add the name in **Admin → Users**. WhatsApp messages to them start with "Hi," and leave the name out. Invoices print the name on the account at the time, so add it first if you want it on the invoice. If you add an email, a name is required.
+**Don't know the name?** (awaiting deployment) Leave **Name** and **Email** blank; only the WhatsApp number is needed. The account shows as **Name pending** until you add the name in **Admin → Users**. WhatsApp messages to them start with "Hi," and leave the name out. Invoices print the name on the account when the payment is recorded or approved, so add it before then if you want it on the invoice. If you add an email, a name is required.
 
 ![Name is optional in the create form](../images/create-account/name-optional-mobile.png)
 
