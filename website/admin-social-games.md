@@ -122,7 +122,7 @@ In a game, choose **Edit reminder wording** or **Edit feedback wording** under t
 
 ![An organiser reviewing doubles teams on two courts](../images/social-games/arrange-courts.png)
 
-4. Open **Player display** on a screen you control. It shows current and upcoming teams and updates automatically. Keep the signed-in admin device with staff.
+4. Open **Player display** on a screen you control. It shows current and upcoming teams and updates automatically. Keep the signed-in admin device with staff. Players without a name appear as **Name pending**, so add names first.
 5. Prepare the next four while a game is running. A player can queue while playing. Tap **Finish match** on their current court before starting their next one. **Clear queue** removes the upcoming lineup.
 
 ![Player display showing the current match and the next teams](../images/social-games/player-display.png)
