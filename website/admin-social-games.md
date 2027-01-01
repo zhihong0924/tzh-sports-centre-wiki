@@ -118,16 +118,21 @@ In a game, choose **Edit reminder wording** or **Edit feedback wording** under t
 
 [Download the court arrangement video](https://github.com/zhihong0924/tzh-sports-centre-wiki/raw/main/videos/arrange-courts-walkthrough.mp4) (1½ minutes, 18 MB, no sound): from creating a game to the next rotation, with the player display alongside.
 
-1. Open a game and mark the players who are here **Attended**.
-2. Open **Arrange courts** and choose a court number. Select two players per team or tap **Suggest teams**. Suggestions favour longer waits, balanced teams and fewer repeat partners.
-3. Check the teams and tap **Save lineup**. Save before switching courts. Select **Start match** when everyone is free.
+1. Open a game and choose **Courts**. Under **Not here yet**, tick each player in as they arrive.
+2. Choose the **Courts in use**, then **Fill every free court**. Longer waits play first, with balanced teams and fewer repeat partners.
+3. To change a seat, tap it and choose a player, or drag a name from the **Bench**. Choosing someone already in the match swaps the two. Then **Start match**.
 
-![An organiser reviewing doubles teams on two courts](../images/social-games/arrange-courts.png)
+![The bench beside a court with its next game ready](../images/social-games/arrange-courts.png)
 
-4. Open **Player display** on a screen you control. It shows current and upcoming teams and updates automatically. Keep the signed-in admin device with staff. Players without a name appear as **Name pending**, so add names first.
-5. Prepare the next four while a game is running. A player can queue while playing. Tap **Finish match** on their current court before starting their next one. **Clear queue** removes the upcoming lineup.
+4. While a match is on, open **Next game** and use **Auto arrange** or fill the seats yourself.
+5. **Finish and put on court** ends the match and starts the next one. **Finish match** only ends it.
+6. Someone leaving? Tap the house beside their name. The arrow under **Gone home** brings them back.
 
-![Player display showing the current match and the next teams](../images/social-games/player-display.png)
+Changes save as you make them, and other organisers see them within a few seconds.
+
+Open **Player display** on a screen you control. It shows current and upcoming teams and updates automatically; the bell on a court card shows **Ending soon** there. Keep the signed-in admin device with staff. Players without a name appear as **Name pending**, so add names first.
+
+![Player display showing the current matches and the next teams](../images/social-games/player-display.png)
 
 Court numbers organise play at the venue. Booking and payment stay separate.
 
