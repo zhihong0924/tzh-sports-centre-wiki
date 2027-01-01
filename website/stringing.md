@@ -71,7 +71,7 @@ For a returning customer, the string and tension from their last job are filled 
 
 ![Separate model and colour choices](../images/stringing/model-and-colour.png)
 
-**String not listed?** Select **+ New string**, enter the model and colour and the price, then **Add string**. It is selected and its price fills the fee. Customers can also choose it.
+**String not listed?** Select **+ New string**, fill in **Model**, **Colour** and **Price (RM)**, then **Add string**. It is selected and its price fills the fee. Customers can also choose it.
 
 ![Add a new string without leaving the form](../images/member-panel/new-string.jpg)
 
@@ -298,6 +298,8 @@ for the customer does not appear as unsent.
 <details>
 <summary><strong>Manage string models, colours and prices</strong></summary>
 
+<a id="manage-strings"></a>
+
 **Admin → Stringing → Strings & prices.** View each string’s photo, model, colour
 and price together. Missing photos show **Image unavailable**. Previous shop
 stringing choices are now in this catalogue.
@@ -305,8 +307,8 @@ Create service choices here; create merchandise listings in Shop. Past shop
 orders remain in their order history.
 
 1. Choose **Add string**.
-2. Enter **String model & colour**, for example **Yonex BG80 (White)**, and
-   **Price (RM)**. Use a separate entry for each colour.
+2. Enter the **Model**, for example **Yonex BG80**, its **Colour**, for example
+   **White**, and **Price (RM)**. Add each colour as its own entry.
 3. Choose a **Catalogue photo** (up to 4 MB) to show it in the customer photo picker. Use the same field in **Edit** to replace it.
 4. Leave **Available to customers** checked and choose **Save**.
 
