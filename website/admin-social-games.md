@@ -10,9 +10,9 @@ Open the step you need. Screenshots use fictional players.
 <details>
 <summary><strong>1 · Create a game</strong></summary>
 
-**Games → New game.** The date starts on the next weekly game without a game yet, and times, fees, player limit, level and venue fill in from the weekly schedule. Change anything you need, then **Create game**.
+**Games → New game.** Players can request a place on the website only after you create the game (awaiting deployment). The date starts on the next weekly game without a game yet, and times, fees, player limit, level and venue fill in from the weekly schedule. Change anything you need, then **Create game**.
 
-Each game has a shorter session and a full session, each with its own fee. **Edit** changes a game later; new fees apply only to players who have not paid. **Cancel game** can be undone with **Restore**. **Delete** appears only while a game has no players. Cancelling and deleting ask you to confirm first.
+Each game has a shorter session and a full session, each with its own fee. **Edit** changes a game later; new fees apply only to players who have not paid. **Cancel game** can be undone with **Restore**. **Delete** appears only while a game has no players; approve or reject any waiting requests first. Cancelling and deleting ask you to confirm first.
 
 ![New game filled in from the weekly schedule](../images/social-games/new-game-desktop.jpg)
 
@@ -103,7 +103,7 @@ The **Feedback** tab lists the latest answers. Use the four filter rows (**Level
 <details>
 <summary><strong>7 · Change the message wording</strong></summary>
 
-In a game, choose **Edit reminder wording** or **Edit feedback wording** under the send button, or open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose **Social game reminder** or **Social game feedback**. Edit each language and **Save**. The feedback message must keep the feedback link.
+In a game, choose **Edit reminder wording** or **Edit feedback wording** under the send button, or open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose **Social game reminder**, **Social game feedback**, **Request approved** or **Request rejected** (the last two are awaiting deployment). Edit each language and **Save**. The feedback message must keep the feedback link.
 
 ![Social game feedback wording](../images/social-games/wording-desktop.jpg)
 
