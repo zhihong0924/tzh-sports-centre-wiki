@@ -52,6 +52,12 @@ to be selected. Correct the search and choose a result to enable Save.
 
 ![Search and select a registered customer](../images/stringing/direct-stringing-member-picker.png)
 
+<a id="walk-in-without-name"></a>
+
+**Don't know the name?** Type the WhatsApp number → **Create account for "…"** → leave **Name** blank → **Create account**. The customer shows as **Name pending** and can receive WhatsApp updates. Add the name later in [Admin → Users](https://tzhsports.vercel.app/admin/users): search the number, open the customer and edit the name.
+
+![Create a walk-in customer from a WhatsApp number](../images/stringing/walk-in-phone-only.png)
+
 </details>
 
 <details>
@@ -59,11 +65,13 @@ to be selected. Correct the search and choose a result to enable Save.
 
 <a id="add-stringing"></a>
 
-**Add stringing → select a member → enter the racket name and tension.** Choose a model and colour from **String**. The catalogue price fills **String fee (RM)** and can be adjusted. Choose a **Grommet type** by its pack quantity and price, then enter the number used to calculate the fee.
+**Add stringing → select a member → enter the racket name and tension.** Choose the model from **String**, then its **Colour**. White is selected first when that model has it. The catalogue price fills **String fee (RM)** and can be adjusted. Choose a **Grommet type** by its pack quantity and price, then enter the number used to calculate the fee.
 
 For a returning customer, the string and tension from their last job are filled in. Change them if needed.
 
-**String not listed?** Select **+ New string**, enter the model and colour and the price, then **Add string**. It is selected and its price fills the fee. Customers can also choose it.
+![Separate model and colour choices](../images/stringing/model-and-colour.png)
+
+**String not listed?** Select **+ New string**, fill in **Model**, **Colour** and **Price (RM)**, then **Add string**. It is selected and its price fills the fee. Customers can also choose it.
 
 ![Add a new string without leaving the form](../images/member-panel/new-string.jpg)
 
@@ -290,6 +298,8 @@ for the customer does not appear as unsent.
 <details>
 <summary><strong>Manage string models, colours and prices</strong></summary>
 
+<a id="manage-strings"></a>
+
 **Admin → Stringing → Strings & prices.** View each string’s photo, model, colour
 and price together. Missing photos show **Image unavailable**. Previous shop
 stringing choices are now in this catalogue.
@@ -297,8 +307,8 @@ Create service choices here; create merchandise listings in Shop. Past shop
 orders remain in their order history.
 
 1. Choose **Add string**.
-2. Enter **String model & colour**, for example **Yonex BG80 (White)**, and
-   **Price (RM)**. Use a separate entry for each colour.
+2. Enter the **Model**, for example **Yonex BG80**, its **Colour**, for example
+   **White**, and **Price (RM)**. Add each colour as its own entry.
 3. Choose a **Catalogue photo** (up to 4 MB) to show it in the customer photo picker. Use the same field in **Edit** to replace it.
 4. Leave **Available to customers** checked and choose **Save**.
 

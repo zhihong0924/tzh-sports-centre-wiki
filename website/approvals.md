@@ -80,3 +80,23 @@ Members can follow progress in [My Orders](shop.md#collect-order). Earlier deliv
 The request leaves the **New** list and the count goes down.
 
 </details>
+
+<a id="social-game-request"></a>
+
+<details>
+<summary>7. Approve a social game request</summary>
+
+[Download the walkthrough video](https://github.com/zhihong0924/tzh-sports-centre-wiki/raw/main/videos/social-games-walkthrough.mp4) (2½ minutes, 8 MB)
+
+1. Open [Social games](https://tzhsports.vercel.app/admin/approvals?tab=social), or click **Social game requests** in the bell.
+2. Check the player's name, WhatsApp number, date and session. Each request says which account **Approve** will use, or that a new one will be created. An orange warning means the number belongs to an account with a different name, so check with the player first.
+3. Click **Approve** or **Reject** and confirm. Approving adds the player to that game.
+4. The WhatsApp reply opens. Choose the language, click **Open WhatsApp** and send it, then come back and click **Mark as sent**.
+
+![A social game request waiting for approval](../images/approvals/social-requests-desktop.png)
+
+![The WhatsApp reply after approving a request](../images/approvals/social-reply-desktop.png)
+
+No time to send it now? Close the window and find it later under [WhatsApp Reminders → Social games → Request replies](daily-messages.md#game-request-replies). If the game is full or cancelled, the request stays waiting.
+
+</details>

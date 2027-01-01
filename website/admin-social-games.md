@@ -3,6 +3,8 @@
 **Administrator**
 [Open Admin → Social Games](https://tzhsports.vercel.app/admin/social-games)
 
+[Download the walkthrough video](https://github.com/zhihong0924/tzh-sports-centre-wiki/raw/main/videos/social-games-walkthrough.mp4) (2½ minutes, 8 MB): create a game, receive requests, approve or reject, and reply on WhatsApp.
+
 Open the step you need. Screenshots use fictional players.
 
 ![A game with its players, payments and reminders](../images/social-games/game-desktop.jpg)
@@ -10,9 +12,9 @@ Open the step you need. Screenshots use fictional players.
 <details>
 <summary><strong>1 · Create a game</strong></summary>
 
-**Games → New game.** The date starts on the next weekly game without a game yet, and times, fees, player limit, level and venue fill in from the weekly schedule. Change anything you need, then **Create game**.
+**Games → New game.** Players can request a place on the website only after you create the game. The date starts on the next weekly game without a game yet, and times, fees, player limit, level and venue fill in from the weekly schedule. Change anything you need, then **Create game**.
 
-Each game has a shorter session and a full session, each with its own fee. **Edit** changes a game later; new fees apply only to players who have not paid. **Cancel game** can be undone with **Restore**. **Delete** appears only while a game has no players. Cancelling and deleting ask you to confirm first.
+Each game has a shorter session and a full session, each with its own fee. **Edit** changes a game later; new fees apply only to players who have not paid. **Cancel game** can be undone with **Restore**. **Delete** appears only while a game has no players; approve or reject any waiting requests first. Cancelling and deleting ask you to confirm first.
 
 ![New game filled in from the weekly schedule](../images/social-games/new-game-desktop.jpg)
 
@@ -27,7 +29,7 @@ Each game has a shorter session and a full session, each with its own fee. **Edi
 
 Every player has a member account, so their name and WhatsApp number are the same as in **Admin → Users**. In the game, type a name or phone number in **Add a player**, then choose **+ Add** next to the person. Accounts that have never played show **First social game**.
 
-If nobody matches, choose **Create account for "…"**, enter their name, WhatsApp number (with country code) and level, then **Create account & add**. The account is created when the player is successfully added. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
+If nobody matches, choose **Create account for "…"**, enter their WhatsApp number (with country code), name and level, then **Create account & add**. You can leave the name blank if you don't know it; the player shows as **Name pending** with their number. The account is created when the player is successfully added. They can't log in until you add their email under **Admin → Users**. If that number already has an account, nothing new is created. Choose **Add … instead** to add that person. Each number belongs to one person only.
 
 Players are reused for every game, so their history and feedback follow them. You can add players past the player limit; the count turns orange.
 
@@ -103,7 +105,7 @@ The **Feedback** tab lists the latest answers. Use the four filter rows (**Level
 <details>
 <summary><strong>7 · Change the message wording</strong></summary>
 
-In a game, choose **Edit reminder wording** or **Edit feedback wording** under the send button, or open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose **Social game reminder** or **Social game feedback**. Edit each language and **Save**. The feedback message must keep the feedback link.
+In a game, choose **Edit reminder wording** or **Edit feedback wording** under the send button, or open [WhatsApp Reminders](https://tzhsports.vercel.app/admin/reminders) and choose **Social game reminder**, **Social game feedback**, **Request approved** or **Request rejected**. Edit each language and **Save**. The feedback message must keep the feedback link.
 
 ![Social game feedback wording](../images/social-games/wording-desktop.jpg)
 

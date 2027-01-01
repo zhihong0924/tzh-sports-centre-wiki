@@ -1,11 +1,11 @@
 # Lesson students, class reminders and feedback · quick guide
 
 **Administrator**
-[Open Lesson Management → Students](https://tzhsports.vercel.app/admin/lesson-fees?tab=students)
+[Open Lesson Management → Students → Reminders & Feedback](https://tzhsports.vercel.app/admin/lesson-fees?tab=students)
 
 Open the step you need. Screenshots use fictional students.
 
-![Students tab with today's reminders](../images/lesson-students/overview-desktop.jpg)
+![Students tab with Reminders & Feedback selected](../images/lesson-students/overview-desktop.jpg)
 
 <details>
 <summary><strong>1 · Send today's class reminder</strong></summary>

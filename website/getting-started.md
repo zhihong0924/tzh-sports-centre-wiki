@@ -16,6 +16,16 @@ Tap the globe beside the theme button to choose **English**, **Bahasa Malaysia**
 
 ![Language options beside the globe](../images/features/site-menu-language.png)
 
+## Pause or play promotions
+
+On [Home](https://tzhsports.vercel.app/) or [Memberships](https://tzhsports.vercel.app/memberships), tap the **Pause** button immediately to the right of the slide indicators. Tap **Play** to resume, or choose a dot below the image to open that slide.
+
+![Promotion carousel with the Play button directly after the slide indicators](../images/features/promotion-controls-phone.png)
+
+Select **Open promotion image in full screen** to enlarge the slide. Keyboard focus starts on **Close**. Use **Tab** to reach the arrow buttons or **Escape** to close. On a phone, tap **Close** in the top-right corner.
+
+![Fullscreen promotion with the Close button at the top right](../images/features/promotion-fullscreen-phone.png)
+
 ## Get started with your account
 
 1. Open [Home](https://tzhsports.vercel.app). Use the quick links for Book Court, Lessons, Shop, Stringing or Social Games. [About Us](https://tzhsports.vercel.app/about) contains the centre story, qualifications and contact information; tap a credential image to enlarge it.

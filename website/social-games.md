@@ -3,10 +3,11 @@
 [← Overview](../overview.md) · **Who:** Everyone
 
 1. Open [Social Games](https://tzhsports.vercel.app/social-games).
-2. Select available upcoming dates. Choose the session/fee option for each date and your player level.
-3. Choose **Continue in WhatsApp** and check the prepared dates, times, fees and venue.
-4. Edit the message if needed, then send it yourself in WhatsApp. Wait for the organiser to confirm your place.
+2. Select one or more highlighted dates. Only games with places left can be chosen.
+3. Choose the session and fee for each date, then your player level.
+4. Logged in? Your account name and number are used. Otherwise, enter your name and WhatsApp number, choosing the country code first, such as **Malaysia (+60)**.
+5. Click **Send request**.
 
-**Expected:** The website prepares a request only. It does not reserve a place, collect payment or send the message automatically. Check the current schedule and fees on the page before contacting the organiser.
+**Expected:** **Request received** appears, and staff reply on WhatsApp after reviewing it. Your place is not reserved, and no payment is taken, until staff confirm.
 
-![Social-game selection](../images/features/social-games.png)
+![Request a social game on a phone](../images/features/social-games.png)

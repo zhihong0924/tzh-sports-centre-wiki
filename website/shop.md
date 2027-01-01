@@ -4,6 +4,36 @@
 
 Self-collection for new orders is awaiting deployment. For racket service, use [Customer stringing](customer-stringing.md).
 
+<a id="stringing-prices"></a>
+
+<details>
+<summary><strong>Check string prices and book stringing</strong></summary>
+
+[Shop](https://tzhsports.vercel.app/shop) lists each string, colour and price under **Stringing prices**. Click **Schedule stringing** to [send a request and choose a pickup time](customer-stringing.md). You sign in first.
+
+On a phone, you can also tap **Stringing** in the bottom bar.
+
+![Stringing prices in the shop on a phone](../images/features/shop-stringing-prices-phone.png)
+
+</details>
+
+<a id="shop-language"></a>
+
+<details>
+<summary><strong>Change the Shop language</strong></summary>
+
+Open **Menu** on a phone or use the language selector in the desktop header. Choose **English**, **中文** or **Bahasa Malaysia**. The Shop controls, stringing prices and cart follow your selection. Product names stay as entered by staff.
+
+In Bahasa Malaysia, tap **Jadualkan pemasangan tali** to schedule stringing.
+
+![Shop and stringing prices in Bahasa Malaysia](../images/features/shop-stringing-prices-ms.png)
+
+Tap the cart icon to check your items. In Chinese, **继续购物** takes you back to the Shop when your cart is empty.
+
+![Empty cart in Chinese](../images/features/shop-cart-zh.png)
+
+</details>
+
 <a id="place-order"></a>
 
 <details>

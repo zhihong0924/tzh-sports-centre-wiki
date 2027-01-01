@@ -8,7 +8,7 @@ Everything due today sits in four tabs. The page opens on **Courts**. Inside eac
 |---|---|
 | **Courts** | **Reminders** (bookings today) · **Feedback requests** (last 7 days) · **Feedback received** |
 | **Lessons** | **Reminders** (classes today) · **Feedback requests** (last 7 days) · **Fee reminders** (lesson fee CSV tool) |
-| **Social games** | **Reminders** (games today) · **Feedback requests** (last 7 days) |
+| **Social games** | **Reminders** (games today) · **Feedback requests** (last 7 days) · **Request replies** (until the game starts) |
 | **Stringing** | **Payment** · **Ready for pickup** · **Paid** · **Feedback** · **Restring** |
 
 The page link keeps the tab and sub-tab, so you can bookmark or share a list, for example [Lessons → Feedback requests](https://tzhsports.vercel.app/admin/reminders?tab=lessons&section=feedback).
@@ -81,6 +81,12 @@ Guests booked without an account cannot have a number saved here.
 ![Social game reminders with today's date shown once](../images/daily-messages/social-reminders-desktop.jpg)
 
 ![Social game feedback day blocks on a phone](../images/daily-messages/social-feedback-by-date-mobile.jpg)
+
+<a id="game-request-replies"></a>
+
+**Social games → Request replies** lists players whose website request you approved or rejected but have not told yet. Click **Send**, then **Open WhatsApp**, send the message and click **Mark as sent**. To change the message, choose **Edit wording** → **Request approved** or **Request rejected**.
+
+![Replies waiting to be sent](../images/daily-messages/social-request-replies-desktop.png)
 
 </details>
 
