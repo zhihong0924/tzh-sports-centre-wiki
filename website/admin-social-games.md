@@ -3,6 +3,8 @@
 **Administrator**
 [Open Admin → Social Games](https://tzhsports.vercel.app/admin/social-games)
 
+[▶ Watch the walkthrough video](../videos/social-games-walkthrough.mp4) (2½ minutes): create a game, receive requests, approve or reject, and reply on WhatsApp.
+
 Open the step you need. Screenshots use fictional players.
 
 ![A game with its players, payments and reminders](../images/social-games/game-desktop.jpg)
