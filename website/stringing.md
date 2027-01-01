@@ -161,12 +161,6 @@ points. A brief confirmation appears and the row shows its invoice link. Progres
 stays unchanged. Cancel records nothing. If the invoice is unavailable, use
 **Retry invoice**.
 
-<a id="payment-name-required"></a>
-
-**Customer shows as Name pending?** (awaiting deployment) Enter **Customer name** → **Save name** before confirming, and the invoice is created as usual. You can also confirm the payment first, then choose **Retry invoice** and add the name.
-
-![Add the customer's name while confirming payment](../images/stringing/payment-name-required.png)
-
 ![Date-only and timed pickups on a phone](../images/schedule-collection/pickup-mobile.png)
 
 ![Paid jobs show the invoice link](../images/stringing/timetable-paid-invoice-desktop.png)

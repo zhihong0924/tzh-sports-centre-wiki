@@ -3,7 +3,7 @@
 [← Overview](../overview.md) · **Who:** Administrators
 
 1. Open [Invoices](https://tzhsports.vercel.app/admin/invoices). **Payment Review** opens by default. Check uploaded receipts and confirm approval/rejection; use **Mark Paid (Counter)** only for received offline payments.
-2. Choose [Create Manual Invoice](https://tzhsports.vercel.app/admin/invoices/create). Select a registered account or enter a non-member name. Add date, optional extra printed names, descriptions and RM amounts. If the account shows **Name pending**, enter the [customer's name](#customer-name) first (awaiting deployment).
+2. Choose [Create Manual Invoice](https://tzhsports.vercel.app/admin/invoices/create). Select a registered account or enter a non-member name. Add date, optional extra printed names, descriptions and RM amounts.
 3. For a registered user, leave **Payment already received** unchecked to request payment, or check it for an actually received payment. Non-member invoices require it.
 4. In **Invoices**, filter by customer/date/type and download a PDF or the invoice ZIP.
 5. Choose **Edit** on a manual invoice to correct names/date/items/amounts. Enter the reason, select **Review changes**, inspect the total and points difference, then **Confirm correction**. Previous PDFs remain in correction history.
@@ -37,14 +37,6 @@ Existing PDFs keep their original layout until regenerated.
 ![Manual invoice form](../images/2026-10-12-13/invoice-create.png)
 
 ![Correction review](../images/2026-10-12-13/invoice-correction.png)
-
-<a id="customer-name"></a>
-
-## Customer has no name yet
-
-(Awaiting deployment) Select the account → enter **Customer name** → **Save name** → continue with the invoice. The name is saved to the customer's account.
-
-![Enter the customer's name before the invoice](../images/invoices/name-required-mobile.png)
 
 ## Preview a manual invoice
 
