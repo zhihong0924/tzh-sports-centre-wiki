@@ -1,7 +1,7 @@
 # Lesson students, class reminders and feedback · quick guide
 
 **Administrator**
-[Open Lesson Management → Students → Reminders & Feedback](https://tzhsports.vercel.app/admin/lesson-fees?tab=students) (new tab name awaiting deployment)
+[Open Lesson Management → Students → Reminders & Feedback](https://tzhsports.vercel.app/admin/lesson-fees?tab=students)
 
 Open the step you need. Screenshots use fictional students.
 

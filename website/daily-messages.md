@@ -84,7 +84,7 @@ Guests booked without an account cannot have a number saved here.
 
 <a id="game-request-replies"></a>
 
-**Social games → Request replies** (awaiting deployment) lists players whose website request you approved or rejected but have not told yet. Click **Send**, then **Open WhatsApp**, send the message and click **Mark as sent**. To change the message, choose **Edit wording** → **Request approved** or **Request rejected**.
+**Social games → Request replies** lists players whose website request you approved or rejected but have not told yet. Click **Send**, then **Open WhatsApp**, send the message and click **Mark as sent**. To change the message, choose **Edit wording** → **Request approved** or **Request rejected**.
 
 ![Replies waiting to be sent](../images/daily-messages/social-request-replies-desktop.png)
 

@@ -54,7 +54,7 @@ to be selected. Correct the search and choose a result to enable Save.
 
 <a id="walk-in-without-name"></a>
 
-**Don't know the name?** (awaiting deployment) Type the WhatsApp number → **Create account for "…"** → leave **Name** blank → **Create account**. The customer shows as **Name pending** and can receive WhatsApp updates. Add the name later in [Admin → Users](https://tzhsports.vercel.app/admin/users): search the number, open the customer and edit the name.
+**Don't know the name?** Type the WhatsApp number → **Create account for "…"** → leave **Name** blank → **Create account**. The customer shows as **Name pending** and can receive WhatsApp updates. Add the name later in [Admin → Users](https://tzhsports.vercel.app/admin/users): search the number, open the customer and edit the name.
 
 ![Create a walk-in customer from a WhatsApp number](../images/stringing/walk-in-phone-only.png)
 

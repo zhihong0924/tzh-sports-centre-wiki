@@ -18,8 +18,6 @@ Tap the globe beside the theme button to choose **English**, **Bahasa Malaysia**
 
 ## Pause or play promotions
 
-*Awaiting deployment.*
-
 On [Home](https://tzhsports.vercel.app/) or [Memberships](https://tzhsports.vercel.app/memberships), tap the **Pause** button immediately to the right of the slide indicators. Tap **Play** to resume, or choose a dot below the image to open that slide.
 
 ![Promotion carousel with the Play button directly after the slide indicators](../images/features/promotion-controls-phone.png)

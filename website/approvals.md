@@ -2,7 +2,7 @@
 
 **Role:** Administrator · **Page:** [Approvals](https://tzhsports.vercel.app/admin/approvals)
 
-The new search, pickup time display, shop collection and social game steps are awaiting deployment.
+The new search, pickup time display and shop collection steps are awaiting deployment.
 
 Choose a tab to see its waiting items. **Refresh** reloads all lists. You can bookmark a specific queue, such as [Recurring receipts](https://tzhsports.vercel.app/admin/approvals?section=recurring).
 
