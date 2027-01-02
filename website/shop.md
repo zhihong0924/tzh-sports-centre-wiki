@@ -9,8 +9,6 @@ Self-collection for new orders is awaiting deployment. For racket service, use [
 <details>
 <summary><strong>Check string prices and book stringing</strong></summary>
 
-The Shop tabs and packaging photos are awaiting deployment.
-
 Open [Shop](https://tzhsports.vercel.app/shop) and choose **Stringing** beside the merchandise tabs. Compare packaging photos, string names, colours and prices. Select **Schedule stringing** and sign in to [send a request and choose a pickup time](customer-stringing.md).
 
 On a phone, you can also tap **Stringing** in the bottom bar.
